@@ -35,7 +35,15 @@ jobs:
 
   deploy:
     needs: checks
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    # DEPLOY PAUSED 2026-11-23 (T-198): this job deploys worker white-rice-9fa6 —
+    # the LIVE ankitov.org. With SITE_LAUNCH_ENABLED unset it would push the
+    # waiting overlay OVER the live community site (the Oct-26 run did exactly
+    # that, before the Nov-12 dual-identity deploy made white-rice-9fa6 the
+    # production worker). The canonical .org deploy is now
+    # AnkiTov-C scripts/site/deploy-org.sh; this repo's site/ copy has also
+    # diverged from the live site. Re-enable ONLY after the owner decides the
+    # site repo home (T-189) and site/ is re-synced to the live content.
+    if: false
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

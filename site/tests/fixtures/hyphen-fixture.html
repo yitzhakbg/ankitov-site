@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>hyphen-split selftest fixture (T-188 amendment 2026-10-26)</title>
+<!--
+  Fixture for scripts/check-orphans.py --selftest — Class 4: hyphen-split.
+
+  Owner amendment 2026-10-26: hyphenated words never split across lines —
+  bind with <span class="nb">. Chromium breaks after a hyphen when the
+  compound does not fit, so the deliberate case below forces a split with a
+  fixed max-width (viewport-independent: the gate must flag it at EVERY
+  tested width).
+
+  The clean control carries the SAME compound inside <span class="nb"> —
+  unbreakable, so it must NOT be flagged. Its trailing <br> line holds two
+  words so Class 1/2 (single-word last line) stays silent.
+
+  This directory is excluded from the deployed bundle via .assetsignore.
+-->
+<style>
+  body { font: 16px/1.5 monospace; margin: 0; padding: 24px; }
+  p { font: 16px/1.5 monospace; }
+  .narrow { max-width: 140px; }
+  /* The control's .nb span is only unbreakable if the fixture itself
+     defines the nb rule — the gate does not inject site CSS into
+     fixtures (T-198 selftest fix: without this rule the control split
+     too and the selftest saw 2 hyphen-splits instead of 1). */
+  .nb { white-space: nowrap; }
+</style>
+</head>
+<body>
+  <p id="deliberate-hyphen" class="narrow">lorem state-of-the-art<br>ipsum dolor</p>
+  <p id="clean-control" class="narrow"><span class="nb">state-of-the-art</span> rocks harder<br>always wins</p>
+</body>
+</html>

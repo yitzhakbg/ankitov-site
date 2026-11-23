@@ -14,6 +14,10 @@ Scope (T-188):
     warning. CI gate on ``*.html``/``styles.css`` PRs rides T-189 (the site's
     future repo home).
 
+Hyphen-split compounds (owner amendment 2026-10-26): a hyphenated word
+  ("word-word") rendering across 2+ lines is a finding — hyphenated words
+  never split; bind with ``<span class="nb">``.
+
 Doctrine for FIXING orphans — do not fight this gate by other means:
   * ``text-wrap: pretty`` globally (already in ``styles.css``)
   * ``<span class="nb">...</span>`` nowrap spans for fragile phrases
@@ -60,6 +64,7 @@ import argparse
 import asyncio
 import json
 import os
+import re
 import shutil
 import socket
 import subprocess
@@ -70,6 +75,11 @@ import urllib.request
 from pathlib import Path
 
 WIDTHS_DEFAULT = [390, 768, 1024, 1280, 1440]
+
+# HTML-namespace tags that break out of SVG foreign content when the HTML
+# parser meets them inside <svg> (P0-1 class). Everything AFTER such a tag
+# inside the <svg> silently becomes ordinary HTML.
+SVG_BREAKOUT_TAGS = ("span", "div", "p")
 
 # Detector: ported from the 2026-10-25 orphan sweep (/tmp/orphan-sweep.py),
 # minus its dead selector variable, with a guard for elements whose words all
@@ -126,15 +136,24 @@ DETECT_JS = r"""
     }
     // Cluster word tops into rendered lines (within 3px).
     const lines = [];
+    // Line-grouping tolerance: inline children with their own font metrics
+    // (<code>, <sub>, <sup>…) render on the SAME visual line but their
+    // client-rect tops sit a few px below the surrounding text (T-198: a
+    // <code> inside an nb-bound tail fragmented into its own "line" and
+    // looked like a single-word last line). Scale the tolerance with the
+    // element's line-height — real distinct lines are a full line-height
+    // apart, so this can never merge two real lines.
+    const lhPx = parseFloat(style.lineHeight);
+    const groupTol = Math.max(3, (isNaN(lhPx) ? 24 : lhPx) * 0.35);
     for (const t of tops) {
       if (t === null) continue;
-      const line = lines.find(L => Math.abs(L.top - t) < 3);
+      const line = lines.find(L => Math.abs(L.top - t) < groupTol);
       if (line) line.count++;
       else lines.push({top: t, count: 1});
     }
     lines.sort((a, b) => a.top - b.top);
     if (lines.length < 2) continue;
-    const lineIdxOf = w => (w.top === null ? -1 : lines.findIndex(L => Math.abs(L.top - w.top) < 3));
+    const lineIdxOf = w => (w.top === null ? -1 : lines.findIndex(L => Math.abs(L.top - w.top) < groupTol));
 
     // ---- Class 3: sentence-split orphan (owner rule 2026-11-05) ----
     // A sentence that starts partway along a line, spills onto the next
@@ -180,6 +199,33 @@ DETECT_JS = r"""
       }
     }
 
+    // ---- Class 4: hyphen-split compound (owner amendment 2026-10-26) ----
+    // A hyphenated word — letters/digits joined by hyphens ("word-word",
+    // "state-of-the-art") — must NEVER render across 2+ lines: Chromium
+    // happily breaks after the hyphen. Fix doctrine: bind with
+    // <span class="nb">...</span> so it moves to the next line as a unit.
+    // Token pattern deliberately EXCLUDES URLs, timestamps and dotted
+    // handles (anything with '.', '/', ':') — only pure word-word forms.
+    for (const w of words) {
+      if (w.top === null) continue;
+      if (!/^[\p{L}\p{N}]+(?:[-\u2010\u2011][\p{L}\p{N}]+)+$/u.test(w.t)) continue;
+      range.setStart(w.node, w.start);
+      range.setEnd(w.node, w.end);
+      const hrects = range.getClientRects();
+      const htops = [];
+      for (const r of hrects) {
+        if (!htops.some(t => Math.abs(t - r.top) < groupTol)) htops.push(r.top);
+      }
+      if (htops.length < 2) continue;
+      out.push({
+        kind: 'hyphen-split',
+        tag: el.tagName.toLowerCase(),
+        cls: (el.className || '').toString().slice(0, 80),
+        text: el.textContent.trim().replace(/\s+/g, ' ').slice(0, 140),
+        orphan: w.t
+      });
+    }
+
     // ---- Class 1/2: single-word last rendered line ----
     const last = lines[lines.length - 1];
     if (last.count !== 1) continue;
@@ -187,7 +233,7 @@ DETECT_JS = r"""
     const lastWords = [];
     for (const w of words) {
       const t = tops[idx++];
-      if (t !== null && Math.abs(t - last.top) < 3) lastWords.push(w);
+      if (t !== null && Math.abs(t - last.top) < groupTol) lastWords.push(w);
     }
     if (!lastWords.length) continue;
     range.setStart(lastWords[0].node, lastWords[0].start);
@@ -199,6 +245,121 @@ DETECT_JS = r"""
       orphan: range.toString()
     });
   }
+  return out;
+}
+"""
+
+
+def _blank_regions(text: str, pattern: str, flags: int = 0) -> str:
+    """Replace regex matches with same-length whitespace (offsets/lines preserved)."""
+    return re.sub(pattern, lambda m: " " * (m.end() - m.start()), text, flags=flags)
+
+
+def _svg_blocks(text: str) -> list[tuple[int, int]]:
+    """(start, end) offsets of each top-level <svg>...</svg> block in `text`.
+
+    Depth-tracked so nested <svg> (rare, but legal) does not terminate the
+    outer block early. Offsets refer to `text` as given.
+    """
+    blocks: list[tuple[int, int]] = []
+    depth = 0
+    start = 0
+    for m in re.finditer(r"<svg\b[^>]*>|</svg\s*>", text, re.I):
+        if m.group(0).startswith("</"):
+            depth -= 1
+            if depth == 0:
+                blocks.append((start, m.end()))
+        elif depth == 0:
+            start = m.start()
+            depth = 1
+        else:
+            depth += 1
+    return blocks
+
+
+def static_svg_findings(site: Path, pages: list[str]) -> list[dict]:
+    """Static source scan (T-198 layer 1): HTML breakout tags inside <svg>.
+
+    A DOM-only check cannot see the cause — after parsing, the offending tag
+    is an ordinary HTML sibling of the <svg>. This scan reads the SOURCE:
+    any <span>/<div>/<p> opening tag inside an <svg> block is a finding.
+    Exempt: content inside <foreignObject> (the legal HTML integration
+    point), comments, and CDATA sections.
+    """
+    findings: list[dict] = []
+    breakout_re = re.compile(r"<(" + "|".join(SVG_BREAKOUT_TAGS) + r")(?=[\s>/])", re.I)
+    for pg in pages:
+        path = site / pg
+        try:
+            raw = path.read_text(encoding="utf-8", errors="replace")
+        except OSError as e:
+            findings.append({"page": pg, "kind": "svg-static-error",
+                             "tag": "file", "cls": "", "orphan": "",
+                             "text": f"unreadable: {e}"})
+            continue
+        # Neutralise comments / CDATA with same-length whitespace so that
+        # reported line numbers stay true.
+        text = _blank_regions(raw, r"<!--.*?-->", re.S)
+        text = _blank_regions(text, r"<!\[CDATA\[.*?\]\]>", re.S)
+        for start, end in _svg_blocks(text):
+            block = text[start:end]
+            # Blank foreignObject regions (same-length) — legal HTML there.
+            block = _blank_regions(block, r"<foreignObject\b.*?</foreignObject\s*>",
+                                   re.I | re.S)
+            for m in breakout_re.finditer(block):
+                line = text.count("\n", 0, start + m.start()) + 1
+                findings.append({
+                    "page": pg,
+                    "kind": "svg-static-breakout",
+                    "tag": m.group(1).lower(),
+                    "cls": "",
+                    "orphan": "",
+                    "text": f"{path.name}:{line} <{m.group(1).lower()}> inside <svg>",
+                })
+    return findings
+
+
+SVG_DOM_JS = r"""
+() => {
+  const out = [];
+  const TOL = 2; // px slack for sub-pixel rounding
+  const XHTML = 'http://www.w3.org/1999/xhtml';
+  // 1) Every .decay-label must live inside an <svg> and render within its
+  //    bounding box (T-198 layer 2 — catches the EJECTED-label symptom).
+  document.querySelectorAll('.decay-label').forEach(el => {
+    const svg = el.ownerSVGElement;
+    const info = {
+      tag: el.tagName.toLowerCase(),
+      cls: (el.getAttribute('class') || ''),
+      text: (el.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 140),
+      orphan: ''
+    };
+    if (!svg) {
+      out.push({kind: 'svg-label-ejected', ...info});
+      return;
+    }
+    const sr = svg.getBoundingClientRect();
+    if (!(sr.width > 0 && sr.height > 0)) return; // svg not rendered
+    const lr = el.getBoundingClientRect();
+    if (lr.width > 0 && lr.height > 0 &&
+        (lr.left < sr.left - TOL || lr.right > sr.right + TOL ||
+         lr.top < sr.top - TOL || lr.bottom > sr.bottom + TOL)) {
+      out.push({kind: 'svg-label-outside', ...info});
+    }
+  });
+  // 2) No HTML-namespace span/div/p inside an <svg> outside <foreignObject>
+  //    (catches breakouts that reach the DOM by any route).
+  document.querySelectorAll('svg span, svg div, svg p').forEach(el => {
+    if (el.namespaceURI !== XHTML) return;
+    if (el.closest('foreignObject')) return;
+    out.push({
+      kind: 'svg-html-breakout',
+      tag: el.tagName.toLowerCase(),
+      cls: (el.getAttribute('class') || ''),
+      text: (el.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 140),
+      orphan: ''
+    });
+  });
   return out;
 }
 """
@@ -272,6 +433,8 @@ async def sweep(site: Path, pages: list[str], widths: list[int], port: int) -> l
                     await page.wait_for_timeout(300)
                     for hit in await page.evaluate(DETECT_JS):
                         findings.append({"page": pg, "width": width, **hit})
+                    for hit in await page.evaluate(SVG_DOM_JS):
+                        findings.append({"page": pg, "width": width, **hit})
                 await page.close()
         finally:
             await browser.close()
@@ -282,7 +445,7 @@ def merge(findings: list[dict]) -> list[dict]:
     """Dedupe identical findings, unioning the widths each one appears at."""
     merged: dict[tuple, dict] = {}
     for f in findings:
-        key = (f["page"], f["tag"], f["cls"], f["text"], f["orphan"])
+        key = (f["page"], f.get("kind", ""), f["tag"], f["cls"], f["text"], f["orphan"])
         entry = merged.setdefault(key, {**f, "widths": set()})
         entry["widths"].add(f["width"])
     return sorted(merged.values(), key=lambda e: (e["page"], min(e["widths"]), e["orphan"]))
@@ -292,40 +455,118 @@ def report(findings: list[dict], widths: list[int], pages: list[str]) -> None:
     if not findings:
         print(f"NO ORPHANS — {len(pages)} page(s) x {widths} widths: clean")
         return
-    print(f"ORPHANS FOUND: {len(findings)} finding(s) (single-word last line or sentence-split)\n")
+    print(f"ORPHANS FOUND: {len(findings)} finding(s) (single-word last line / sentence-split / hyphen-split)\n")
     for e in findings:
         w = ",".join(str(x) for x in sorted(e["widths"]))
-        print(f"{e['page']} [{w}px] <{e['tag']} class={e['cls']!r}> orphan={e['orphan']!r}")
-        print(f"   text: {e['text']}")
+        kind = e.get("kind", "")
+        if kind == "svg-static-breakout":
+            print(f"{e['page']} [{w}px] SVG BREAKOUT (source): {e['text']}")
+        elif kind == "svg-html-breakout":
+            print(f"{e['page']} [{w}px] SVG BREAKOUT (DOM): <{e['tag']} class={e['cls']!r}> "
+                  f"inside <svg> outside <foreignObject>: {e['text']!r}")
+        elif kind == "svg-label-ejected":
+            print(f"{e['page']} [{w}px] SVG LABEL EJECTED: .{e['cls']} not inside any <svg>: "
+                  f"{e['text']!r}")
+        elif kind == "svg-label-outside":
+            print(f"{e['page']} [{w}px] SVG LABEL OUTSIDE <svg> BOX: .{e['cls']} "
+                  f"renders outside its parent <svg>: {e['text']!r}")
+        elif kind == "svg-static-error":
+            print(f"{e['page']} [{w}px] SVG SCAN ERROR: {e['text']}")
+        elif kind == "hyphen-split":
+            print(f"{e['page']} [{w}px] HYPHEN-SPLIT: {e['orphan']!r} renders across "
+                  f"2+ lines in <{e['tag']} class={e['cls']!r}>")
+            print(f"   text: {e['text']}")
+        else:
+            print(f"{e['page']} [{w}px] <{e['tag']} class={e['cls']!r}> orphan={e['orphan']!r}")
+            print(f"   text: {e['text']}")
     print("\nFix doctrine: text-wrap: pretty (global) + <span class=\"nb\"> "
           "nowrap spans for fragile phrases. NEVER bare &nbsp;.")
+    print("SVG doctrine (T-198): never put HTML tags inside <svg> — use SVG "
+          "elements or <foreignObject>.")
 
 
 def selftest(site: Path, widths: list[int], port: int) -> int:
-    """Gate must fail on the intentional-orphan fixture and only on it."""
+    """Gate must fail on each fixture exactly as specified, and only there."""
+    problems: list[str] = []
+
+    # ---- Fixture 1: intentional orphan (T-188) --------------------------
     fixture = "tests/fixtures/orphan-fixture.html"
     if not (site / fixture).exists():
         die(f"selftest fixture missing: {site / fixture}")
-    findings = asyncio.run(sweep(site, [fixture], widths, port))
-    merged = merge(findings)
-    problems = []
+    merged = merge(asyncio.run(sweep(site, [fixture], widths, port)))
     if len(merged) != 1:
-        problems.append(f"expected exactly 1 finding, got {len(merged)}: {merged!r}")
+        problems.append(f"orphan fixture: expected exactly 1 finding, got {len(merged)}: {merged!r}")
     else:
         e = merged[0]
         if e["orphan"] != "orphan":
-            problems.append(f"flagged wrong orphan word: {e['orphan']!r}")
+            problems.append(f"orphan fixture: flagged wrong orphan word: {e['orphan']!r}")
         if e["tag"] != "p":
-            problems.append(f"flagged wrong element: <{e['tag']}>")
+            problems.append(f"orphan fixture: flagged wrong element: <{e['tag']}>")
         if sorted(e["widths"]) != sorted(widths):
-            problems.append(f"orphan not detected at all widths: {sorted(e['widths'])}")
+            problems.append(f"orphan fixture: not detected at all widths: {sorted(e['widths'])}")
+
+    # ---- Fixture 2: hyphen-split compound (T-188 amendment 2026-10-26) --
+    # The narrow-container compound MUST split at a hyphen and be flagged at
+    # every width; the same compound bound in <span class="nb"> must stay
+    # clean (and the control's two-word last line keeps Class 1/2 silent).
+    hyphen_fixture = "tests/fixtures/hyphen-fixture.html"
+    if not (site / hyphen_fixture).exists():
+        die(f"selftest fixture missing: {site / hyphen_fixture}")
+    hmerged = merge(asyncio.run(sweep(site, [hyphen_fixture], widths, port)))
+    hsplits = [f for f in hmerged if f.get("kind") == "hyphen-split"]
+    if len(hsplits) != 1:
+        problems.append(f"hyphen fixture: expected exactly 1 hyphen-split, got {len(hsplits)}: {hmerged!r}")
+    else:
+        e = hsplits[0]
+        if e["orphan"] != "state-of-the-art":
+            problems.append(f"hyphen fixture: flagged wrong compound: {e['orphan']!r}")
+        if sorted(e["widths"]) != sorted(widths):
+            problems.append(f"hyphen fixture: not detected at all widths: {sorted(e['widths'])}")
+    h_other = [f for f in hmerged if f.get("kind") != "hyphen-split"]
+    if h_other:
+        problems.append(f"hyphen fixture: control or unrelated classes fired: {h_other!r}")
+
+    # ---- Fixture 3: SVG breakout (T-198) --------------------------------
+    # The <span class="nb"> inside <svg><text> must be flagged by the STATIC
+    # layer (source cause); the six .decay-label <text> elements that the
+    # HTML parser ejects out of the <svg> must be flagged by the DOM layer
+    # (rendered symptom); the control <svg> and the <foreignObject> span
+    # must stay clean.
+    svg_fixture = "tests/fixtures/svg-breakout-fixture.html"
+    if not (site / svg_fixture).exists():
+        die(f"selftest fixture missing: {site / svg_fixture}")
+    static = static_svg_findings(site, [svg_fixture])
+    static_breakouts = [f for f in static if f["kind"] == "svg-static-breakout"]
+    if len(static_breakouts) != 1:
+        problems.append(f"svg fixture: static layer expected exactly 1 breakout, "
+                        f"got {len(static_breakouts)}: {static_breakouts!r}")
+    elif static_breakouts[0]["tag"] != "span":
+        problems.append(f"svg fixture: static layer flagged wrong tag: "
+                        f"<{static_breakouts[0]['tag']}>")
+    dom = merge(asyncio.run(sweep(site, [svg_fixture], widths, port)))
+    ejected = [f for f in dom if f.get("kind") == "svg-label-ejected"]
+    dom_breakouts = [f for f in dom if f.get("kind") == "svg-html-breakout"]
+    outside = [f for f in dom if f.get("kind") == "svg-label-outside"]
+    if len(ejected) != 6:
+        problems.append(f"svg fixture: DOM layer expected exactly 6 ejected .decay-label, "
+                        f"got {len(ejected)}: {ejected!r}")
+    elif [sorted(e["widths"]) for e in ejected] != [sorted(widths)] * 6:
+        problems.append("svg fixture: ejected labels not flagged at all widths")
+    if dom_breakouts:
+        problems.append(f"svg fixture: DOM layer must not flag breakouts the parser "
+                        f"already ejected (static layer's job): {dom_breakouts!r}")
+    if outside:
+        problems.append(f"svg fixture: control label flagged outside its <svg>: {outside!r}")
+
     if problems:
         for p in problems:
             print(f"SELFTEST FAIL: {p}", file=sys.stderr)
         print("selftest: FAIL (detector did not behave as specified)", file=sys.stderr)
         return 1
-    print(f"selftest: PASS — intentional orphan flagged at {widths}, "
-          "control paragraph clean (no false positive)")
+    print(f"selftest: PASS — orphan flagged at {widths} (control clean); "
+          f"hyphen-split flagged at {widths} (nb-bound control clean); "
+          f"SVG breakout flagged statically, 6 ejected .decay-label flagged "
+          f"in DOM at {widths} (control + foreignObject clean)")
     return 0
 
 
@@ -374,7 +615,8 @@ def main() -> None:
             die(f"local server did not come up on 127.0.0.1:{port}", 2)
         if args.selftest:
             sys.exit(selftest(site, widths, port))
-        findings = merge(asyncio.run(sweep(site, pages, widths, port)))
+        findings = merge(asyncio.run(sweep(site, pages, widths, port))
+                         + static_svg_findings(site, pages))
         if args.json:
             print(json.dumps({"findings": [
                 {**{k: v for k, v in e.items() if k != "widths"},

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>svg-breakout selftest fixture (T-198)</title>
+<!--
+  Fixture for scripts/check-orphans.py --selftest (T-198 SVG
+  foreign-content guard).
+
+  #breakout-svg reproduces the P0-1 defect (site critique 2026-10-26): a
+  <span class="nb"> inside <svg><text>. The HTML parser treats <span> as a
+  foreign-content breakout tag: it closes the <svg> early, emits the span as
+  an ordinary HTML sibling, and every element after it in the source (here:
+  the six .decay-label <text> annotations) is parsed as HTML — outside the
+  svg, unstyled, chart destroyed.
+
+  Expected gate behavior:
+    * STATIC layer: exactly 1 finding — the <span> inside #breakout-svg.
+    * DOM layer: exactly 6 findings — the six .decay-label elements with
+      ownerSVGElement === null (svg-label-ejected). The ejected span itself
+      is NOT a DOM finding (it is no longer inside any <svg>; the static
+      layer owns the cause).
+
+  #control-svg is the clean control: a .decay-label inside its <svg> — the
+  gate must NOT flag it (false-positive tripwire).
+
+  #fo-svg holds a <span> inside <foreignObject> — the LEGAL HTML
+  integration point; the gate must NOT flag it (static or DOM).
+
+  This directory is excluded from the deployed bundle via .assetsignore.
+-->
+<style>
+  body { font: 16px/1.5 monospace; margin: 0; padding: 24px; }
+  svg { display: block; width: 800px; height: 340px; margin-bottom: 24px; }
+</style>
+</head>
+<body>
+  <svg id="breakout-svg" viewBox="0 0 800 340" role="img" aria-hidden="true">
+    <text x="26" y="170" font-size="15" transform="rotate(-90 26 170)" text-anchor="middle">What students remember</text>
+    <text x="415" y="326" font-size="15" text-anchor="middle">time &rarr;</text>
+    <text x="88" y="52" font-size="14">Lesson taught <span class="nb">2-minute</span> review</text>
+    <text class="decay-label" x="180" y="118" font-size="14" text-anchor="middle">2-min review</text>
+    <text class="decay-label" x="330" y="138" font-size="14" text-anchor="middle">2-day review</text>
+    <text class="decay-label" x="520" y="148" font-size="14" text-anchor="middle">2-week review</text>
+    <text class="decay-label" x="752" y="108" font-size="15" text-anchor="end">With AnkiTov: still known</text>
+    <text class="decay-label" x="752" y="282" font-size="15" text-anchor="end">Without: mostly gone</text>
+    <text class="decay-label" x="415" y="30" font-size="14" text-anchor="middle">Day 30 checkpoint</text>
+  </svg>
+
+  <svg id="control-svg" viewBox="0 0 800 340" role="img" aria-hidden="true">
+    <text class="decay-label" x="100" y="100" font-size="14">clean label inside svg</text>
+  </svg>
+
+  <svg id="fo-svg" viewBox="0 0 100 100" role="img" aria-hidden="true">
+    <foreignObject><span class="nb">legal html in foreignObject</span></foreignObject>
+  </svg>
+</body>
+</html>
