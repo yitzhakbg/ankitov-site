@@ -35,15 +35,16 @@ jobs:
 
   deploy:
     needs: checks
-    # DEPLOY PAUSED 2026-11-23 (T-198): this job deploys worker white-rice-9fa6 —
-    # the LIVE ankitov.org. With SITE_LAUNCH_ENABLED unset it would push the
-    # waiting overlay OVER the live community site (the Oct-26 run did exactly
-    # that, before the Nov-12 dual-identity deploy made white-rice-9fa6 the
-    # production worker). The canonical .org deploy is now
-    # AnkiTov-C scripts/site/deploy-org.sh; this repo's site/ copy has also
-    # diverged from the live site. Re-enable ONLY after the owner decides the
-    # site repo home (T-189) and site/ is re-synced to the live content.
-    if: false
+    # Deploy home moved here 2026-12-10 (B-0084): site/ is now a byte-exact
+    # copy of the live specs/launch/site-org tree, so this repo is the
+    # production source for worker white-rice-9fa6 (ankitov.org). The job is
+    # gated on the SITE_LAUNCH_ENABLED repo variable: unset/false → skipped
+    # (no accidental deploy), 'true' → deploy site/. This replaces the old
+    # `if: false` pause (T-198) AND the waiting-overlay fallback — the community
+    # site is already live, so the overlay is obsolete and would be a
+    # regression. Rollback: unset the variable (stops CI deploys) and re-run
+    # the upstream canonical deploy script from the staging tree.
+    if: vars.SITE_LAUNCH_ENABLED == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -57,22 +58,21 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: Deploy to Cloudflare Workers (waiting overlay until launch, site after)
+      - name: Deploy to Cloudflare Workers (site/)
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
         run: |
-          if [ "${{ vars.SITE_LAUNCH_ENABLED }}" = "true" ]; then
-            echo "SITE_LAUNCH_ENABLED=true → deploying the real site (site/)."
-            bash site/deploy.sh
-          else
-            echo "Pre-launch doctrine: deploying the waiting overlay (waiting/)."
-            echo "At launch: set the SITE_LAUNCH_ENABLED repo variable to true."
-            bash waiting/deploy-waiting.sh
-          fi
+          echo "SITE_LAUNCH_ENABLED=true → deploying the real site (site/)."
+          bash site/deploy.sh
       - name: Post-deploy curl verification
         run: |
           sleep 10
+          set -e
           code=$(curl -s -o /dev/null -w '%{http_code}' https://ankitov.org/)
-          echo "ankitov.org → HTTP $code"
-          [ "$code" = "200" ]
-          curl -s -o /dev/null -w 'deploy.sh probe → %{http_code} (expect 404)\n' https://ankitov.org/deploy.sh
+          echo "ankitov.org → HTTP $code"; [ "$code" = "200" ]
+          code=$(curl -s -o /dev/null -w '%{http_code}' https://ankitov.org/deck-packs/)
+          echo "ankitov.org/deck-packs/ → HTTP $code"; [ "$code" = "200" ]
+          code=$(curl -s -o /dev/null -w '%{http_code}' https://ankitov.org/deploy.sh)
+          echo "ankitov.org/deploy.sh → HTTP $code (expect 404)"; [ "$code" = "404" ]
+          code=$(curl -s -o /dev/null -w '%{http_code}' https://www.ankitov.org/)
+          echo "www.ankitov.org → HTTP $code (expect 301)"; [ "$code" = "301" ]

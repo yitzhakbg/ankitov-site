@@ -6,11 +6,10 @@
 # The old `wrangler pages deploy --project-name=ankitov-org` command here was
 # stale and would create an orphan Pages project without updating the live site.
 #
-# Auth: wrangler is not OAuth-authed on this machine; pass the API token via
-# CLOUDFLARE_API_TOKEN (stored in macOS Keychain as
-# Cloudflare_AnkiTov_Dual_Entity_Token), e.g.:
-#   CLOUDFLARE_API_TOKEN=$(security find-generic-password \
-#     -s Cloudflare_AnkiTov_Dual_Entity_Token -w) ./deploy.sh
+# Auth: pass a Cloudflare API token with Workers edit permission via the
+# CLOUDFLARE_API_TOKEN environment variable, e.g.:
+#   CLOUDFLARE_API_TOKEN=<token> ./deploy.sh
+# In CI the token comes from the repo secret CLOUDFLARE_API_TOKEN.
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -63,14 +62,13 @@ fi
 
 if [ -z "${CLOUDFLARE_API_TOKEN:-}" ]; then
   echo "Error: CLOUDFLARE_API_TOKEN is not set."
-  echo "Get it from the Keychain:"
-  echo "  export CLOUDFLARE_API_TOKEN=\$(security find-generic-password -s Cloudflare_AnkiTov_Dual_Entity_Token -w)"
+  echo "Export a Cloudflare API token with Workers edit permission:"
+  echo "  export CLOUDFLARE_API_TOKEN=<token>"
   exit 1
 fi
 
 echo "Running wrangler deploy..."
-echo "⚠️  REMINDER: pre-launch, ankitov.org serves the waiting overlay (waiting/)."
-echo "⚠️  Deploying the real site requires the launch green-light: repo variable SITE_LAUNCH_ENABLED=true."
+echo "Worker: white-rice-9fa6 — live community site (ankitov.org)."
 npx wrangler deploy
 
 echo "=== Deployment command executed ==="

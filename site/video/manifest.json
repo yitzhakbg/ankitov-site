@@ -1,0 +1,134 @@
+{
+ "version": 1,
+ "generated": "2026-11-09",
+ "generator": "Videos/redub-pipeline/build_video_manifest.py (re-run after any EN catalog or locale change)",
+ "rule": "Derived from the EN catalog + on-disk locale renders. Locale pages embed the video in the page's language; fall back to en_src when a locale is missing — never a silent mismatch (spec 2026-10-25 §5a).",
+ "locales": [
+  "ar",
+  "de",
+  "en",
+  "es",
+  "fr",
+  "he",
+  "hi",
+  "it",
+  "ja",
+  "ko",
+  "pt",
+  "ru",
+  "zh"
+ ],
+ "fallback_locale": "en",
+ "videos": [
+  {
+   "id": "teaser-30s",
+   "title": "AnkiTov — 30-Second Teaser",
+   "en_src": "/img/teaser.mp4",
+   "locale_pattern": "/video/teaser-{lang}.mp4",
+   "file_prefix": "teaser",
+   "mode": "full-render",
+   "youtube_en": null,
+   "available": [
+    "ar",
+    "de",
+    "es",
+    "fr",
+    "he",
+    "hi",
+    "it",
+    "ja",
+    "ko",
+    "pt",
+    "ru",
+    "zh"
+   ],
+   "missing": []
+  },
+  {
+   "id": "overview-60s",
+   "title": "AnkiTov in 60 Seconds",
+   "en_src": "/img/overview.mp4",
+   "locale_pattern": "/video/overview-{lang}.mp4",
+   "file_prefix": "overview",
+   "mode": "dub-mux",
+   "youtube_en": "0ewVxS_Q6A8",
+   "en_src_note": "MISSING from the site source and 404 on the live site (verified 2026-11-09) while every locale index page embeds it — Engineer must restore the EN file (candidate: video/overview-en.mp4 = the 1080p v3 master) or repoint the embeds.",
+   "available": [
+    "es",
+    "fr",
+    "he",
+    "it",
+    "ja",
+    "pt",
+    "ru",
+    "zh"
+   ],
+   "missing": [
+    "ar",
+    "de",
+    "hi",
+    "ko"
+   ],
+   "dub_audio_ready": [
+    "es",
+    "fr",
+    "he",
+    "it",
+    "ja",
+    "pt",
+    "ru",
+    "zh"
+   ],
+   "dub_audio_flagged": {
+    "ko": "s19 narration exceeds its 3.24s slot even at the 1.45x atempo cap (~1s truncated mid-sentence). Needs condensed Korean text (owner call) or acceptance. Track built but NOT site-ready."
+   }
+  },
+  {
+   "id": "intro-2min",
+   "title": "AnkiTov in 2 Minutes",
+   "en_src": null,
+   "locale_pattern": null,
+   "file_prefix": null,
+   "mode": "en-only",
+   "youtube_en": "fmccbBQBQ6s",
+   "dub_audio_ready": [
+    "es",
+    "fr",
+    "he"
+   ]
+  },
+  {
+   "id": "missing-layer",
+   "title": "The Missing Layer of Classroom Learning",
+   "en_src": null,
+   "locale_pattern": null,
+   "file_prefix": null,
+   "mode": "en-only",
+   "youtube_en": "FJFTXIpuAr4",
+   "dub_audio_ready": [
+    "es",
+    "fr",
+    "he"
+   ]
+  },
+  {
+   "id": "community-tour",
+   "title": "AnkiTov Community Tour",
+   "en_src": null,
+   "locale_pattern": null,
+   "file_prefix": null,
+   "mode": "en-only",
+   "youtube_en": null
+  },
+  {
+   "id": "goose-community-tour",
+   "title": "AnkiTov Goose Community Tour",
+   "en_src": null,
+   "locale_pattern": null,
+   "file_prefix": null,
+   "mode": "en-only",
+   "youtube_en": null,
+   "note": "T-202 deliverable, pending owner review + upload; joins the catalog when published."
+  }
+ ]
+}

@@ -1,10 +1,21 @@
+// ankitov.org production worker (white-rice-9fa6) — the LIVE community site.
+// Mirror of the .com site with domains rewritten; deployed FROM THIS REPO as
+// the source of truth (B-0084). Keep name + custom_domain routes as-is: this
+// config owns the ankitov.org + www.ankitov.org attachments. The worker (main)
+// exists solely to 301 www → bare domain (SEO canonical); it then serves the
+// static assets binding. Deploy from this directory only — never
+// `wrangler deploy --name <other-worker>` from a domain-carrying config.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "white-rice-9fa6",
   "compatibility_date": "2026-10-19",
+  "main": "worker.js",
   "assets": {
-    "directory": "."
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": true
   },
+  "workers_dev": false,
   "routes": [
     {
       "pattern": "ankitov.org",

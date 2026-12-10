@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+<head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>AnkiTov — 復習パック</title>
+      <meta name="description" content="無料ですぐ使える練習パック — .apkg をダウンロードしてどこでもインポート。">
+      <link rel="canonical" href="https://ankitov.org/ja/deck-packs/">
+      <link rel="alternate" hreflang="ja" href="https://ankitov.org/ja/deck-packs/">
+      <link rel="alternate" hreflang="en" href="https://ankitov.org/deck-packs/">
+      <link rel="alternate" hreflang="fr" href="https://ankitov.org/fr/deck-packs/">
+      <link rel="alternate" hreflang="he" href="https://ankitov.org/he/deck-packs/">
+      <link rel="alternate" hreflang="es" href="https://ankitov.org/es/deck-packs/">
+      <link rel="alternate" hreflang="de" href="https://ankitov.org/de/deck-packs/">
+      <link rel="alternate" hreflang="it" href="https://ankitov.org/it/deck-packs/">
+      <link rel="alternate" hreflang="pt" href="https://ankitov.org/pt/deck-packs/">
+      <link rel="alternate" hreflang="ru" href="https://ankitov.org/ru/deck-packs/">
+      <link rel="alternate" hreflang="zh" href="https://ankitov.org/zh/deck-packs/">
+      <link rel="alternate" hreflang="ko" href="https://ankitov.org/ko/deck-packs/">
+      <link rel="alternate" hreflang="ar" href="https://ankitov.org/ar/deck-packs/">
+      <link rel="alternate" hreflang="hi" href="https://ankitov.org/hi/deck-packs/">
+      <link rel="alternate" hreflang="x-default" href="https://ankitov.org/deck-packs/">
+      <meta property="og:title" content="AnkiTov — 復習パック">
+      <meta property="og:description" content="無料ですぐ使える練習パック — .apkg をダウンロードしてどこでもインポート。">
+      <meta property="og:type" content="website">
+      <link rel="stylesheet" href="/styles.css?v=17">
+      <script src="/orphan-guard.js" defer></script>
+    
+      <style>
+    main.deckpacks{max-width:66rem}
+    main.deckpacks p{text-wrap:pretty}
+    /* Harvested header/footer need the homepage's own inline rules that are
+     * not part of styles.css (T-188 orphan gate: footer link rows must lay
+     * out as flex items, not as one wrapping text block). */
+    .site-footer{max-width:var(--max-w);margin-inline:auto;padding-block:3rem 4rem;border-top:1px solid var(--border);color:var(--ink-muted);font-size:0.875rem;text-align:center}
+    .footer-social{display:flex;flex-direction:column;align-items:center;gap:0.75rem;margin-bottom:2rem;padding-bottom:1.5rem;border-bottom:1px solid var(--border)}
+    .footer-social-title{font-weight:600;font-size:0.9375rem;color:var(--ink-secondary);letter-spacing:0.01em}
+    .footer-social-links{display:flex;flex-wrap:wrap;justify-content:center;gap:1.25rem 1.75rem}
+    .footer-social-link{color:var(--ink-secondary);text-decoration:none;font-weight:500;transition:color .15s ease,transform .15s ease}
+    .footer-social-link:hover{color:var(--accent);text-decoration:underline}
+    .site-footer p{margin:.35rem 0}
+    .site-footer a{color:var(--ink-secondary);text-decoration:underline}
+    .site-footer a:hover{color:var(--accent-dark)}
+    .footer-note{font-size:0.8125rem;margin-top:.75rem}
+    /* Orphan/hyphen guard (T-188): bound phrases never wrap. */
+    .nb{white-space:nowrap}
+    .dp-hero{padding:3rem 1.5rem 2rem;position:relative}
+    .dp-hero::before{content:"";position:absolute;inset:-40% -20% auto;height:130%;pointer-events:none;
+      background:radial-gradient(600px 240px at 50% 0%,color-mix(in srgb,var(--accent) 22%,transparent),transparent 70%)}
+    .dp-hero h1{font-size:clamp(2rem,4.5vw,3rem);margin-bottom:0.75rem;position:relative}
+    .dp-hero .hero-sub{font-size:1.05rem;max-width:60ch;position:relative}
+    .dp-hero .cultivated{font-size:.85rem;color:var(--muted);max-width:60ch;margin-top:.4rem;position:relative}
+    .dp-section{margin-top:3rem}
+    .dp-section>h2{font-size:1.15rem;letter-spacing:.02em;margin-bottom:1.5rem;color:var(--muted)}
+    .cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:2rem}
+    .cat-card{position:relative;display:block;background:var(--card);border:1px solid var(--border);
+      border-radius:16px;overflow:hidden;text-decoration:none;color:inherit;
+      transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+    .cat-card:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--cat-h) 55%,var(--border));box-shadow:0 12px 32px -12px rgb(0 0 0/.5)}
+    .cat-cover{display:block;height:96px;background:
+      radial-gradient(130% 170% at 85% -30%,color-mix(in srgb,var(--cat-h) 75%,transparent),transparent 62%),
+      linear-gradient(160deg,color-mix(in srgb,var(--cat-h) 42%,transparent),transparent 68%)}
+    .cat-icon{position:absolute;top:20px;inset-inline-start:1rem;width:56px;height:56px;border-radius:14px;
+      display:flex;align-items:center;justify-content:center;background:color-mix(in srgb,var(--bg) 82%,transparent);
+      backdrop-filter:blur(4px);border:1px solid color-mix(in srgb,var(--cat-h) 55%,var(--border));color:var(--cat-h)}
+    .cat-icon svg{width:28px;height:28px}
+    .cat-body{padding:1.5rem 1.5rem 1.5rem;display:block}
+    .cat-body h3{font-size:1.2rem;margin-bottom:0.75rem}
+    .cat-body p{font-size:.92rem;line-height:1.55;color:var(--muted);margin:0 0 1rem;min-height:3.6em}
+    .cat-count{font-size:.8rem;color:var(--cat-text,var(--cat-h));font-weight:600;letter-spacing:.03em;text-transform:uppercase}
+    .packs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1.5rem}
+    .pack-card{position:relative;background:var(--card);border:1px solid var(--border);border-radius:16px;
+      display:flex;flex-direction:column;overflow:hidden;
+      transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+    .pack-card:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--cat-h) 55%,var(--border));box-shadow:0 14px 36px -14px rgb(0 0 0/.55)}
+    .pack-cover{display:block;height:72px;background:
+      radial-gradient(130% 190% at 80% -40%,color-mix(in srgb,var(--cat-h) 70%,transparent),transparent 62%),
+      linear-gradient(150deg,color-mix(in srgb,var(--cat-h) 38%,transparent),transparent 64%)}
+    .pack-inner{padding:0 1.5rem 1.5rem;display:flex;flex-direction:column;gap:0.75rem;flex:1}
+    .pack-inner h2{font-size:1.12rem;line-height:1.35;margin:0;padding-top:1rem}
+    .pack-desc{font-size:.9rem;color:var(--muted);margin:0}
+    .pack-stats{display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center;font-size:.8rem;color:var(--muted)}
+    .pack-stats .nb{color:var(--ink);margin-inline-end:.3em}
+    .chip{font-size:.78rem;padding:.15rem .55rem;border-radius:999px;border:1px solid var(--border)}
+    .chip--accent{color:var(--cat-h);border-color:color-mix(in srgb,var(--cat-h) 45%,var(--border))}
+    .flip{position:relative;min-height:8.5rem;cursor:pointer;border:1px solid var(--border);border-radius:12px;perspective:900px;
+      background:var(--bg);display:flex;align-items:center;justify-content:center;
+      text-align:center;font-size:.98rem;line-height:1.45}
+    /* BOTH faces absolute (owner fix 2026-10-30: the back must fully COVER the
+       front on hover — an in-flow back squinches the two texts together) */
+    /* T-196 batch1 2026-11-30: true 3D flip — faces swap via backface-visibility instead of
+       opacity:0, so no page text is invisible at rest (impeccable content-hidden-at-rest [error]);
+       print/PDF now shows the answers; reduced-motion disables the swap animation. */
+    .flip .flip-front{position:absolute;inset:0;padding:1rem;display:flex;align-items:center;justify-content:center;
+      backface-visibility:hidden;transition:transform .2s}
+    .flip .flip-back{position:absolute;inset:0;transform:rotateY(180deg);backface-visibility:hidden;background:var(--card);border-radius:11px;
+      padding:1rem;display:flex;align-items:center;justify-content:center;text-align:center;transition:transform .2s}
+    .flip:hover .flip-front,.flip:focus .flip-front,.flip:focus-within .flip-front{transform:rotateY(180deg)}
+    .flip:hover .flip-back,.flip:focus .flip-back,.flip:focus-within .flip-back{transform:rotateY(360deg)}
+    @media print{.flip{min-height:0}.flip .flip-front{display:none}
+      .flip .flip-back{position:static;transform:none;backface-visibility:visible}}
+    @media (prefers-reduced-motion:reduce){.flip .flip-front,.flip .flip-back{transition:none}}
+    .flip-note{font-size:.75rem;color:var(--muted);margin:0}
+    .pack-actions{display:flex;flex-direction:column;gap:0.5rem;margin-top:auto}
+    .btn-dl{display:inline-block;text-align:center;background:#27754a;color:#fff;border-radius:10px;
+      /* AA: #27754a gives 5.6:1 with white text; --accent #2e8b57 only 4.25:1 */
+      padding:.6rem 1rem;font-weight:600;text-decoration:none;transition:filter .15s ease}
+    .btn-dl:hover{filter:brightness(1.12)}
+    .also-row{display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center;font-size:.78rem;color:var(--muted)}
+    .also-row a{border:1px solid var(--border);border-radius:999px;padding:.12rem .55rem;text-decoration:none;color:var(--ink)}
+    .also-row a:hover{border-color:var(--accent);color:var(--accent)}
+    .btn-soon{display:inline-block;text-align:center;border:1px solid var(--border);color:var(--ink);opacity:.55;
+      border-radius:10px;padding:.6rem 1rem;cursor:not-allowed;font-size:.9rem}
+    .pack-teachers{font-size:.8rem;color:var(--muted);margin:0}
+    .crumb{font-size:.85rem;color:var(--muted);text-decoration:none;display:inline-block;margin-bottom:0.75rem}
+    .crumb:hover{color:var(--accent)}
+</style>
+  </head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span dir="ltr">Anki<span class="brand-accent">Tov</span></span>
+    </div>
+    <nav class="lang" id="lang-nav" aria-label="Language"><a href="/deck-packs/" hreflang="en" class="lang-btn">English</a><a href="/fr/deck-packs/" hreflang="fr" class="lang-btn">Français</a><a href="/he/deck-packs/" hreflang="he" class="lang-btn">עברית</a><a href="/es/deck-packs/" hreflang="es" class="lang-btn">Español</a><a href="/de/deck-packs/" hreflang="de" class="lang-btn">Deutsch</a><a href="/it/deck-packs/" hreflang="it" class="lang-btn">Italiano</a><a href="/pt/deck-packs/" hreflang="pt" class="lang-btn">Português</a><a href="/ru/deck-packs/" hreflang="ru" class="lang-btn">Русский</a><a href="/zh/deck-packs/" hreflang="zh" class="lang-btn">中文</a><a href="/ja/deck-packs/" hreflang="ja" class="lang-btn is-active">日本語</a><a href="/ko/deck-packs/" hreflang="ko" class="lang-btn">한국어</a><a href="/ar/deck-packs/" hreflang="ar" class="lang-btn">العربية</a><a href="/hi/deck-packs/" hreflang="hi" class="lang-btn">हिन्दी</a></nav>
+  </header>
+  <main class="deckpacks block">
+    <section class="dp-hero">
+      <p class="eyebrow">無料 · CC0</p>
+      <h1>復習パック</h1>
+      <p class="hero-sub"><span dir="auto">すぐ使える練習パック。短い毎日の練習を、自分のペースで。<span dir="ltr">SRS works</span>。</span></p>
+      <p class="cultivated"><span dir="auto">丁寧に作り込まれたカード：各カードはカリキュラムに準拠し、出典付き・品質チェック済み、単体で理解できるように書かれています。</span></p>
+      <p class="cultivated"><span dir="auto">各パックは公開前に厳格な自動検査を受けます：マニフェストと照合したカード数の検証、重複や自己回答カードの除外、読みやすさのチェック、音声読み上げに安全なフィールド。</span></p>
+    </section>
+    <section class="dp-section">
+      <h2>教科から探す</h2>
+      <div class="cat-grid">
+      <a class="cat-card" href="/ja/deck-packs/math/" style="--cat-h:#58b98b;--cat-text:#58b98b">
+        <span class="cat-cover" aria-hidden="true"></span>
+        <span class="cat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 5h14M5 12h14M5 19h8" stroke-width="2.2" stroke-linecap="round"/><path d="M16 16.5l3 3 4-6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></span>
+        <span class="cat-body">
+          <h3>数学</h3>
+          <p>思い出すときっと持ちこたえる定義と法則。</p>
+          <span class="cat-count">5 パック</span>
+        </span>
+      </a>
+      <a class="cat-card" href="/ja/deck-packs/science/" style="--cat-h:#5aa8b8;--cat-text:#5aa8b8">
+        <span class="cat-cover" aria-hidden="true"></span>
+        <span class="cat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M9 3h6M10 3v5.5L4.8 18a2 2 0 0 0 1.8 3h10.8a2 2 0 0 0 1.8-3L14 8.5V3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M7.5 14h9" stroke-width="2" stroke-linecap="round"/></svg></span>
+        <span class="cat-body">
+          <h3>理科</h3>
+          <p>細胞から原子まで、用語とプロセス。</p>
+          <span class="cat-count">5 パック</span>
+        </span>
+      </a>
+      <a class="cat-card" href="/ja/deck-packs/history/" style="--cat-h:#c9a05a;--cat-text:#c9a05a">
+        <span class="cat-cover" aria-hidden="true"></span>
+        <span class="cat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16" stroke-width="2" stroke-linecap="round" fill="none"/><path d="M4 21h16M9 7h6M9 11h6M9 15h6" stroke-width="2" stroke-linecap="round"/></svg></span>
+        <span class="cat-body">
+          <h3>歴史</h3>
+          <p>覚えておきたい年号・人物・出来事。</p>
+          <span class="cat-count">5 パック</span>
+        </span>
+      </a>
+      <a class="cat-card" href="/ja/deck-packs/languages/" style="--cat-h:#9a86c8;--cat-text:#ab9cd6">
+        <span class="cat-cover" aria-hidden="true"></span>
+        <span class="cat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 12a8 8 0 1 0-3.1 6.3L21 20l-.9-3.2A8 8 0 0 0 21 12z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M8 10h8M8 14h5" stroke-width="2" stroke-linecap="round"/></svg></span>
+        <span class="cat-body">
+          <h3>言語</h3>
+          <p>確実に残る基本語彙。</p>
+          <span class="cat-count">20 パック</span>
+        </span>
+      </a>
+      </div>
+    </section>
+    <p class="footer-note" style="margin-top:4rem;padding-bottom:1rem">すべてのパックは CC0 — 自由に利用・共有・改変できます。</p>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-social">
+      <span class="footer-social-title">フォロー＆コミュニティ</span>
+      <div class="footer-social-links">
+        <a href="https://youtube.com/@AnkiTovApp" target="_blank" rel="noopener noreferrer" class="footer-social-link">YouTube</a>
+        <a href="https://ankitov.com/blog" class="footer-social-link">ブログ</a>
+        <a href="https://facebook.com/AnkiTovApp" target="_blank" rel="noopener noreferrer" class="footer-social-link">Facebook</a>
+        <a href="https://discord.gg/ankitov" target="_blank" rel="noopener noreferrer" class="footer-social-link">Discord</a>
+        <a href="https://github.com/yitzhakbg/AnkiTov" target="_blank" rel="noopener noreferrer" class="footer-social-link">GitHub</a>
+        <a href="https://x.com/AnkiTovApp" target="_blank" rel="noopener noreferrer" class="footer-social-link">X (Twitter)</a>
+        <a href="https://ankitov.com" id="sibling-link" class="footer-social-link">Official site</a>
+      </div>
+    </div>
+    <p>© 2026 AnkiTov Project</p>
+    <p><a href="/privacy.html">プライバシーポリシー</a></p>
+    <p class="footer-note">本サイトはサードパーティのリソースを読み込まず、クッキーも設定しません。</p>
+  </footer>
+</body>
+</html>

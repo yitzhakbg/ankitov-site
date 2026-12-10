@@ -4,9 +4,10 @@ deploy.sh
 serve-nocache.py
 scripts/
 tests/
-img/overview__*.mp4
-SETUP-CHECKLIST.md
+worker.js
 wrangler.jsonc
+wrangler.preview.jsonc
+SETUP-CHECKLIST.md
 .assetsignore
 .wrangler
 .DS_Store

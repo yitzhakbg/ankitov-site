@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="SVC_PAGE_TITLE">AnkiTov Services — Managed Practice for Schools | AnkiTov</title>
+  <meta data-i18n="SVC_META_DESC" name="description" content="Run spaced repetition beside your teaching, not inside it. AnkiTov hosts the practice slot, generates each student's daily study capsule, and reports which gaps are closing. Flat per-school pricing, no purchase order required.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="canonical" href="https://ankitov.org/services">
+
+  <link rel="alternate" hreflang="en" href="https://ankitov.org/en/services.html">
+  <link rel="alternate" hreflang="fr" href="https://ankitov.org/fr/services.html">
+  <link rel="alternate" hreflang="he" href="https://ankitov.org/he/services.html">
+  <link rel="alternate" hreflang="es" href="https://ankitov.org/es/services.html">
+  <link rel="alternate" hreflang="de" href="https://ankitov.org/de/services.html">
+  <link rel="alternate" hreflang="it" href="https://ankitov.org/it/services.html">
+  <link rel="alternate" hreflang="pt" href="https://ankitov.org/pt/services.html">
+  <link rel="alternate" hreflang="ru" href="https://ankitov.org/ru/services.html">
+  <link rel="alternate" hreflang="zh" href="https://ankitov.org/zh/services.html">
+  <link rel="alternate" hreflang="ja" href="https://ankitov.org/services">
+  <link rel="alternate" hreflang="ko" href="https://ankitov.org/ko/services.html">
+  <link rel="alternate" hreflang="ar" href="https://ankitov.org/ar/services.html">
+  <link rel="alternate" hreflang="hi" href="https://ankitov.org/hi/services.html">
+  <link rel="alternate" hreflang="x-default" href="https://ankitov.org/services">
+  <meta property="og:title" content="AnkiTov Services — Managed Practice for Schools">
+  <meta property="og:description" content="Run spaced repetition beside your teaching, not inside it. Flat per-school pricing, no purchase order required.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ankitov.org/services">
+  <meta name="twitter:card" content="summary">
+
+  <style>
+    /* T-188 orphan doctrine: pretty wrapping on block prose (best-effort
+       orphan avoidance); hard bindings via <span class="nb"> where pretty can't. */
+    p, li, dd, dt, blockquote, figcaption, summary, td, th, label,
+    h1, h2, h3, h4, h5, h6 { text-wrap: pretty; }
+
+    /* Self-contained: mirrors the landing palette (specs/launch/site/styles.css)
+       without an external file, so this page works anywhere the bundle lands. */
+    :root {
+      --bg: #1e2823;
+      --ink: #d9e2db;
+      --muted: #9db0a4;
+      --accent: #2e8b57;
+      --accent-dark: #4fc98a;
+      --card: #263230;
+      --border: #34423a;
+      color-scheme: dark;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1e2823;
+        --ink: #d9e2db;
+        --muted: #9db0a4;
+        --card: #263230;
+        --border: #34423a;
+        color-scheme: dark;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 1.25rem; }
+    .wrap-narrow { max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+
+    header.site {
+      border-bottom: 1px solid var(--border);
+      background: var(--card);
+    }
+    header.site .wrap {
+      display: flex; align-items: center; justify-content: space-between;
+      padding-top: 1rem; padding-bottom: 1rem; gap: 1rem; flex-wrap: wrap;
+    }
+    .brand { font-weight: 700; font-size: 1.15rem; letter-spacing: -0.01em; }
+    .brand a { color: var(--ink); text-decoration: none; }
+    nav a {
+      color: var(--muted); text-decoration: none; margin-left: 1.25rem;
+      font-size: 0.95rem;
+    }
+    nav a:hover { color: var(--accent-dark); }
+
+    .eyebrow {
+      text-transform: uppercase; letter-spacing: 0.08em;
+      font-size: 0.78rem; font-weight: 700; color: var(--accent-dark);
+      margin: 0 0 0.75rem;
+    }
+    h1 { font-size: 2.4rem; line-height: 1.15; letter-spacing: -0.02em; margin: 0 0 1rem; }
+    h2 { font-size: 1.6rem; letter-spacing: -0.015em; margin: 3rem 0 0.75rem; }
+    h3 { font-size: 1.1rem; margin: 0 0 0.5rem; }
+    p { margin: 0 0 1rem; }
+    .lede { font-size: 1.15rem; color: var(--muted); }
+
+    .hero { padding: 3.5rem 0 2.5rem; }
+    .hero-note {
+      margin-top: 1.5rem; padding: 0.9rem 1.1rem;
+      background: var(--card); border: 1px solid var(--border);
+      border-left: 3px solid var(--accent); border-radius: 6px;
+      font-size: 0.95rem; color: var(--muted);
+    }
+
+    /* ---- Tier table ---- */
+    .tiers {
+      display: grid; gap: 1rem; margin: 1.5rem 0 0;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+    .tier {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 10px; padding: 1.4rem; display: flex; flex-direction: column;
+    }
+    .tier.featured { border-color: var(--accent); border-width: 2px; }
+    .tier .t-name { font-weight: 700; font-size: 1.05rem; }
+    .tier .t-price {
+      font-size: 1.9rem; font-weight: 700; letter-spacing: -0.02em;
+      margin: 0.5rem 0 0.1rem; color: var(--accent-dark);
+    }
+    .tier .t-price small { font-size: 0.9rem; font-weight: 500; color: var(--muted); letter-spacing: 0; }
+    .tier .t-for { font-size: 0.85rem; color: var(--muted); margin-bottom: 1rem; }
+    .tier ul { margin: 0; padding-left: 1.1rem; font-size: 0.93rem; }
+    .tier li { margin-bottom: 0.4rem; }
+    .tier li::marker { color: var(--accent); }
+
+    /* ---- Plain definition list ---- */
+    dl.facts { margin: 1.25rem 0 0; }
+    dl.facts dt {
+      font-weight: 700; margin-top: 1.1rem; font-size: 0.95rem;
+    }
+    dl.facts dd { margin: 0.2rem 0 0; color: var(--muted); font-size: 0.97rem; }
+
+    /* ---- Callout ---- */
+    .callout {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 10px; padding: 1.5rem; margin: 2rem 0;
+    }
+    .callout.accent { border-left: 3px solid var(--accent); }
+
+    /* ---- Not-sold list ---- */
+    ul.not-sold { list-style: none; padding: 0; margin: 1rem 0 0; columns: 2; gap: 2rem; }
+    ul.not-sold li { padding-left: 1.6rem; position: relative; margin-bottom: 0.6rem; color: var(--muted); }
+    ul.not-sold li::before {
+      content: "\2715"; position: absolute; left: 0; top: 0;
+      color: var(--muted); font-weight: 700;
+    }
+    @media (max-width: 640px) { ul.not-sold { columns: 1; } }
+
+    /* ---- Steps ---- */
+    ol.steps { counter-reset: step; list-style: none; padding: 0; margin: 1.5rem 0 0; }
+    ol.steps li {
+      counter-increment: step; position: relative;
+      padding-left: 2.75rem; margin-bottom: 1.25rem;
+    }
+    ol.steps li::before {
+      content: counter(step); position: absolute; left: 0; top: 0;
+      width: 2rem; height: 2rem; border-radius: 50%;
+      background: var(--accent); color: #fff;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700; font-size: 0.9rem;
+    }
+    ol.steps strong { display: block; }
+
+    /* ---- FAQ ---- */
+    .faq details {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 8px; padding: 1rem 1.15rem; margin-bottom: 0.75rem;
+    }
+    .faq summary { cursor: pointer; font-weight: 600; }
+    .faq details p { margin: 0.85rem 0 0; color: var(--muted); font-size: 0.95rem; }
+
+    /* ---- CTA / form ---- */
+    .cta {
+      background: var(--card); border: 2px solid var(--accent);
+      border-radius: 10px; padding: 1.75rem; margin: 2.5rem 0;
+    }
+    label { display: block; font-weight: 600; font-size: 0.92rem; margin-bottom: 0.35rem; }
+    input, select {
+      width: 100%; padding: 0.65rem 0.75rem; margin-bottom: 1rem;
+      border: 1px solid var(--border); border-radius: 6px;
+      background: var(--bg); color: var(--ink); font-size: 0.95rem;
+      font-family: inherit;
+    }
+    input:focus, select:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+    button {
+      background: var(--accent-dark); color: #fff; border: 0;
+      padding: 0.75rem 1.4rem; border-radius: 6px;
+      font-size: 0.98rem; font-weight: 600; cursor: pointer;
+      font-family: inherit;
+    }
+    button:hover { background: var(--accent); }
+    .fineprint { font-size: 0.85rem; color: var(--muted); margin-top: 1rem; }
+
+    footer.site {
+      border-top: 1px solid var(--border); margin-top: 3rem;
+      padding: 2rem 0; font-size: 0.9rem; color: var(--muted);
+    }
+    footer.site a { color: var(--muted); }
+  
+    /* ---- language switcher ---- */
+    .lang { display: flex; flex-wrap: wrap; gap: 0.35rem; justify-content: flex-end; }
+    .lang-btn { border: 1px solid var(--border); background: var(--bg); color: var(--muted);
+      border-radius: 999px; padding: 0.2rem 0.6rem; font-size: 0.78rem; cursor: pointer; }
+    .lang-btn:hover { color: var(--accent-dark); border-color: var(--accent); }
+    .lang-btn.is-active { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+    .lang-btn:focus-visible { outline: 2px solid var(--accent-dark); outline-offset: 2px; }
+    header.site .wrap { flex-wrap: wrap; }
+</style>
+  <script type="application/ld+json" id="ldjson-ankitov">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://ankitov.org/#organization",
+        "name": "AnkiTov",
+        "url": "https://ankitov.org/",
+        "logo": "https://ankitov.org/favicon.svg",
+        "sameAs": [
+          "https://github.com/yitzhakbg/AnkiTov",
+          "https://www.youtube.com/@AnkiTovApp",
+          "https://x.com/AnkiTovApp",
+          "https://www.facebook.com/AnkiTovApp",
+          "https://discord.gg/ankitov",
+          "https://ankitov.com/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://ankitov.org/#website",
+        "url": "https://ankitov.org/",
+        "name": "AnkiTov",
+        "publisher": { "@id": "https://ankitov.org/#organization" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "AnkiTov",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Linux, macOS, Windows",
+        "url": "https://ankitov.org/",
+        "downloadUrl": "https://github.com/yitzhakbg/AnkiTov/releases/latest",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "author": { "@id": "https://ankitov.org/#organization" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <span class="brand"><a href="/index.html">AnkiTov</a></span>
+    <nav>
+      <a href="/index.html" data-i18n="SVC_NAV_OVERVIEW">Overview</a>
+      <a href="/services.html" data-i18n="SVC_NAV_SERVICES">Services</a>
+      <a href="/continuity.html" data-i18n="SVC_NAV_CONTINUITY">Continuity</a>
+      <a href="/privacy.html" data-i18n="SVC_NAV_PRIVACY">Privacy</a>
+      <a href="/self-register.html" data-i18n="SVC_NAV_SELFHOST">Self-host</a>
+    </nav>
+    <div class="lang" id="lang-nav" aria-label="Language" role="group"></div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="wrap hero">
+    <p class="eyebrow" data-i18n="SVC_EYEBROW">Managed services</p>
+    <h1 data-i18n="SVC_H1">Spaced repetition runs at its own pace &mdash; beside your teaching, not inside it.</h1>
+    <p class="lede" data-i18n="SVC_LEDE">You choose the material that has already been taught. AnkiTov hosts the practice
+      slot, generates each student's own daily study capsule, and shows which gaps are
+      closing. Teachers do not run sessions, monitor students, or prepare anything.</p>
+
+    <div class="hero-note">
+      <strong data-i18n="SVC_HERO_NOTE_TITLE">Who this is for.</strong> <span data-i18n="SVC_HERO_NOTE_BODY">The person who runs an existing unassigned
+      period &mdash; a counselor, a learning-support or lab staffer, an advisor.
+      Teachers choose material once and then leave it alone. No purchase order, no
+      district procurement, no new software for the school to administer.
+    </span></div>
+  </section>
+
+  <!-- ===================== WHAT IT IS ===================== -->
+  <section class="wrap-narrow">
+    <h2 data-i18n="SVC_WHAT_TITLE">What you actually get</h2>
+    <p data-i18n="SVC_WHAT_LEDE">
+      The free core is the whole engine, and it is yours to run yourself. The paid
+      service is the part that costs you nothing but money: someone else runs the
+      servers, the backups, the certificates, and the container pipeline.
+    </p>
+    <dl class="facts">
+      <dt data-i18n="SVC_F1_DT">One slot, already on your timetable</dt>
+      <dd data-i18n="SVC_F1_DD">An unassigned period &mdash; study hall, advisory, flex, library. No lesson time is taken. No new subject is introduced.</dd>
+
+      <dt data-i18n="SVC_F2_DT">A study capsule per student, generated daily</dt>
+      <dd data-i18n="SVC_F2_DD">Previously-taught material, ordered by memory decay, sized to the length of the slot. Students practise beside the timetable, at their own pace.</dd>
+
+      <dt data-i18n="SVC_F3_DT">Roster in, report out</dt>
+      <dd data-i18n="SVC_F3_DD">Import your roster from a spreadsheet. Get a per-student and per-cohort PDF and CSV showing practice consistency and where retention is thin.</dd>
+
+      <dt data-i18n="SVC_F4_DT">Nothing to install on a student device</dt>
+      <dd data-i18n="SVC_F4_DD">Students open a browser. Or they practise on their own phone or laptop against the same collection &mdash; their choice, their schedule.</dd>
+
+      <dt data-i18n="SVC_F5_DT">No new hardware, no IT ticket</dt>
+      <dd data-i18n="SVC_F5_DD">No GPU server, no WebRTC proxy, no certificates, no container fleet to maintain. If it breaks, it is ours.</dd>
+    </dl>
+  </section>
+
+  <!-- ===================== PRICING ===================== -->
+  <section class="wrap">
+    <h2 data-i18n="SVC_PRICING_TITLE">Pricing</h2>
+    <p class="lede" data-i18n="SVC_PRICING_LEDE">Flat, per school, per term, priced close to cost. Sized to fit a discretionary
+      budget and close in days &mdash; not a procurement cycle.</p>
+
+    <div class="tiers">
+      <div class="tier">
+        <div class="t-name" data-i18n="SVC_T0_NAME">Self-host</div>
+        <div class="t-price">$0 <small data-i18n="SVC_T0_PER">forever</small></div>
+        <div class="t-for" data-i18n="SVC_T0_FOR">For anyone who would rather run it themselves.</div>
+        <ul>
+          <li data-i18n="SVC_T0_F1">Full backend &mdash; AGPL-3.0</li>
+          <li data-i18n="SVC_T0_F2">Study capsule engine &amp; reporting</li>
+          <li data-i18n="SVC_T0_F3">Session driver addon</li>
+          <li data-i18n="SVC_T0_F4">Streamed-in-browser container</li>
+          <li data-i18n="SVC_T0_F5">Seed decks &mdash; CC0</li>
+          <li data-i18n="SVC_T0_F6">13 interface languages</li>
+        </ul>
+      </div>
+
+      <div class="tier featured">
+        <div class="t-name" data-i18n="SVC_T1_NAME">Managed Period &mdash; Room</div>
+        <div class="t-price">$240 <small data-i18n="SVC_T1_PER">/ term</small></div>
+        <div class="t-for" data-i18n="SVC_T1_FOR">One unassigned period. Up to 40 students.</div>
+        <ul>
+          <li data-i18n="SVC_T1_F1">Everything in Self-host, hosted by us</li>
+          <li data-i18n="SVC_T1_F2">One room, roster import</li>
+          <li data-i18n="SVC_T1_F3">Daily capsule generation per student</li>
+          <li data-i18n="SVC_T1_F4">Weekly progress view for the staffer</li>
+          <li data-i18n="SVC_T1_F5">Per-student PDF &amp; CSV export</li>
+          <li data-i18n="SVC_T1_F6">Backups &amp; uptime taken care of</li>
+        </ul>
+      </div>
+
+      <div class="tier">
+        <div class="t-name" data-i18n="SVC_T2_NAME">Managed Period &mdash; School</div>
+        <div class="t-price">$690 <small data-i18n="SVC_T2_PER">/ term</small></div>
+        <div class="t-for" data-i18n="SVC_T2_FOR">Several periods. Up to 300 students.</div>
+        <ul>
+          <li data-i18n="SVC_T2_F1">Everything in Room</li>
+          <li data-i18n="SVC_T2_F2">Multiple rooms</li>
+          <li data-i18n="SVC_T2_F3">Roster sync from your system</li>
+          <li data-i18n="SVC_T2_F4">Staff console &amp; compliance export</li>
+          <li data-i18n="SVC_T2_F5">Continuity at volume</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="callout accent">
+      <h3 data-i18n="SVC_CONT_TITLE">Continuity &mdash; $29 per incoming student</h3>
+      <p data-i18n="SVC_CONT_BODY">For the student joining you mid-year, or entering after a placement test. Upload
+        their prior collection (or nothing at all) and you get a gap diagnostic plus a
+        sequenced catch-up capsule, drawn only from material they have already been
+        taught &mdash; plus a one-page PDF for the family.</p>
+      <p style="margin-bottom:0">
+        <a href="/continuity.html" data-i18n="SVC_CONT_LINK">How Continuity works &rarr;</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== HOW IT WORKS ===================== -->
+  <section class="wrap-narrow">
+    <h2 data-i18n="SVC_STEPS_TITLE">How a term goes</h2>
+    <ol class="steps">
+      <li>
+        <strong data-i18n="SVC_STEP1">You choose the material, once.</strong> <span data-i18n="SVC_STEP1_D">You point AnkiTov at decks of material already taught this year, or use the bundled subject decks. That is the entire teacher involvement.</span>
+      </li>
+      <li>
+        <strong data-i18n="SVC_STEP2">You import the roster.</strong> <span data-i18n="SVC_STEP2_D">A spreadsheet, or a sync from your student system. Students are added to a room; they are not individually configured.</span>
+      </li>
+      <li>
+        <strong data-i18n="SVC_STEP3">The slot runs itself.</strong> <span data-i18n="SVC_STEP3_D">Each student's capsule is generated from their own collection, time-boxed to the slot, and ordered by what they are about to forget. Staggered slots mean nobody needs a server per student.</span>
+      </li>
+      <li>
+        <strong data-i18n="SVC_STEP4">You see what closed and what didn't.</strong> <span data-i18n="SVC_STEP4_D">Practice consistency, thin-retention areas, and who has drifted off the regime. Export it for the department head, the family, or the file.</span>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ===================== WHAT WE DON'T SELL ===================== -->
+  <section class="wrap-narrow">
+    <h2 data-i18n="SVC_NOTSOLD_TITLE">What we do not sell</h2>
+    <p data-i18n="SVC_NOTSOLD_LEDE">Some of these are asked for. None of them are in the price, and none of them will
+      be added to justify a higher one.</p>
+    <ul class="not-sold">
+      <li data-i18n="SVC_NOSOLD_1">Live supervision or video walls of students</li>
+      <li data-i18n="SVC_NOSOLD_2">Certificates, badges, or proof-of-mastery credentials</li>
+      <li data-i18n="SVC_NOSOLD_3">A content marketplace or deck resale</li>
+      <li data-i18n="SVC_NOSOLD_4">Anti-piracy or DRM on your own material</li>
+      <li data-i18n="SVC_NOSOLD_5">Pay-per-answer or usage metering</li>
+      <li data-i18n="SVC_NOSOLD_6">AI-written or AI-rewritten cards</li>
+      <li data-i18n="SVC_NOSOLD_7">Anything requiring a district procurement cycle</li>
+    </ul>
+
+    <div class="callout">
+      <p style="margin:0">
+        <strong data-i18n="SVC_CLAIM_TITLE">One claim only.</strong> <span data-i18n="SVC_CLAIM_BODY">Spaced repetition works. We do not claim it
+        raises grades, invents a method, or does anything Anki does not already do. What
+        we add is delivery &mdash; it runs in a browser, beside the timetable, without
+        anyone having to administer it.
+      </span></p>
+    </div>
+  </section>
+
+  <!-- ===================== FAQ ===================== -->
+  <section class="wrap-narrow faq">
+    <h2 data-i18n="SVC_FAQ_TITLE">Questions institutions actually ask</h2>
+
+    <details>
+      <summary data-i18n="SVC_FAQ1_Q">Does a teacher have to do anything?</summary>
+      <p data-i18n="SVC_FAQ1_A">One thing, once: choose the material to be practised. After that, sessions run themselves at the student's own pace. Teachers are not asked to run, watch, or prepare practice &mdash; that is the whole design.</p>
+    </details>
+
+    <details>
+      <summary data-i18n="SVC_FAQ2_Q">How do we buy this without a purchase order?</summary>
+      <p data-i18n="SVC_FAQ2_A">Both managed tiers are a flat per-term figure sized for a discretionary budget. Tell us what you need below and we invoice it. If it turns out your institution does need a formal agreement, we will say so rather than let you find out later.</p>
+    </details>
+
+    <details>
+      <summary data-i18n="SVC_FAQ3_Q">What happens to student data?</summary>
+      <p data-i18n-html="SVC_FAQ3_A">It stays on infrastructure we operate, isolated per student, and is not sold, profiled, or sent to third-party model providers. The self-host tier never touches our servers at all. See the <a href="/privacy.html">privacy page</a>.</p>
+    </details>
+
+    <details>
+      <summary data-i18n="SVC_FAQ4_Q">Do students have to install anything?</summary>
+      <p data-i18n="SVC_FAQ4_A">No. The default is a browser. Students who prefer their own device can point Anki at the same collection and practise on a phone or laptop on their own schedule &mdash; no re-import, no export.</p>
+    </details>
+
+    <details>
+      <summary data-i18n="SVC_FAQ5_Q">What if we already have our own decks?</summary>
+      <p data-i18n="SVC_FAQ5_A">Most institutions do, and that is the intended case. AnkiTov does not author material &mdash; it verifies, sequences, and delivers what you already teach. You keep authorship and the licence.</p>
+    </details>
+
+    <details>
+      <summary data-i18n="SVC_FAQ6_Q">Is this a district product?</summary>
+      <p data-i18n="SVC_FAQ6_A">No. It is built to close on a discretionary budget in days. District-scale procurement is a different motion with a different timeline; we will not pretend otherwise.</p>
+    </details>
+
+    <details>
+      <summary data-i18n="SVC_FAQ7_Q">What does the service actually cost us to run?</summary>
+      <p data-i18n="SVC_FAQ7_A">Less than the fee, by design. That is why the price is flat rather than metered: we would rather be inexpensive and predictable than clever. If a period needs to be staggered to stay inside that, we stagger it &mdash; we do not raise the price.</p>
+    </details>
+  </section>
+
+  <!-- ===================== ORDER ===================== -->
+  <section class="wrap-narrow">
+    <div class="cta" id="start">
+      <h3 style="margin-top:0" data-i18n="SVC_CTA_TITLE">Start a term, or ask us something first</h3>
+      <p data-i18n="SVC_CTA_BODY">Tell us roughly how many students and how many periods. We will confirm which
+        tier fits and send an invoice &mdash; there is no card checkout and no automated
+        billing to get tangled in.</p>
+      <form method="post" action="/api/v1/public/service-inquiry" novalidate>
+        <label for="org" data-i18n="SVC_FORM_ORG">Institution or centre</label>
+        <input id="org" name="org" type="text" autocomplete="organization" required>
+
+        <label for="email" data-i18n="SVC_FORM_EMAIL">Work email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+
+        <label for="size" data-i18n="SVC_FORM_SIZE">Students in the slot</label>
+        <select id="size" name="size">
+          <option value="under-40" data-i18n="SVC_FORM_SIZE1">Under 40</option>
+          <option value="40-300" data-i18n="SVC_FORM_SIZE2">40 &ndash; 300</option>
+          <option value="over-300" data-i18n="SVC_FORM_SIZE3">Over 300</option>
+          <option value="unknown" data-i18n="SVC_FORM_SIZE4">Not sure yet</option>
+        </select>
+
+        <label for="interest" data-i18n="SVC_FORM_INTEREST">What are you looking at?</label>
+        <select id="interest" name="interest">
+          <option value="managed-period" data-i18n="SVC_FORM_INTEREST1">Managed Period &mdash; a running practice slot</option>
+          <option value="continuity" data-i18n="SVC_FORM_INTEREST2">Continuity &mdash; incoming students</option>
+          <option value="self-host" data-i18n="SVC_FORM_INTEREST3">Self-hosting &mdash; technical questions</option>
+          <option value="not-sure" data-i18n="SVC_FORM_INTEREST4">Not sure which applies</option>
+        </select>
+
+        <label for="note" data-i18n="SVC_FORM_NOTE">Anything else</label>
+        <input id="note" name="note" type="text" data-i18n-placeholder="SVC_FORM_NOTE_PH" placeholder="Optional">
+
+        <button type="submit" data-i18n="SVC_FORM_SEND">Send</button>
+
+        <p class="fineprint" data-i18n="SVC_FINEPRINT">This form asks us to contact you. It does not create an account, and it is not
+          a purchase order. The self-host tier needs no sign-up at all.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p>
+      <span data-i18n="SVC_FOOTER_NOTE">AnkiTov &mdash; self-hosted and managed spaced repetition for education.</span>
+      &nbsp;&middot;&nbsp;
+      <a href="/index.html" data-i18n="SVC_NAV_OVERVIEW">Overview</a> &nbsp;&middot;&nbsp;
+      <a href="/services.html" data-i18n="SVC_NAV_SERVICES">Services</a> &nbsp;&middot;&nbsp;
+      <a href="/continuity.html" data-i18n="SVC_NAV_CONTINUITY">Continuity</a> &nbsp;&middot;&nbsp;
+      <a href="/privacy.html" data-i18n="SVC_NAV_PRIVACY">Privacy</a> &nbsp;&middot;&nbsp;
+      <a href="/self-register.html" data-i18n="SVC_NAV_SELFHOST">Self-host</a>
+    </p>
+  </div>
+  <p class="footer-note"><a href="https://ankitov.com" id="sibling-link">Official site</a></p>
+</footer>
+
+
+<script src="/orphan-guard.js"></script>
+  <script>
+(() => {
+  'use strict';
+  const LOCALES = [{ code: 'en', native: 'English' }, { code: 'fr', native: 'Français' }, { code: 'he', native: 'עברית' }, { code: 'es', native: 'Español' }, { code: 'de', native: 'Deutsch' }, { code: 'it', native: 'Italiano' }, { code: 'pt', native: 'Português' }, { code: 'ru', native: 'Русский' }, { code: 'zh', native: '中文' }, { code: 'ja', native: '日本語' }, { code: 'ko', native: '한국어' }, { code: 'ar', native: 'العربية' }, { code: 'hi', native: 'हिन्दी' }];
+  const RTL = new Set(['ar', 'he']);
+  let currentLang = 'en';
+
+  function apply(locale) {
+    currentLang = locale;
+    const html = document.documentElement;
+    html.lang = locale;
+    html.dir = RTL.has(locale) ? 'rtl' : 'ltr';
+    fetch('/services-locales/' + locale + '.json', { cache: 'no-cache' })
+      .then(r => r.ok ? r.json() : Promise.reject(r.status))
+      .then(msgs => paint(msgs))
+      .catch(() => paint({}));   // offline / file:// -> keep inline EN
+  }
+
+  function paint(msgs) {
+    for (const el of document.querySelectorAll('[data-i18n]')) {
+      const v = msgs[el.getAttribute('data-i18n')];
+      if (typeof v === 'string' && v.trim()) el.textContent = v;
+    }
+    for (const el of document.querySelectorAll('[data-i18n-html]')) {
+      const v = msgs[el.getAttribute('data-i18n-html')];
+      if (typeof v === 'string' && v.trim()) el.innerHTML = v;
+    }
+    for (const el of document.querySelectorAll('[data-i18n-placeholder]')) {
+      const v = msgs[el.getAttribute('data-i18n-placeholder')];
+      if (typeof v === 'string' && v.trim()) el.setAttribute('placeholder', v);
+    }
+    const t = msgs.SVC_PAGE_TITLE;
+    if (typeof t === 'string' && t.trim()) document.title = t;
+    const d = msgs.SVC_META_DESC;
+    if (typeof d === 'string' && d.trim()) {
+      const m = document.querySelector('meta[name="description"]');
+      if (m) m.setAttribute('content', d);
+    }
+    buildLangNav();
+    if (window.__orphanGuardRun) window.__orphanGuardRun();
+  }
+
+  function buildLangNav() {
+    const nav = document.getElementById('lang-nav');
+    if (!nav) return;
+    nav.innerHTML = '';
+    for (const l of LOCALES) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'lang-btn' + (l.code === currentLang ? ' is-active' : '');
+      btn.title = l.native;
+      btn.textContent = l.native;
+      btn.setAttribute('aria-pressed', l.code === currentLang ? 'true' : 'false');
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        try { localStorage.setItem('ankitov-lang', l.code); } catch (_) {}
+        apply(l.code);
+      });
+      nav.appendChild(btn);
+    }
+  }
+
+  function init() {
+    const qp = new URLSearchParams(window.location.search).get('lang');
+    const seg = location.pathname.split('/').filter(Boolean)[0];
+    let stored = null;
+    try { stored = localStorage.getItem('ankitov-lang'); } catch (_) {}
+    const codes = LOCALES.map(l => l.code);
+    const locale = codes.includes(qp) ? qp
+                 : codes.includes(seg) ? seg
+                 : codes.includes(stored) ? stored : 'en';
+    apply(locale);
+  }
+
+  window.AnkiTovServices = { apply, getLang: () => currentLang };
+  document.readyState === 'loading'
+    ? document.addEventListener('DOMContentLoaded', init)
+    : init();
+})();
+</script>
+
+</body>
+</html>

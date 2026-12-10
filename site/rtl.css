@@ -1,0 +1,17 @@
+/* RTL enhancements for Hebrew & Arabic */
+body[dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+}
+
+[dir="rtl"] .hero-visual .card-bg-2 {
+  transform: rotate(-5deg) translateY(12px) translateX(-12px);
+}
+
+[dir="rtl"] .hero-visual .card-bg-1 {
+  transform: rotate(2.5deg) translateY(6px) translateX(6px);
+}
+
+[dir="rtl"] .lang {
+  justify-content: flex-start;
+}

@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
-# Publish the ankitov.org WAITING page (replaces any live site content).
-# Usage: CLOUDFLARE_API_TOKEN=$(security find-generic-password \
-#          -s Cloudflare_AnkiTov_Dual_Entity_Token -w) ./deploy-waiting.sh
+# Publish the ankitov.org WAITING page (overwrites live site content).
+# Usage: CLOUDFLARE_API_TOKEN=<token> ./deploy-waiting.sh
+# NOTE: obsolete since the community site went live — kept for reference only;
+# site/deploy.sh is the production deploy path.
 set -euo pipefail
 cd "$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 [ -n "${CLOUDFLARE_API_TOKEN:-}" ] || { echo "Set CLOUDFLARE_API_TOKEN (see header)"; exit 1; }

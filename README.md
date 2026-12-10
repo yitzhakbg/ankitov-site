@@ -33,18 +33,18 @@ On every push and PR:
    globally + `<span class="nb">` hard bindings; never bare `&nbsp;` —
    Chromium breaks lines at `&nbsp;` under `text-wrap: pretty`).
 2. **Link check** — internal links/anchors hard-fail; external links warn.
-3. **Deploy** (push to `main` only) — waiting overlay pre-launch, real site
-   post-launch, followed by a curl verification of the live domain.
+3. **Deploy** (push to `main` only, when `SITE_LAUNCH_ENABLED=true`) — deploy
+   `site/` and curl-verify the live domain (`/` and `/deck-packs/` → 200,
+   `/deploy.sh` → 404, `www` → 301). With the variable unset the job is skipped.
 
-## Relationship to the AnkiTov monorepo (staging)
+## Relationship to the upstream staging copy
 
-The private AnkiTov monorepo (`AnkiTov-C`, `specs/launch/site-org/`) is the
-**staging ground**: the working copy where iterations are developed and
-previewed locally (no-cache preview server on `:8098`). Changes graduate to
-this repo — this repo is the source of truth that deploys. The staging copy
-keeps the internal-only files that must never be published here
-(`SETUP-CHECKLIST.md`, `.wrangler/` state) and the deploy credentials
-(macOS Keychain `Cloudflare_AnkiTov_Dual_Entity_Token`).
+The upstream AnkiTov development tree is the **staging ground**: the working
+copy where iterations are developed and previewed locally (no-cache preview
+server on `:8098`). Changes graduate to this repo — this repo is the source of
+truth that deploys. The staging copy keeps internal-only files that must never
+be published here (`SETUP-CHECKLIST.md`, `.wrangler/` state) and the deploy
+credentials (a Cloudflare API token supplied via `CLOUDFLARE_API_TOKEN`).
 
 ## License
 

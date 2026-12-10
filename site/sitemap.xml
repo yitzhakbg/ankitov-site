@@ -1,23 +1,382 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://ankitov.org/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://ankitov.org/about.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://ankitov.org/community.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://ankitov.org/blog.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <url>
+        <loc>https://ankitov.org/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ankitov.org/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://ankitov.org/fr/"/>
+        <xhtml:link rel="alternate" hreflang="he" href="https://ankitov.org/he/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://ankitov.org/es/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://ankitov.org/de/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://ankitov.org/it/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://ankitov.org/pt/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ankitov.org/ru/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://ankitov.org/zh/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://ankitov.org/ja/"/>
+        <xhtml:link rel="alternate" hreflang="ko" href="https://ankitov.org/ko/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://ankitov.org/ar/"/>
+        <xhtml:link rel="alternate" hreflang="hi" href="https://ankitov.org/hi/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://ankitov.org/"/>
+        <lastmod>2026-11-13</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+    </url>
+    <url>
+            <loc>https://ankitov.org/hi/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://ankitov.org/"/>
+            <xhtml:link rel="alternate" hreflang="fr" href="https://ankitov.org/fr/"/>
+            <xhtml:link rel="alternate" hreflang="he" href="https://ankitov.org/he/"/>
+            <xhtml:link rel="alternate" hreflang="es" href="https://ankitov.org/es/"/>
+            <xhtml:link rel="alternate" hreflang="de" href="https://ankitov.org/de/"/>
+            <xhtml:link rel="alternate" hreflang="it" href="https://ankitov.org/it/"/>
+            <xhtml:link rel="alternate" hreflang="pt" href="https://ankitov.org/pt/"/>
+            <xhtml:link rel="alternate" hreflang="ru" href="https://ankitov.org/ru/"/>
+            <xhtml:link rel="alternate" hreflang="zh" href="https://ankitov.org/zh/"/>
+            <xhtml:link rel="alternate" hreflang="ja" href="https://ankitov.org/ja/"/>
+            <xhtml:link rel="alternate" hreflang="ko" href="https://ankitov.org/ko/"/>
+            <xhtml:link rel="alternate" hreflang="ar" href="https://ankitov.org/ar/"/>
+            <xhtml:link rel="alternate" hreflang="hi" href="https://ankitov.org/hi/"/>
+            <xhtml:link rel="alternate" hreflang="x-default" href="https://ankitov.org/"/>
+            <lastmod>2026-11-12</lastmod>
+            <changefreq>weekly</changefreq>
+            <priority>1.0</priority>
+        </url>
+    <url>
+            <loc>https://ankitov.org/ar/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://ankitov.org/"/>
+            <xhtml:link rel="alternate" hreflang="fr" href="https://ankitov.org/fr/"/>
+            <xhtml:link rel="alternate" hreflang="he" href="https://ankitov.org/he/"/>
+            <xhtml:link rel="alternate" hreflang="es" href="https://ankitov.org/es/"/>
+            <xhtml:link rel="alternate" hreflang="de" href="https://ankitov.org/de/"/>
+            <xhtml:link rel="alternate" hreflang="it" href="https://ankitov.org/it/"/>
+            <xhtml:link rel="alternate" hreflang="pt" href="https://ankitov.org/pt/"/>
+            <xhtml:link rel="alternate" hreflang="ru" href="https://ankitov.org/ru/"/>
+            <xhtml:link rel="alternate" hreflang="zh" href="https://ankitov.org/zh/"/>
+            <xhtml:link rel="alternate" hreflang="ja" href="https://ankitov.org/ja/"/>
+            <xhtml:link rel="alternate" hreflang="ko" href="https://ankitov.org/ko/"/>
+            <xhtml:link rel="alternate" hreflang="ar" href="https://ankitov.org/ar/"/>
+            <xhtml:link rel="alternate" hreflang="hi" href="https://ankitov.org/hi/"/>
+            <xhtml:link rel="alternate" hreflang="x-default" href="https://ankitov.org/"/>
+            <lastmod>2026-11-12</lastmod>
+            <changefreq>weekly</changefreq>
+            <priority>1.0</priority>
+        </url>
+    <url>
+            <loc>https://ankitov.org/ko/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://ankitov.org/"/>
+            <xhtml:link rel="alternate" hreflang="fr" href="https://ankitov.org/fr/"/>
+            <xhtml:link rel="alternate" hreflang="he" href="https://ankitov.org/he/"/>
+            <xhtml:link rel="alternate" hreflang="es" href="https://ankitov.org/es/"/>
+            <xhtml:link rel="alternate" hreflang="de" href="https://ankitov.org/de/"/>
+            <xhtml:link rel="alternate" hreflang="it" href="https://ankitov.org/it/"/>
+            <xhtml:link rel="alternate" hreflang="pt" href="https://ankitov.org/pt/"/>
+            <xhtml:link rel="alternate" hreflang="ru" href="https://ankitov.org/ru/"/>
+            <xhtml:link rel="alternate" hreflang="zh" href="https://ankitov.org/zh/"/>
+            <xhtml:link rel="alternate" hreflang="ja" href="https://ankitov.org/ja/"/>
+            <xhtml:link rel="alternate" hreflang="ko" href="https://ankitov.org/ko/"/>
+            <xhtml:link rel="alternate" hreflang="ar" href="https://ankitov.org/ar/"/>
+            <xhtml:link rel="alternate" hreflang="hi" href="https://ankitov.org/hi/"/>
+            <xhtml:link rel="alternate" hreflang="x-default" href="https://ankitov.org/"/>
+            <lastmod>2026-11-12</lastmod>
+            <changefreq>weekly</changefreq>
+            <priority>1.0</priority>
+        </url>
+    <url>
+            <loc>https://ankitov.org/ja/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://ankitov.org/"/>
+            <xhtml:link rel="alternate" hreflang="fr" href="https://ankitov.org/fr/"/>
+            <xhtml:link rel="alternate" hreflang="he" href="https://ankitov.org/he/"/>
+            <xhtml:link rel="alternate" hreflang="es" href="https://ankitov.org/es/"/>
+            <xhtml:link rel="alternate" hreflang="de" href="https://ankitov.org/de/"/>
+            <xhtml:link rel="alternate" hreflang="it" href="https://ankitov.org/it/"/>
+            <xhtml:link rel="alternate" hreflang="pt" href="https://ankitov.org/pt/"/>
+            <xhtml:link rel="alternate" hreflang="ru" href="https://ankitov.org/ru/"/>
+            <xhtml:link rel="alternate" hreflang="zh" href="https://ankitov.org/zh/"/>
+            <xhtml:link rel="alternate" hreflang="ja" href="https://ankitov.org/ja/"/>
+            <xhtml:link rel="alternate" hreflang="ko" href="https://ankitov.org/ko/"/>
+            <xhtml:link rel="alternate" hreflang="ar" href="https://ankitov.org/ar/"/>
+            <xhtml:link rel="alternate" hreflang="hi" href="https://ankitov.org/hi/"/>
+            <xhtml:link rel="alternate" hreflang="x-default" href="https://ankitov.org/"/>
+            <lastmod>2026-11-12</lastmod>
+            <changefreq>weekly</changefreq>
+            <priority>1.0</priority>
+        </url>
+    <url>
+            <loc>https://ankitov.org/zh/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://ankitov.org/"/>
+            <xhtml:link rel="alternate" hreflang="fr" href="https://ankitov.org/fr/"/>
+            <xhtml:link rel="alternate" hreflang="he" href="https://ankitov.org/he/"/>
+            <xhtml:link rel="alternate" hreflang="es" href="https://ankitov.org/es/"/>
+            <xhtml:link rel="alternate" hreflang="de" href="https://ankitov.org/de/"/>
+            <xhtml:link rel="alternate" hreflang="it" href="https://ankitov.org/it/"/>
+            <xhtml:link rel="alternate" hreflang="pt" href="https://ankitov.org/pt/"/>
+            <xhtml:link rel="alternate" hreflang="ru" href="https://ankitov.org/ru/"/>
+            <xhtml:link rel="alternate" hreflang="zh" href="https://ankitov.org/zh/"/>
+            <xhtml:link rel="alternate" hreflang="ja" href="https://ankitov.org/ja/"/>
+            <xhtml:link rel="alternate" hreflang="ko" href="https://ankitov.org/ko/"/>
+            <xhtml:link rel="alternate" hreflang="ar" href="https://ankitov.org/ar/"/>
+            <xhtml:link rel="alternate" hreflang="hi" href="https://ankitov.org/hi/"/>
+            <xhtml:link rel="alternate" hreflang="x-default" href="https://ankitov.org/"/>
+            <lastmod>2026-11-12</lastmod>
+            <changefreq>weekly</changefreq>
+            <priority>1.0</priority>
+        </url>
+    <url>
+            <loc>https://ankitov.org/ru/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://ankitov.org/"/>
+            <xhtml:link rel="alternate" hreflang="fr" href="https://ankitov.org/fr/"/>
+            <xhtml:link rel="alternate" hreflang="he" href="https://ankitov.org/he/"/>
+            <xhtml:link rel="alternate" hreflang="es" href="https://ankitov.org/es/"/>
+            <xhtml:link rel="alternate" hreflang="de" href="https://ankitov.org/de/"/>
+            <xhtml:link rel="alternate" hreflang="it" href="https://ankitov.org/it/"/>
+            <xhtml:link rel="alternate" hreflang="pt" href="https://ankitov.org/pt/"/>
+            <xhtml:link rel="alternate" hreflang="ru" href="https://ankitov.org/ru/"/>
+            <xhtml:link rel="alternate" hreflang="zh" href="https://ankitov.org/zh/"/>
+            <xhtml:link rel="alternate" hreflang="ja" href="https://ankitov.org/ja/"/>
+            <xhtml:link rel="alternate" hreflang="ko" href="https://ankitov.org/ko/"/>
+            <xhtml:link rel="alternate" hreflang="ar" href="https://ankitov.org/ar/"/>
+            <xhtml:link rel="alternate" hreflang="hi" href="https://ankitov.org/hi/"/>
+            <xhtml:link rel="alternate" hreflang="x-default" href="https://ankitov.org/"/>
+            <lastmod>2026-11-12</lastmod>
+            <changefreq>weekly</changefreq>
+            <priority>1.0</priority>
+        </url>
+    <url>
+            <loc>https://ankitov.org/pt/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://ankitov.org/"/>
+            <xhtml:link rel="alternate" hreflang="fr" href="https://ankitov.org/fr/"/>
+            <xhtml:link rel="alternate" hreflang="he" href="https://ankitov.org/he/"/>
+            <xhtml:link rel="alternate" hreflang="es" href="https://ankitov.org/es/"/>
+            <xhtml:link rel="alternate" hreflang="de" href="https://ankitov.org/de/"/>
+            <xhtml:link rel="alternate" hreflang="it" href="https://ankitov.org/it/"/>
+            <xhtml:link rel="alternate" hreflang="pt" href="https://ankitov.org/pt/"/>
+            <xhtml:link rel="alternate" hreflang="ru" href="https://ankitov.org/ru/"/>
+            <xhtml:link rel="alternate" hreflang="zh" href="https://ankitov.org/zh/"/>
+            <xhtml:link rel="alternate" hreflang="ja" href="https://ankitov.org/ja/"/>
+            <xhtml:link rel="alternate" hreflang="ko" href="https://ankitov.org/ko/"/>
+            <xhtml:link rel="alternate" hreflang="ar" href="https://ankitov.org/ar/"/>
+            <xhtml:link rel="alternate" hreflang="hi" href="https://ankitov.org/hi/"/>
+            <xhtml:link rel="alternate" hreflang="x-default" href="https://ankitov.org/"/>
+            <lastmod>2026-11-12</lastmod>
+            <changefreq>weekly</changefreq>
+            <priority>1.0</priority>
+        </url>
+    <url>
+            <loc>https://ankitov.org/it/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://ankitov.org/"/>
+            <xhtml:link rel="alternate" hreflang="fr" href="https://ankitov.org/fr/"/>
+            <xhtml:link rel="alternate" hreflang="he" href="https://ankitov.org/he/"/>
+            <xhtml:link rel="alternate" hreflang="es" href="https://ankitov.org/es/"/>
+            <xhtml:link rel="alternate" hreflang="de" href="https://ankitov.org/de/"/>
+            <xhtml:link rel="alternate" hreflang="it" href="https://ankitov.org/it/"/>
+            <xhtml:link rel="alternate" hreflang="pt" href="https://ankitov.org/pt/"/>
+            <xhtml:link rel="alternate" hreflang="ru" href="https://ankitov.org/ru/"/>
+            <xhtml:link rel="alternate" hreflang="zh" href="https://ankitov.org/zh/"/>
+            <xhtml:link rel="alternate" hreflang="ja" href="https://ankitov.org/ja/"/>
+            <xhtml:link rel="alternate" hreflang="ko" href="https://ankitov.org/ko/"/>
+            <xhtml:link rel="alternate" hreflang="ar" href="https://ankitov.org/ar/"/>
+            <xhtml:link rel="alternate" hreflang="hi" href="https://ankitov.org/hi/"/>
+            <xhtml:link rel="alternate" hreflang="x-default" href="https://ankitov.org/"/>
+            <lastmod>2026-11-12</lastmod>
+            <changefreq>weekly</changefreq>
+            <priority>1.0</priority>
+        </url>
+    <url>
+            <loc>https://ankitov.org/es/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://ankitov.org/"/>
+            <xhtml:link rel="alternate" hreflang="fr" href="https://ankitov.org/fr/"/>
+            <xhtml:link rel="alternate" hreflang="he" href="https://ankitov.org/he/"/>
+            <xhtml:link rel="alternate" hreflang="es" href="https://ankitov.org/es/"/>
+            <xhtml:link rel="alternate" hreflang="de" href="https://ankitov.org/de/"/>
+            <xhtml:link rel="alternate" hreflang="it" href="https://ankitov.org/it/"/>
+            <xhtml:link rel="alternate" hreflang="pt" href="https://ankitov.org/pt/"/>
+            <xhtml:link rel="alternate" hreflang="ru" href="https://ankitov.org/ru/"/>
+            <xhtml:link rel="alternate" hreflang="zh" href="https://ankitov.org/zh/"/>
+            <xhtml:link rel="alternate" hreflang="ja" href="https://ankitov.org/ja/"/>
+            <xhtml:link rel="alternate" hreflang="ko" href="https://ankitov.org/ko/"/>
+            <xhtml:link rel="alternate" hreflang="ar" href="https://ankitov.org/ar/"/>
+            <xhtml:link rel="alternate" hreflang="hi" href="https://ankitov.org/hi/"/>
+            <xhtml:link rel="alternate" hreflang="x-default" href="https://ankitov.org/"/>
+            <lastmod>2026-11-12</lastmod>
+            <changefreq>weekly</changefreq>
+            <priority>1.0</priority>
+        </url>
+    <url>
+            <loc>https://ankitov.org/fr/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://ankitov.org/"/>
+            <xhtml:link rel="alternate" hreflang="fr" href="https://ankitov.org/fr/"/>
+            <xhtml:link rel="alternate" hreflang="he" href="https://ankitov.org/he/"/>
+            <xhtml:link rel="alternate" hreflang="es" href="https://ankitov.org/es/"/>
+            <xhtml:link rel="alternate" hreflang="de" href="https://ankitov.org/de/"/>
+            <xhtml:link rel="alternate" hreflang="it" href="https://ankitov.org/it/"/>
+            <xhtml:link rel="alternate" hreflang="pt" href="https://ankitov.org/pt/"/>
+            <xhtml:link rel="alternate" hreflang="ru" href="https://ankitov.org/ru/"/>
+            <xhtml:link rel="alternate" hreflang="zh" href="https://ankitov.org/zh/"/>
+            <xhtml:link rel="alternate" hreflang="ja" href="https://ankitov.org/ja/"/>
+            <xhtml:link rel="alternate" hreflang="ko" href="https://ankitov.org/ko/"/>
+            <xhtml:link rel="alternate" hreflang="ar" href="https://ankitov.org/ar/"/>
+            <xhtml:link rel="alternate" hreflang="hi" href="https://ankitov.org/hi/"/>
+            <xhtml:link rel="alternate" hreflang="x-default" href="https://ankitov.org/"/>
+            <lastmod>2026-11-12</lastmod>
+            <changefreq>weekly</changefreq>
+            <priority>1.0</priority>
+        </url>
+    <url>
+            <loc>https://ankitov.org/de/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://ankitov.org/"/>
+            <xhtml:link rel="alternate" hreflang="fr" href="https://ankitov.org/fr/"/>
+            <xhtml:link rel="alternate" hreflang="he" href="https://ankitov.org/he/"/>
+            <xhtml:link rel="alternate" hreflang="es" href="https://ankitov.org/es/"/>
+            <xhtml:link rel="alternate" hreflang="de" href="https://ankitov.org/de/"/>
+            <xhtml:link rel="alternate" hreflang="it" href="https://ankitov.org/it/"/>
+            <xhtml:link rel="alternate" hreflang="pt" href="https://ankitov.org/pt/"/>
+            <xhtml:link rel="alternate" hreflang="ru" href="https://ankitov.org/ru/"/>
+            <xhtml:link rel="alternate" hreflang="zh" href="https://ankitov.org/zh/"/>
+            <xhtml:link rel="alternate" hreflang="ja" href="https://ankitov.org/ja/"/>
+            <xhtml:link rel="alternate" hreflang="ko" href="https://ankitov.org/ko/"/>
+            <xhtml:link rel="alternate" hreflang="ar" href="https://ankitov.org/ar/"/>
+            <xhtml:link rel="alternate" hreflang="hi" href="https://ankitov.org/hi/"/>
+            <xhtml:link rel="alternate" hreflang="x-default" href="https://ankitov.org/"/>
+            <lastmod>2026-11-12</lastmod>
+            <changefreq>weekly</changefreq>
+            <priority>1.0</priority>
+        </url>
+    <url>
+            <loc>https://ankitov.org/he/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://ankitov.org/"/>
+            <xhtml:link rel="alternate" hreflang="fr" href="https://ankitov.org/fr/"/>
+            <xhtml:link rel="alternate" hreflang="he" href="https://ankitov.org/he/"/>
+            <xhtml:link rel="alternate" hreflang="es" href="https://ankitov.org/es/"/>
+            <xhtml:link rel="alternate" hreflang="de" href="https://ankitov.org/de/"/>
+            <xhtml:link rel="alternate" hreflang="it" href="https://ankitov.org/it/"/>
+            <xhtml:link rel="alternate" hreflang="pt" href="https://ankitov.org/pt/"/>
+            <xhtml:link rel="alternate" hreflang="ru" href="https://ankitov.org/ru/"/>
+            <xhtml:link rel="alternate" hreflang="zh" href="https://ankitov.org/zh/"/>
+            <xhtml:link rel="alternate" hreflang="ja" href="https://ankitov.org/ja/"/>
+            <xhtml:link rel="alternate" hreflang="ko" href="https://ankitov.org/ko/"/>
+            <xhtml:link rel="alternate" hreflang="ar" href="https://ankitov.org/ar/"/>
+            <xhtml:link rel="alternate" hreflang="hi" href="https://ankitov.org/hi/"/>
+            <xhtml:link rel="alternate" hreflang="x-default" href="https://ankitov.org/"/>
+            <lastmod>2026-11-12</lastmod>
+            <changefreq>weekly</changefreq>
+            <priority>1.0</priority>
+        </url>
+    <url>
+        <loc>https://ankitov.org/services</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ankitov.org/services"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://ankitov.org/fr/services.html"/>
+        <xhtml:link rel="alternate" hreflang="he" href="https://ankitov.org/he/services.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://ankitov.org/es/services.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://ankitov.org/de/services.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://ankitov.org/it/services.html"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://ankitov.org/pt/services.html"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ankitov.org/ru/services.html"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://ankitov.org/zh/services.html"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://ankitov.org/ja/services.html"/>
+        <xhtml:link rel="alternate" hreflang="ko" href="https://ankitov.org/ko/services.html"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://ankitov.org/ar/services.html"/>
+        <xhtml:link rel="alternate" hreflang="hi" href="https://ankitov.org/hi/services.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://ankitov.org/services"/>
+        <lastmod>2026-11-12</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://ankitov.org/privacy</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ankitov.org/privacy"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://ankitov.org/fr/privacy.html"/>
+        <xhtml:link rel="alternate" hreflang="he" href="https://ankitov.org/he/privacy.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://ankitov.org/es/privacy.html"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://ankitov.org/de/privacy.html"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://ankitov.org/it/privacy.html"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://ankitov.org/pt/privacy.html"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ankitov.org/ru/privacy.html"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://ankitov.org/zh/privacy.html"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://ankitov.org/ja/privacy.html"/>
+        <xhtml:link rel="alternate" hreflang="ko" href="https://ankitov.org/ko/privacy.html"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://ankitov.org/ar/privacy.html"/>
+        <xhtml:link rel="alternate" hreflang="hi" href="https://ankitov.org/hi/privacy.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://ankitov.org/privacy"/>
+        <lastmod>2026-11-12</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
+        <loc>https://ankitov.org/self-register</loc>
+        <lastmod>2026-11-12</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://ankitov.org/continuity</loc>
+        <lastmod>2026-11-12</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+    </url>
+<!-- deck-packs:start -->
+  <url><loc>https://ankitov.org/ar/deck-packs/</loc></url>
+  <url><loc>https://ankitov.org/ar/deck-packs/history/</loc></url>
+  <url><loc>https://ankitov.org/ar/deck-packs/languages/</loc></url>
+  <url><loc>https://ankitov.org/ar/deck-packs/math/</loc></url>
+  <url><loc>https://ankitov.org/ar/deck-packs/science/</loc></url>
+  <url><loc>https://ankitov.org/de/deck-packs/</loc></url>
+  <url><loc>https://ankitov.org/de/deck-packs/history/</loc></url>
+  <url><loc>https://ankitov.org/de/deck-packs/languages/</loc></url>
+  <url><loc>https://ankitov.org/de/deck-packs/math/</loc></url>
+  <url><loc>https://ankitov.org/de/deck-packs/science/</loc></url>
+  <url><loc>https://ankitov.org/deck-packs/</loc></url>
+  <url><loc>https://ankitov.org/deck-packs/history/</loc></url>
+  <url><loc>https://ankitov.org/deck-packs/languages/</loc></url>
+  <url><loc>https://ankitov.org/deck-packs/math/</loc></url>
+  <url><loc>https://ankitov.org/deck-packs/science/</loc></url>
+  <url><loc>https://ankitov.org/es/deck-packs/</loc></url>
+  <url><loc>https://ankitov.org/es/deck-packs/history/</loc></url>
+  <url><loc>https://ankitov.org/es/deck-packs/languages/</loc></url>
+  <url><loc>https://ankitov.org/es/deck-packs/math/</loc></url>
+  <url><loc>https://ankitov.org/es/deck-packs/science/</loc></url>
+  <url><loc>https://ankitov.org/fr/deck-packs/</loc></url>
+  <url><loc>https://ankitov.org/fr/deck-packs/history/</loc></url>
+  <url><loc>https://ankitov.org/fr/deck-packs/languages/</loc></url>
+  <url><loc>https://ankitov.org/fr/deck-packs/math/</loc></url>
+  <url><loc>https://ankitov.org/fr/deck-packs/science/</loc></url>
+  <url><loc>https://ankitov.org/he/deck-packs/</loc></url>
+  <url><loc>https://ankitov.org/he/deck-packs/history/</loc></url>
+  <url><loc>https://ankitov.org/he/deck-packs/languages/</loc></url>
+  <url><loc>https://ankitov.org/he/deck-packs/math/</loc></url>
+  <url><loc>https://ankitov.org/he/deck-packs/science/</loc></url>
+  <url><loc>https://ankitov.org/hi/deck-packs/</loc></url>
+  <url><loc>https://ankitov.org/hi/deck-packs/history/</loc></url>
+  <url><loc>https://ankitov.org/hi/deck-packs/languages/</loc></url>
+  <url><loc>https://ankitov.org/hi/deck-packs/math/</loc></url>
+  <url><loc>https://ankitov.org/hi/deck-packs/science/</loc></url>
+  <url><loc>https://ankitov.org/it/deck-packs/</loc></url>
+  <url><loc>https://ankitov.org/it/deck-packs/history/</loc></url>
+  <url><loc>https://ankitov.org/it/deck-packs/languages/</loc></url>
+  <url><loc>https://ankitov.org/it/deck-packs/math/</loc></url>
+  <url><loc>https://ankitov.org/it/deck-packs/science/</loc></url>
+  <url><loc>https://ankitov.org/ja/deck-packs/</loc></url>
+  <url><loc>https://ankitov.org/ja/deck-packs/history/</loc></url>
+  <url><loc>https://ankitov.org/ja/deck-packs/languages/</loc></url>
+  <url><loc>https://ankitov.org/ja/deck-packs/math/</loc></url>
+  <url><loc>https://ankitov.org/ja/deck-packs/science/</loc></url>
+  <url><loc>https://ankitov.org/ko/deck-packs/</loc></url>
+  <url><loc>https://ankitov.org/ko/deck-packs/history/</loc></url>
+  <url><loc>https://ankitov.org/ko/deck-packs/languages/</loc></url>
+  <url><loc>https://ankitov.org/ko/deck-packs/math/</loc></url>
+  <url><loc>https://ankitov.org/ko/deck-packs/science/</loc></url>
+  <url><loc>https://ankitov.org/pt/deck-packs/</loc></url>
+  <url><loc>https://ankitov.org/pt/deck-packs/history/</loc></url>
+  <url><loc>https://ankitov.org/pt/deck-packs/languages/</loc></url>
+  <url><loc>https://ankitov.org/pt/deck-packs/math/</loc></url>
+  <url><loc>https://ankitov.org/pt/deck-packs/science/</loc></url>
+  <url><loc>https://ankitov.org/ru/deck-packs/</loc></url>
+  <url><loc>https://ankitov.org/ru/deck-packs/history/</loc></url>
+  <url><loc>https://ankitov.org/ru/deck-packs/languages/</loc></url>
+  <url><loc>https://ankitov.org/ru/deck-packs/math/</loc></url>
+  <url><loc>https://ankitov.org/ru/deck-packs/science/</loc></url>
+  <url><loc>https://ankitov.org/zh/deck-packs/</loc></url>
+  <url><loc>https://ankitov.org/zh/deck-packs/history/</loc></url>
+  <url><loc>https://ankitov.org/zh/deck-packs/languages/</loc></url>
+  <url><loc>https://ankitov.org/zh/deck-packs/math/</loc></url>
+  <url><loc>https://ankitov.org/zh/deck-packs/science/</loc></url>
+<!-- deck-packs:end -->
 </urlset>

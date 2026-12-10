@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+    <link rel="canonical" href="https://ankitov.org/continuity">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Continuity — An AnkiTov gap diagnostic for incoming students</title>
+  <meta name="description" content="A student joins mid-year or enters after a placement test. Upload their prior collection and get a practice-gap diagnostic plus a sequenced catch-up capsule, drawn only from material they have already been taught.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <style>
+    /* T-188 orphan doctrine: pretty wrapping on block prose (best-effort
+       orphan avoidance); hard bindings via <span class="nb"> where pretty can't. */
+    p, li, dd, dt, blockquote, figcaption, summary, td, th, label,
+    h1, h2, h3, h4, h5, h6 { text-wrap: pretty; }
+
+    /* Self-contained: mirrors the landing palette (specs/launch/site/styles.css)
+       without an external file, so this page works anywhere the bundle lands. */
+    :root {
+      --bg: #1e2823;
+      --ink: #d9e2db;
+      --muted: #9db0a4;
+      --accent: #2e8b57;
+      --accent-dark: #4fc98a;
+      --card: #263230;
+      --border: #34423a;
+      color-scheme: dark;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1e2823;
+        --ink: #d9e2db;
+        --muted: #9db0a4;
+        --card: #263230;
+        --border: #34423a;
+        color-scheme: dark;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 1.25rem; }
+    .wrap-narrow { max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+
+    header.site { border-bottom: 1px solid var(--border); background: var(--card); }
+    header.site .wrap {
+      display: flex; align-items: center; justify-content: space-between;
+      padding-top: 1rem; padding-bottom: 1rem; gap: 1rem; flex-wrap: wrap;
+    }
+    .brand { font-weight: 700; font-size: 1.15rem; }
+    .brand a { color: var(--ink); text-decoration: none; }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 1.25rem; font-size: 0.95rem; }
+    nav a:hover { color: var(--accent-dark); }
+
+    .eyebrow {
+      text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.78rem;
+      font-weight: 700; color: var(--accent-dark); margin: 0 0 0.75rem;
+    }
+    h1 { font-size: 2.3rem; line-height: 1.15; letter-spacing: -0.02em; margin: 0 0 1rem; }
+    h2 { font-size: 1.55rem; letter-spacing: -0.015em; margin: 3rem 0 0.75rem; }
+    h3 { font-size: 1.08rem; margin: 0 0 0.5rem; }
+    p { margin: 0 0 1rem; }
+    .lede { font-size: 1.13rem; color: var(--muted); }
+
+    .hero { padding: 3.5rem 0 2rem; }
+
+    .callout {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 10px; padding: 1.5rem; margin: 2rem 0;
+    }
+    .callout.accent { border-left: 3px solid var(--accent); }
+    .callout.plain { background: transparent; border-style: dashed; }
+
+    ol.steps { counter-reset: step; list-style: none; padding: 0; margin: 1.5rem 0 0; }
+    ol.steps li { counter-increment: step; position: relative; padding-left: 2.75rem; margin-bottom: 1.25rem; }
+    ol.steps li::before {
+      content: counter(step); position: absolute; left: 0; top: 0;
+      width: 2rem; height: 2rem; border-radius: 50%;
+      background: var(--accent); color: #fff;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700; font-size: 0.9rem;
+    }
+    ol.steps strong { display: block; }
+
+    dl.facts { margin: 1.25rem 0 0; }
+    dl.facts dt { font-weight: 700; margin-top: 1.1rem; font-size: 0.95rem; }
+    dl.facts dd { margin: 0.2rem 0 0; color: var(--muted); font-size: 0.97rem; }
+
+    .price-band {
+      background: var(--card); border: 2px solid var(--accent);
+      border-radius: 10px; padding: 1.75rem; margin: 2rem 0;
+      display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; justify-content: space-between;
+    }
+    .price-band .amt { font-size: 2rem; font-weight: 700; color: var(--accent-dark); letter-spacing: -0.02em; }
+    .price-band .amt small { font-size: 0.9rem; font-weight: 500; color: var(--muted); letter-spacing: 0; }
+
+    button, a.btn {
+      background: var(--accent-dark); color: #fff; border: 0;
+      padding: 0.75rem 1.4rem; border-radius: 6px;
+      font-size: 0.98rem; font-weight: 600; cursor: pointer;
+      font-family: inherit; text-decoration: none; display: inline-block;
+    }
+    button:hover, a.btn:hover { background: var(--accent); }
+
+    ul.plain { padding-left: 1.15rem; margin: 0.75rem 0 0; }
+    ul.plain li { margin-bottom: 0.45rem; }
+    ul.plain li::marker { color: var(--accent); }
+
+    .fineprint { font-size: 0.87rem; color: var(--muted); margin-top: 1rem; }
+
+    footer.site {
+      border-top: 1px solid var(--border); margin-top: 3rem;
+      padding: 2rem 0; font-size: 0.9rem; color: var(--muted);
+    }
+    footer.site a { color: var(--muted); }
+  </style>
+  <script type="application/ld+json" id="ldjson-ankitov">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://ankitov.org/#organization",
+        "name": "AnkiTov",
+        "url": "https://ankitov.org/",
+        "logo": "https://ankitov.org/favicon.svg",
+        "sameAs": [
+          "https://github.com/yitzhakbg/AnkiTov",
+          "https://www.youtube.com/@AnkiTovApp",
+          "https://x.com/AnkiTovApp",
+          "https://www.facebook.com/AnkiTovApp",
+          "https://discord.gg/ankitov",
+          "https://ankitov.com/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://ankitov.org/#website",
+        "url": "https://ankitov.org/",
+        "name": "AnkiTov",
+        "publisher": { "@id": "https://ankitov.org/#organization" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "AnkiTov",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Linux, macOS, Windows",
+        "url": "https://ankitov.org/",
+        "downloadUrl": "https://github.com/yitzhakbg/AnkiTov/releases/latest",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "author": { "@id": "https://ankitov.org/#organization" }
+      }
+    ]
+  }
+  </script>
+  <script src="/orphan-guard.js" defer></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <span class="brand"><a href="/index.html">AnkiTov</a></span>
+    <nav>
+      <a href="/index.html">Overview</a>
+      <a href="/services.html">Services</a>
+      <a href="/continuity.html">Continuity</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/self-register.html">Self-host</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="wrap-narrow hero">
+    <p class="eyebrow">Continuity</p>
+    <h1>The student who joins you mid-year already has gaps. Now you can see which.</h1>
+    <p class="lede">
+      A transfer or a post-placement intake hands you a student with a history you cannot
+      read: unknown material, unknown decay, no idea what is about to be forgotten.
+      Continuity turns that into one diagnostic and one sequenced catch-up capsule &mdash;
+      built only from material they have already been taught.
+    </p>
+  </section>
+
+  <!-- ===================== THE PROBLEM ===================== -->
+  <section class="wrap-narrow">
+    <h2>Why intake is the expensive part</h2>
+    <p>
+      When a student arrives after a placement test or a mid-year transfer, the question
+      that shapes everything downstream is not <em>"can they keep up?"</em> It is
+      <em>"what do they already hold, and what has quietly slipped?"</em>
+    </p>
+    <p>Today that gets answered by guesswork:</p>
+    <ul class="plain">
+      <li>The advisor constructs a provisional plan from the placement test alone &mdash;
+          which measures ability, not what has decayed.</li>
+      <li>The student receives a broad re-teaching of material that may already be
+          secure, which costs hours they did not need to spend.</li>
+      <li>Or nothing is diagnosed, the student disengages, and the loss shows up months
+          later as a retention problem with no visible cause.</li>
+    </ul>
+    <p>
+      Continuity answers the second question instead of the first. It reads the student's
+      own review history &mdash; not their ability &mdash; and reports where practice is
+      thin.
+    </p>
+  </section>
+
+  <!-- ===================== HOW ===================== -->
+  <section class="wrap-narrow">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li>
+        <strong>Upload the prior collection.</strong>
+        The student's existing <code>.anki2</code> or <code>.apkg</code>, with consent
+        from the student or guardian. No prior collection? The diagnostic still runs
+        against your own verified decks and tells you what is unknown rather than
+        guessing.
+      </li>
+      <li>
+        <strong>Read the diagnostic.</strong>
+        Practice consistency, retention curve, lapses, interval degradation, and a
+        gap analysis naming the specific material that has slipped. One page, readable
+        by an advisor rather than a data analyst.
+      </li>
+      <li>
+        <strong>Receive a catch-up capsule.</strong>
+        A time-boxed study capsule assembled from that gap set &mdash; ordered by memory
+        decay, drawn strictly from previously-taught material, and delivered to their
+        session. No teacher assembles it and no teacher has to review it.
+      </li>
+      <li>
+        <strong>Watch it close.</strong>
+        The capsule regenerates as the student practises. You see the gap close on the
+        same report, and you get a PDF you can put in the file or hand to the family.
+      </li>
+    </ol>
+  </section>
+
+  <!-- ===================== WHAT IT IS NOT ===================== -->
+  <section class="wrap-narrow">
+    <div class="callout plain">
+      <h3>What this is not</h3>
+      <p>
+        It is a <strong>practice-gap diagnosis and a catch-up plan</strong> &mdash; for the
+        institution, for the intake conversation, for deciding what to do first.
+      </p>
+      <p style="margin-bottom:0">
+        It is not a certificate, not a credential, and not evidence of attainment for any
+        examination body or external authority. We do not issue qualifications and we do
+        not imply that reviewing cards establishes one. If you need an assessment for
+        certification purposes, this is the wrong product and we will say so.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== WHY IT HOLDS ===================== -->
+  <section class="wrap-narrow">
+    <h2>Why it holds up</h2>
+    <dl class="facts">
+      <dt>It uses what already exists</dt>
+      <dd>No new content is written. AnkiTov verifies, sequences, and delivers material someone else already authored &mdash; and keeps authorship and licence where they were.</dd>
+
+      <dt>Nobody teaches anything new</dt>
+      <dd>Teachers are not involved in intake, in the capsule, or in the practice. That is what keeps the promise honest: this closes gaps in material already taught, at SRS pace, beside the timetable.</dd>
+
+      <dt>It does not require the institution to change shape</dt>
+      <dd>No new period carved out. No new reporting ritual for staff. The slot the
+          institution already has is where the capsule runs.</dd>
+
+      <dt>It works in the student's language</dt>
+      <dd>Interface and subject decks across thirteen languages, with the first wave
+          shipping in English, Hebrew, and French &mdash; which is where international
+          and language-school intake actually happens.</dd>
+
+      <dt>It is private by construction</dt>
+      <dd>The uploaded collection belongs to the student. It is analysed for the
+          institution that is admitting them, held for a defined window, and then
+          deleted. It is never used to train a model and never sold.</dd>
+    </dl>
+  </section>
+
+  <!-- ===================== PRICE ===================== -->
+  <section class="wrap-narrow">
+    <div class="price-band">
+      <div>
+        <div class="amt">$29 <small>/ incoming student</small></div>
+        <div class="fineprint" style="margin-top:0">
+          Diagnostic, catch-up capsule, and intake PDF. Multi-cohort and annual terms quoted.
+          Add-on to any managed tier; can also be run standalone.
+        </div>
+      </div>
+      <a class="btn" href="/services.html#start">Enquire about Continuity</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p>
+      AnkiTov &mdash; self-hosted and managed spaced repetition for education.
+      &nbsp;&middot;&nbsp;
+      <a href="/index.html">Overview</a> &nbsp;&middot;&nbsp;
+      <a href="/services.html">Services</a> &nbsp;&middot;&nbsp;
+      <a href="/continuity.html">Continuity</a> &nbsp;&middot;&nbsp;
+      <a href="/privacy.html">Privacy</a> &nbsp;&middot;&nbsp;
+      <a href="/self-register.html">Self-host</a>
+    </p>
+  </div>
+  <p class="footer-note"><a href="https://ankitov.com" id="sibling-link">Official site</a></p>
+</footer>
+
+</body>
+</html>

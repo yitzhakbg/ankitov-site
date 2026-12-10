@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+    <link rel="canonical" href="https://ankitov.org/self-register">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register your own school — AnkiTov</title>
+  <meta name="description" content="Adopt AnkiTov yourself: run the one-click local install to get a private instance on your own machine, then self-register as a student or teacher. No email, no invite, no API key.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <style>
+    /* T-188 orphan doctrine: pretty wrapping on block prose (best-effort
+       orphan avoidance); hard bindings via <span class="nb"> where pretty can't. */
+    p, li, dd, dt, blockquote, figcaption, summary, td, th, label,
+    h1, h2, h3, h4, h5, h6 { text-wrap: pretty; }
+
+    /* Self-contained: mirrors the landing palette (specs/launch/site/styles.css)
+       without an external file, so this page works anywhere the bundle lands. */
+    :root {
+      --bg: #1e2823;
+      --ink: #d9e2db;
+      --muted: #9db0a4;
+      --accent: #2e8b57;
+      --accent-dark: #4fc98a;
+      --card: #263230;
+      --border: #34423a;
+      color-scheme: dark;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1e2823;
+        --ink: #d9e2db;
+        --muted: #9db0a4;
+        --card: #263230;
+        --border: #34423a;
+        color-scheme: dark;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans Hebrew", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      padding-inline: 1.25rem;
+    }
+    main { max-width: 46rem; margin-inline: auto; }
+    .back { display: inline-block; margin-top: 1.25rem; font-size: 0.9rem; color: var(--muted); text-decoration: none; }
+    .back:hover { color: var(--accent-dark); }
+    .hero { padding-block: 2.5rem 1.5rem; }
+    .eyebrow { margin: 0 0 0.5rem; color: var(--muted); font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.08em; }
+    h1 { margin: 0 0 0.75rem; font-size: clamp(2rem, 7vw, 2.8rem); line-height: 1.1; }
+    .hero-sub { margin: 0 0 1.5rem; font-size: 1.05rem; color: var(--muted); max-width: 34rem; }
+    h2 { margin: 0 0 0.6rem; font-size: 1.35rem; }
+    .block {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      padding: 1.4rem 1.5rem;
+      margin-block: 1.1rem;
+    }
+    .block p { margin: 0 0 0.75rem; color: var(--muted); }
+    .block p:last-child { margin-block-end: 0; }
+    .step-number {
+      display: inline-block;
+      background: var(--accent);
+      color: #062b1a;
+      font-weight: 700;
+      font-size: 0.8rem;
+      padding: 0.1rem 0.55rem;
+      border-radius: 999px;
+      margin-inline-end: 0.5rem;
+      vertical-align: baseline;
+    }
+    code, pre {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+      font-size: 0.92em;
+      background: color-mix(in srgb, var(--accent) 12%, transparent);
+      border: 1px solid var(--border);
+      border-radius: 0.35rem;
+      padding: 0.1rem 0.35rem;
+    }
+    pre {
+      padding: 0.9rem 1rem;
+      overflow-x: auto;
+      margin: 0;
+      line-height: 1.5;
+      white-space: pre;
+    }
+    pre code { background: transparent; border: 0; padding: 0; }
+    ul.check { margin: 0; padding-inline-start: 1.25rem; }
+    ul.check li { margin-block: 0.4rem; color: var(--muted); }
+    .privacy { border-inline-start: 4px solid var(--accent); }
+    .note {
+      font-size: 0.85rem;
+      color: var(--muted);
+      border-inline-start: 3px solid var(--border);
+      padding-inline-start: 0.75rem;
+      margin-block-start: 0.9rem;
+    }
+    .site-footer {
+      max-width: 46rem;
+      margin-inline: auto;
+      padding-block: 1.75rem;
+      text-align: center;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .site-footer a { color: var(--accent-dark); text-decoration: none; }
+    .site-footer a:hover { color: var(--accent); }
+    .site-footer p { margin-block: 0.35rem; }
+  </style>
+  <script type="application/ld+json" id="ldjson-ankitov">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://ankitov.org/#organization",
+        "name": "AnkiTov",
+        "url": "https://ankitov.org/",
+        "logo": "https://ankitov.org/favicon.svg",
+        "sameAs": [
+          "https://github.com/yitzhakbg/AnkiTov",
+          "https://www.youtube.com/@AnkiTovApp",
+          "https://x.com/AnkiTovApp",
+          "https://www.facebook.com/AnkiTovApp",
+          "https://discord.gg/ankitov",
+          "https://ankitov.com/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://ankitov.org/#website",
+        "url": "https://ankitov.org/",
+        "name": "AnkiTov",
+        "publisher": { "@id": "https://ankitov.org/#organization" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "AnkiTov",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Linux, macOS, Windows",
+        "url": "https://ankitov.org/",
+        "downloadUrl": "https://github.com/yitzhakbg/AnkiTov/releases/latest",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "author": { "@id": "https://ankitov.org/#organization" }
+      }
+    ]
+  }
+  </script>
+  <script src="/orphan-guard.js" defer></script>
+</head>
+<body>
+  <header class="site-header" style="display:flex;align-items:center;justify-content:space-between;gap:1rem;max-width:46rem;margin-inline:auto;padding-block:1.25rem 0.5rem;">
+    <div class="brand" style="font-weight:700;font-size:1.15rem;">Anki<span style="color:var(--accent-dark);">Tov</span></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Self-host · Adopt it yourself</p>
+      <h1>Register your own school</h1>
+      <p class="hero-sub">You do <strong>not</strong> have to email us. A new school creates its own first accounts — on your machine, on your timeline. Two steps, and AnkiTov is yours.</p>
+    </section>
+
+    <section class="block">
+      <h2><span class="step-number">1</span> Run the one-click local install</h2>
+      <p>On the machine that will host the class (your laptop, a lab computer, or a school server), run the one-click local install. It starts a private AnkiTov instance on <code>127.0.0.1</code> — no domain, no cloud, no second port, no IT department.</p>
+<pre><code>$ ./install-locally.sh        # script (downloads &amp; starts it)
+# …or, if you already have the prebuilt local bundle:
+$ ankitov local start         # starts the private instance
+# …and, for a first look, the demo/practice deck set:
+$ ankitov local demo</code></pre>
+      <p class="note">If you have the prebuilt bundle (the one this page ships in), just extract it and start it — the same <code>ankitov local start</code> command works either way.</p>
+    </section>
+
+    <section class="block">
+      <h2><span class="step-number">2</span> Open it and self-register</h2>
+      <p>Once the instance is up, open it in a browser on that machine and self-register. The <code>/register</code> endpoint accepts <strong>student</strong> and <strong>teacher</strong> roles — you pick the role you need and you're in, immediately.</p>
+      <p>You do <strong>not</strong> need an admin to get started: a new school self-registers straight from the browser, with no invite, no API key, and no round-trip to us.</p>
+      <p class="note"><strong>About admin:</strong> the admin role is never self-assignable. When you're ready to go live with a real class, we provision the admin account on your behalf — that's the only step we own, and the only time you'll ever talk to us.</p>
+    </section>
+
+    <section class="block">
+      <h2>What you get</h2>
+      <ul class="check">
+        <li><strong>A private instance</strong> — running on your own machine at <code>127.0.0.1</code>, with none of your school's data anywhere else.</li>
+        <li><strong>Your students' decks</strong> — the full deck catalog, owned by your school, importable from your existing <code>.apkg</code> decks.</li>
+        <li><strong>The dashboard</strong> — enroll students, assign decks, and watch the class-level retention curve update live.</li>
+      </ul>
+    </section>
+
+    <section class="block privacy">
+      <h2>Privacy first, by design</h2>
+      <p>Because the instance lives on your machine, the study records of your students — including minors in your classroom — stay on your infrastructure. This page loads no trackers, sets no cookies, and makes no third-party calls.</p>
+    </section>
+
+    <p class="back"><a href="./">← Back to the landing page</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 AnkiTov Project</p>
+    <p><a href="privacy.html">Privacy Policy</a></p>
+    <p>This page loads no third-party resources and sets no cookies.</p>
+    <p class="footer-note"><a href="https://ankitov.com" id="sibling-link">Official site</a></p>
+</footer>
+</body>
+</html>
