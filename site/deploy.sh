@@ -19,9 +19,40 @@ cd "$SCRIPT_DIR"
 # Refuses to deploy while scripts/check-orphans.py reports findings.
 # Override for the owner only: ./deploy.sh --force-orphans (loud warning).
 FORCE_ORPHANS=0
-if [ "${1:-}" = "--force-orphans" ]; then
-  FORCE_ORPHANS=1
-  shift
+FORCE_I18N=0
+for arg in "$@"; do
+  case "$arg" in
+    --force-orphans) FORCE_ORPHANS=1 ;;
+    --force-i18n)    FORCE_I18N=1 ;;
+  esac
+done
+# --- T-192 i18n gate (pre-deploy) -------------------------------------------
+# An English copy change must land with its 12 translations. Refuses to deploy
+# stale locales or pre-rendered pages that disagree with locales/*.json.
+echo "=== i18n gate (T-192) ==="
+I18N_RC=0
+python3 scripts/i18n_check.py || I18N_RC=$?
+if [ "$I18N_RC" -eq 0 ]; then
+  python3 scripts/i18n_apply.py --check || I18N_RC=$?
+fi
+if [ "$I18N_RC" -eq 0 ]; then
+  python3 scripts/i18n_locale_check.py || I18N_RC=$?
+fi
+if [ "$I18N_RC" -ne 0 ]; then
+  if [ "$FORCE_I18N" -eq 1 ]; then
+    echo "" >&2
+    echo "⚠️  I18N OVERRIDE ACTIVE (--force-i18n): deploying with stale" >&2
+    echo "⚠️  locale translations. Visitors of the affected locales will" >&2
+    echo "⚠️  read outdated copy until the next translation run lands." >&2
+    echo "" >&2
+  else
+    echo "" >&2
+    echo "✋ Deploy REFUSED: i18n gate found stale locales (exit $I18N_RC)." >&2
+    echo "   Run: python3 scripts/i18n_translate.py --openrouter" >&2
+    echo "        python3 scripts/i18n_manifest.py --write" >&2
+    echo "   then commit the bundles + pages. Override: ./deploy.sh --force-i18n" >&2
+    exit "$I18N_RC"
+  fi
 fi
 
 echo "=== Orphaned-word gate (T-188) ==="

@@ -1,0 +1,6124 @@
+{
+  "generated_at": "2026-12-11T00:00:02+00:00",
+  "locales": {
+    "ar": {
+      "keys": {
+        "answer.f1.desc": {
+          "en": "b192790484a2",
+          "val": "73c09e0e370a"
+        },
+        "answer.f1.title": {
+          "en": "dba2dcaf3cb2",
+          "val": "f7a7ccf665e9"
+        },
+        "answer.f2.desc": {
+          "en": "1315f074ad3e",
+          "val": "12043e959a52"
+        },
+        "answer.f2.title": {
+          "en": "7db8fa569c3d",
+          "val": "131eeb8066bf"
+        },
+        "answer.f3.desc": {
+          "en": "4ee59c103d17",
+          "val": "5b46ffc8d3ce"
+        },
+        "answer.f3.title": {
+          "en": "f52e06762e6a",
+          "val": "fb354c7d6099"
+        },
+        "answer.f4.desc": {
+          "en": "d32db92dd431",
+          "val": "f9079624243e"
+        },
+        "answer.f4.title": {
+          "en": "d36d39ec6a20",
+          "val": "52ff754345f4"
+        },
+        "answer.subtitle": {
+          "en": "45ffe2e45a29",
+          "val": "43e7b7ab1744"
+        },
+        "answer.title": {
+          "en": "1934d5ad2e54",
+          "val": "a04114c8e72d"
+        },
+        "cta.primary": {
+          "en": "500bacba293b",
+          "val": "3d17b11ae444"
+        },
+        "cta.secondary": {
+          "en": "bb6c0c1870bc",
+          "val": "0446e0903b51"
+        },
+        "cta.subtitle": {
+          "en": "880832604592",
+          "val": "e0d2d3ea9090"
+        },
+        "cta.title": {
+          "en": "6de61472b1d6",
+          "val": "cb52013742a1"
+        },
+        "deckpacks.cat.history.desc": {
+          "en": "6a321fab68fb",
+          "val": "627ac4a65235"
+        },
+        "deckpacks.cat.history.title": {
+          "en": "0e7696009337",
+          "val": "7bd7b4542ce4"
+        },
+        "deckpacks.cat.languages.desc": {
+          "en": "79eb122e8898",
+          "val": "176cce14554c"
+        },
+        "deckpacks.cat.languages.title": {
+          "en": "318655cea4bd",
+          "val": "7d626ef01d2b"
+        },
+        "deckpacks.cat.math.desc": {
+          "en": "9f4ed0ef87ad",
+          "val": "bc610b7a887d"
+        },
+        "deckpacks.cat.math.title": {
+          "en": "cdba6dc33e22",
+          "val": "63e3a1b01138"
+        },
+        "deckpacks.cat.science.desc": {
+          "en": "839489b491de",
+          "val": "a1f0f9e8e76b"
+        },
+        "deckpacks.cat.science.title": {
+          "en": "9d948c73e0ad",
+          "val": "23d18d9b76c5"
+        },
+        "deckpacks.count.history": {
+          "en": "43f21735eafb",
+          "val": "fbc9190ba811"
+        },
+        "deckpacks.count.languages": {
+          "en": "91f535174d8a",
+          "val": "ef5baf64f4ec"
+        },
+        "deckpacks.count.math": {
+          "en": "43f21735eafb",
+          "val": "fbc9190ba811"
+        },
+        "deckpacks.count.science": {
+          "en": "43f21735eafb",
+          "val": "fbc9190ba811"
+        },
+        "deckpacks.more": {
+          "en": "d02a09ec432f",
+          "val": "429fa75a68ff"
+        },
+        "deckpacks.subtitle": {
+          "en": "f8e01e70dfbe",
+          "val": "c51937e2545f"
+        },
+        "deckpacks.title": {
+          "en": "88d9587d39e7",
+          "val": "e007efd60e4a"
+        },
+        "dl.all.title": {
+          "en": "6d46bb346f19",
+          "val": "79fcea860e11"
+        },
+        "dl.mac.intel": {
+          "en": "5e8bb259f031",
+          "val": "d1183aec5e7d"
+        },
+        "dl.primary.default": {
+          "en": "fa52617e850c",
+          "val": "d3fb5442c64e"
+        },
+        "dl.primary.linux": {
+          "en": "26db97bea131",
+          "val": "15a51cf37b24"
+        },
+        "dl.primary.macos": {
+          "en": "89f805095ed1",
+          "val": "ec08a6cf654f"
+        },
+        "dl.primary.mobile": {
+          "en": "18ee765a0306",
+          "val": "3456e0772540"
+        },
+        "dl.primary.windows": {
+          "en": "51f8b8cb9747",
+          "val": "21dec94c437d"
+        },
+        "dl.releases": {
+          "en": "3b8c94fdc381",
+          "val": "59ab3f62ecf9"
+        },
+        "dl.verify": {
+          "en": "c493776c1a2c",
+          "val": "fb8ab715282d"
+        },
+        "footer.link.blog": {
+          "en": "8c6bc099534a",
+          "val": "c56501139dae"
+        },
+        "footer.link.discord": {
+          "en": "053bc65874ad",
+          "val": "c473256ca820"
+        },
+        "footer.link.facebook": {
+          "en": "d41f5b4977ee",
+          "val": "7eed88167d57"
+        },
+        "footer.link.github": {
+          "en": "f911e414cf6b",
+          "val": "f911e414cf6b"
+        },
+        "footer.link.x": {
+          "en": "89c9b65356e3",
+          "val": "919ed9a29a81"
+        },
+        "footer.link.youtube": {
+          "en": "fb7accfff8c6",
+          "val": "fb7accfff8c6"
+        },
+        "footer.note": {
+          "en": "86b68141cff4",
+          "val": "d271758ac49e"
+        },
+        "footer.privacy": {
+          "en": "506ff3946215",
+          "val": "23a13bc51d58"
+        },
+        "footer.social.title": {
+          "en": "6af92a1f668e",
+          "val": "6fa63efb341e"
+        },
+        "hero.card.a": {
+          "en": "0f1968670c8f",
+          "val": "4a60f8eeb9b4"
+        },
+        "hero.card.aLabel": {
+          "en": "b2a3aa602762",
+          "val": "a9efd52c116d"
+        },
+        "hero.card.again": {
+          "en": "f72894d8fbb3",
+          "val": "3e35c5ac98eb"
+        },
+        "hero.card.deck": {
+          "en": "aecf0120ccc8",
+          "val": "dcdd6cbf9ac4"
+        },
+        "hero.card.due": {
+          "en": "19e82138c35f",
+          "val": "2422f71e7f4e"
+        },
+        "hero.card.easy": {
+          "en": "d6915875decb",
+          "val": "073ebbcee957"
+        },
+        "hero.card.good": {
+          "en": "c939327ca16d",
+          "val": "a38bd73a8cfd"
+        },
+        "hero.card.hard": {
+          "en": "9e73f8fa9cb7",
+          "val": "8954120fb333"
+        },
+        "hero.card.q": {
+          "en": "1060c1d6650c",
+          "val": "896a78f1e5f0"
+        },
+        "hero.card.qLabel": {
+          "en": "289aff12b042",
+          "val": "75712d983c36"
+        },
+        "hero.card.rate": {
+          "en": "e0d28c2bdca7",
+          "val": "c42a8e237b37"
+        },
+        "hero.cta.primary": {
+          "en": "995cc5274b15",
+          "val": "abce376bbd20"
+        },
+        "hero.cta.secondary": {
+          "en": "a105ad29235a",
+          "val": "27b4e45d48fa"
+        },
+        "hero.eyebrow": {
+          "en": "4f54dc8f9fbb",
+          "val": "fd4384078d2b"
+        },
+        "hero.subtitle": {
+          "en": "3c0666048650",
+          "val": "6f71d8c3e1ce"
+        },
+        "hero.title.accent": {
+          "en": "d630d5cf721e",
+          "val": "444b307c90ba"
+        },
+        "hero.title.pre": {
+          "en": "8adfaab65165",
+          "val": "a2c4a432592f"
+        },
+        "how.s1.desc": {
+          "en": "a150640ebc9c",
+          "val": "0230281c5066"
+        },
+        "how.s1.title": {
+          "en": "48130ccf90c3",
+          "val": "0f07d333fb1b"
+        },
+        "how.s2.desc": {
+          "en": "c74371951e74",
+          "val": "1d6ab37e2e5f"
+        },
+        "how.s2.title": {
+          "en": "aa6284e29c5c",
+          "val": "b8b4c1a732ad"
+        },
+        "how.s3.desc": {
+          "en": "6758f27462dd",
+          "val": "38e87f5b937c"
+        },
+        "how.s3.title": {
+          "en": "c6041d388950",
+          "val": "96021a9925f2"
+        },
+        "how.s4.desc": {
+          "en": "4b51c186ae7d",
+          "val": "3edbd6ba3667"
+        },
+        "how.s4.title": {
+          "en": "7c910e58482e",
+          "val": "b11bfa64f856"
+        },
+        "how.title": {
+          "en": "eab60de6d586",
+          "val": "e3f27c8f0c92"
+        },
+        "install.demo.cmd": {
+          "en": "386452747ffe",
+          "val": "386452747ffe"
+        },
+        "install.demo.desc": {
+          "en": "59927085f6c3",
+          "val": "da29eae313ec"
+        },
+        "install.demo.title": {
+          "en": "12381f71fbb5",
+          "val": "465843fa76b8"
+        },
+        "install.local.cmd": {
+          "en": "c2f28dc06dad",
+          "val": "c2f28dc06dad"
+        },
+        "install.local.desc": {
+          "en": "d2c74d582c3f",
+          "val": "6032866b089c"
+        },
+        "install.local.title": {
+          "en": "5396cf9279e1",
+          "val": "dfd01fe42ae8"
+        },
+        "install.register.cmd": {
+          "en": "183acb4f4f41",
+          "val": "183acb4f4f41"
+        },
+        "install.register.desc": {
+          "en": "54bda7b9ae02",
+          "val": "bda5a5fea432"
+        },
+        "install.register.title": {
+          "en": "a7739353c6c5",
+          "val": "061dd7558575"
+        },
+        "install.subtitle": {
+          "en": "16e386ddacc2",
+          "val": "3e070c64a1d2"
+        },
+        "install.title": {
+          "en": "ffe1763a241e",
+          "val": "490c8baf7f68"
+        },
+        "privacy.f1.desc": {
+          "en": "79bc909fc9c4",
+          "val": "61baa49c045d"
+        },
+        "privacy.f1.title": {
+          "en": "68e86b86dcca",
+          "val": "e257fa12ea7d"
+        },
+        "privacy.f2.desc": {
+          "en": "2f1884d85c85",
+          "val": "cdabe738febe"
+        },
+        "privacy.f2.title": {
+          "en": "be1ece09edbf",
+          "val": "ee5bdb3f3785"
+        },
+        "privacy.f3.desc": {
+          "en": "e1384288fd2c",
+          "val": "413cdf91ffc8"
+        },
+        "privacy.f3.title": {
+          "en": "4891b4e2a043",
+          "val": "7af10b9b0db2"
+        },
+        "privacy.subtitle": {
+          "en": "2a76755a9758",
+          "val": "49dcf2ec760a"
+        },
+        "privacy.title": {
+          "en": "94a01f943cf1",
+          "val": "3925b82ba147"
+        },
+        "site.description": {
+          "en": "460f615f7b78",
+          "val": "413753a61da9"
+        },
+        "site.title": {
+          "en": "ee83859201be",
+          "val": "4e36bcbb1ccb"
+        },
+        "teaser.subtitle": {
+          "en": "7527983bc6fb",
+          "val": "9bcac2b43887"
+        },
+        "teaser.title": {
+          "en": "26ceae0deed7",
+          "val": "6f9d93bfa25c"
+        },
+        "why.p1.desc": {
+          "en": "4579b99a7d3e",
+          "val": "c4113caec680"
+        },
+        "why.p1.title": {
+          "en": "01ce57f6cd27",
+          "val": "42d6ce7cb082"
+        },
+        "why.p2.desc": {
+          "en": "fbedf9e09054",
+          "val": "d588089469d1"
+        },
+        "why.p2.title": {
+          "en": "a28328261c62",
+          "val": "65521477ce42"
+        },
+        "why.p3.desc": {
+          "en": "1e0ebce3600a",
+          "val": "71c76848cf4c"
+        },
+        "why.p3.title": {
+          "en": "7a88073b6165",
+          "val": "9a80496e2c9d"
+        },
+        "why.subtitle": {
+          "en": "6c03b4896ad9",
+          "val": "2cff71e8015d"
+        },
+        "why.title": {
+          "en": "4346b1bf4feb",
+          "val": "2d847ff0f378"
+        }
+      },
+      "pages": {
+        "continuity.html": {
+          "en": "18e5eaf55b90"
+        },
+        "index.html": {
+          "en": "f81f0dde66e5"
+        },
+        "privacy.html": {
+          "en": "e27a0b3d6f8f"
+        },
+        "self-register.html": {
+          "en": "09b7824e92dd"
+        },
+        "services.html": {
+          "en": "1b5fd6efdaa4"
+        }
+      }
+    },
+    "de": {
+      "keys": {
+        "answer.f1.desc": {
+          "en": "b192790484a2",
+          "val": "8592c5c6cbe8"
+        },
+        "answer.f1.title": {
+          "en": "dba2dcaf3cb2",
+          "val": "358915bf35f4"
+        },
+        "answer.f2.desc": {
+          "en": "1315f074ad3e",
+          "val": "3ff2934856e0"
+        },
+        "answer.f2.title": {
+          "en": "7db8fa569c3d",
+          "val": "b9d79405f5cf"
+        },
+        "answer.f3.desc": {
+          "en": "4ee59c103d17",
+          "val": "8fb62e493741"
+        },
+        "answer.f3.title": {
+          "en": "f52e06762e6a",
+          "val": "bf977166a63e"
+        },
+        "answer.f4.desc": {
+          "en": "d32db92dd431",
+          "val": "cdf5dbefeccf"
+        },
+        "answer.f4.title": {
+          "en": "d36d39ec6a20",
+          "val": "914cd7ecbf6c"
+        },
+        "answer.subtitle": {
+          "en": "45ffe2e45a29",
+          "val": "0195565ccde5"
+        },
+        "answer.title": {
+          "en": "1934d5ad2e54",
+          "val": "9cbff5363ec2"
+        },
+        "cta.primary": {
+          "en": "500bacba293b",
+          "val": "8e9d4bc71408"
+        },
+        "cta.secondary": {
+          "en": "bb6c0c1870bc",
+          "val": "0d81a0a15fa8"
+        },
+        "cta.subtitle": {
+          "en": "880832604592",
+          "val": "a25dfbc66a94"
+        },
+        "cta.title": {
+          "en": "6de61472b1d6",
+          "val": "cd6db2ee4458"
+        },
+        "deckpacks.cat.history.desc": {
+          "en": "6a321fab68fb",
+          "val": "302a2d996a88"
+        },
+        "deckpacks.cat.history.title": {
+          "en": "0e7696009337",
+          "val": "34ea652aa82e"
+        },
+        "deckpacks.cat.languages.desc": {
+          "en": "79eb122e8898",
+          "val": "d4b4724c01ed"
+        },
+        "deckpacks.cat.languages.title": {
+          "en": "318655cea4bd",
+          "val": "17d630275f43"
+        },
+        "deckpacks.cat.math.desc": {
+          "en": "9f4ed0ef87ad",
+          "val": "d9c0266d104a"
+        },
+        "deckpacks.cat.math.title": {
+          "en": "cdba6dc33e22",
+          "val": "2b7e53f847a7"
+        },
+        "deckpacks.cat.science.desc": {
+          "en": "839489b491de",
+          "val": "3442fb429e81"
+        },
+        "deckpacks.cat.science.title": {
+          "en": "9d948c73e0ad",
+          "val": "d3aa58a63a83"
+        },
+        "deckpacks.count.history": {
+          "en": "43f21735eafb",
+          "val": "de533cd0de3c"
+        },
+        "deckpacks.count.languages": {
+          "en": "91f535174d8a",
+          "val": "12ef71a76e76"
+        },
+        "deckpacks.count.math": {
+          "en": "43f21735eafb",
+          "val": "de533cd0de3c"
+        },
+        "deckpacks.count.science": {
+          "en": "43f21735eafb",
+          "val": "de533cd0de3c"
+        },
+        "deckpacks.more": {
+          "en": "d02a09ec432f",
+          "val": "ccc632b3551a"
+        },
+        "deckpacks.subtitle": {
+          "en": "f8e01e70dfbe",
+          "val": "d1bc4b9a2539"
+        },
+        "deckpacks.title": {
+          "en": "88d9587d39e7",
+          "val": "5b0d3fec0fec"
+        },
+        "dl.all.title": {
+          "en": "6d46bb346f19",
+          "val": "030db4391284"
+        },
+        "dl.mac.intel": {
+          "en": "5e8bb259f031",
+          "val": "7054c0dd1760"
+        },
+        "dl.primary.default": {
+          "en": "fa52617e850c",
+          "val": "46ac0a13317e"
+        },
+        "dl.primary.linux": {
+          "en": "26db97bea131",
+          "val": "4729eccda05a"
+        },
+        "dl.primary.macos": {
+          "en": "89f805095ed1",
+          "val": "0c750d3a4fb9"
+        },
+        "dl.primary.mobile": {
+          "en": "18ee765a0306",
+          "val": "81428e1c1bcd"
+        },
+        "dl.primary.windows": {
+          "en": "51f8b8cb9747",
+          "val": "cb2ebebaca2c"
+        },
+        "dl.releases": {
+          "en": "3b8c94fdc381",
+          "val": "0c2fd43a2015"
+        },
+        "dl.verify": {
+          "en": "c493776c1a2c",
+          "val": "1f245af7e501"
+        },
+        "footer.link.blog": {
+          "en": "8c6bc099534a",
+          "val": "8c6bc099534a"
+        },
+        "footer.link.discord": {
+          "en": "053bc65874ad",
+          "val": "053bc65874ad"
+        },
+        "footer.link.facebook": {
+          "en": "d41f5b4977ee",
+          "val": "d41f5b4977ee"
+        },
+        "footer.link.github": {
+          "en": "f911e414cf6b",
+          "val": "f911e414cf6b"
+        },
+        "footer.link.x": {
+          "en": "89c9b65356e3",
+          "val": "89c9b65356e3"
+        },
+        "footer.link.youtube": {
+          "en": "fb7accfff8c6",
+          "val": "fb7accfff8c6"
+        },
+        "footer.note": {
+          "en": "86b68141cff4",
+          "val": "7b2ee59c9670"
+        },
+        "footer.privacy": {
+          "en": "506ff3946215",
+          "val": "a1235efbc18d"
+        },
+        "footer.social.title": {
+          "en": "6af92a1f668e",
+          "val": "be33b3190f9c"
+        },
+        "hero.card.a": {
+          "en": "0f1968670c8f",
+          "val": "ba7c03f4895c"
+        },
+        "hero.card.aLabel": {
+          "en": "b2a3aa602762",
+          "val": "14f8a52d95b2"
+        },
+        "hero.card.again": {
+          "en": "f72894d8fbb3",
+          "val": "ea41874d56eb"
+        },
+        "hero.card.deck": {
+          "en": "aecf0120ccc8",
+          "val": "d50f786b131f"
+        },
+        "hero.card.due": {
+          "en": "19e82138c35f",
+          "val": "ef964faca056"
+        },
+        "hero.card.easy": {
+          "en": "d6915875decb",
+          "val": "f43517d47644"
+        },
+        "hero.card.good": {
+          "en": "c939327ca16d",
+          "val": "7a26d266bf0c"
+        },
+        "hero.card.hard": {
+          "en": "9e73f8fa9cb7",
+          "val": "7a628e128619"
+        },
+        "hero.card.q": {
+          "en": "1060c1d6650c",
+          "val": "60a2e033de89"
+        },
+        "hero.card.qLabel": {
+          "en": "289aff12b042",
+          "val": "65c75b2cbaec"
+        },
+        "hero.card.rate": {
+          "en": "e0d28c2bdca7",
+          "val": "cff9fe1c6827"
+        },
+        "hero.cta.primary": {
+          "en": "995cc5274b15",
+          "val": "ea48a1842d08"
+        },
+        "hero.cta.secondary": {
+          "en": "a105ad29235a",
+          "val": "69ced07e16bc"
+        },
+        "hero.eyebrow": {
+          "en": "4f54dc8f9fbb",
+          "val": "cc202dc8c91f"
+        },
+        "hero.subtitle": {
+          "en": "3c0666048650",
+          "val": "0f59e4719bda"
+        },
+        "hero.title.accent": {
+          "en": "d630d5cf721e",
+          "val": "eb5418270b62"
+        },
+        "hero.title.pre": {
+          "en": "8adfaab65165",
+          "val": "ed83165a0fb8"
+        },
+        "how.s1.desc": {
+          "en": "a150640ebc9c",
+          "val": "7103ab9671d6"
+        },
+        "how.s1.title": {
+          "en": "48130ccf90c3",
+          "val": "29d04638ee23"
+        },
+        "how.s2.desc": {
+          "en": "c74371951e74",
+          "val": "1c6441d7455e"
+        },
+        "how.s2.title": {
+          "en": "aa6284e29c5c",
+          "val": "b20e2b76be44"
+        },
+        "how.s3.desc": {
+          "en": "6758f27462dd",
+          "val": "ad6f3425f803"
+        },
+        "how.s3.title": {
+          "en": "c6041d388950",
+          "val": "401cb16995cc"
+        },
+        "how.s4.desc": {
+          "en": "4b51c186ae7d",
+          "val": "88d4b2f2cbcc"
+        },
+        "how.s4.title": {
+          "en": "7c910e58482e",
+          "val": "b96a405ab8ef"
+        },
+        "how.title": {
+          "en": "eab60de6d586",
+          "val": "105c7aaee1f5"
+        },
+        "install.demo.cmd": {
+          "en": "386452747ffe",
+          "val": "386452747ffe"
+        },
+        "install.demo.desc": {
+          "en": "59927085f6c3",
+          "val": "3fa3f2559772"
+        },
+        "install.demo.title": {
+          "en": "12381f71fbb5",
+          "val": "dc656e0b0fa8"
+        },
+        "install.local.cmd": {
+          "en": "c2f28dc06dad",
+          "val": "c2f28dc06dad"
+        },
+        "install.local.desc": {
+          "en": "d2c74d582c3f",
+          "val": "edf995cf9cbf"
+        },
+        "install.local.title": {
+          "en": "5396cf9279e1",
+          "val": "65564c171a67"
+        },
+        "install.register.cmd": {
+          "en": "183acb4f4f41",
+          "val": "183acb4f4f41"
+        },
+        "install.register.desc": {
+          "en": "54bda7b9ae02",
+          "val": "0751d6706789"
+        },
+        "install.register.title": {
+          "en": "a7739353c6c5",
+          "val": "aff65204aea6"
+        },
+        "install.subtitle": {
+          "en": "16e386ddacc2",
+          "val": "1929c831cd8f"
+        },
+        "install.title": {
+          "en": "ffe1763a241e",
+          "val": "68c60e8b97e9"
+        },
+        "privacy.f1.desc": {
+          "en": "79bc909fc9c4",
+          "val": "cc61f7f0c545"
+        },
+        "privacy.f1.title": {
+          "en": "68e86b86dcca",
+          "val": "c81bb3252638"
+        },
+        "privacy.f2.desc": {
+          "en": "2f1884d85c85",
+          "val": "3bdb27938a14"
+        },
+        "privacy.f2.title": {
+          "en": "be1ece09edbf",
+          "val": "a4234176d96b"
+        },
+        "privacy.f3.desc": {
+          "en": "e1384288fd2c",
+          "val": "8117cfebe0cc"
+        },
+        "privacy.f3.title": {
+          "en": "4891b4e2a043",
+          "val": "bb41a034a601"
+        },
+        "privacy.subtitle": {
+          "en": "2a76755a9758",
+          "val": "13cfd68dd23b"
+        },
+        "privacy.title": {
+          "en": "94a01f943cf1",
+          "val": "72d92f2d9a7b"
+        },
+        "site.description": {
+          "en": "460f615f7b78",
+          "val": "4e23aebafbcb"
+        },
+        "site.title": {
+          "en": "ee83859201be",
+          "val": "c238fbd18f9c"
+        },
+        "teaser.subtitle": {
+          "en": "7527983bc6fb",
+          "val": "9d4b3afb757f"
+        },
+        "teaser.title": {
+          "en": "26ceae0deed7",
+          "val": "16d97ad29cc5"
+        },
+        "why.p1.desc": {
+          "en": "4579b99a7d3e",
+          "val": "11bb22183220"
+        },
+        "why.p1.title": {
+          "en": "01ce57f6cd27",
+          "val": "6ae844ef21ff"
+        },
+        "why.p2.desc": {
+          "en": "fbedf9e09054",
+          "val": "db456cbb5fd6"
+        },
+        "why.p2.title": {
+          "en": "a28328261c62",
+          "val": "3fb1fb0e2bfb"
+        },
+        "why.p3.desc": {
+          "en": "1e0ebce3600a",
+          "val": "a0091d38e574"
+        },
+        "why.p3.title": {
+          "en": "7a88073b6165",
+          "val": "8c0cedbdf1f8"
+        },
+        "why.subtitle": {
+          "en": "6c03b4896ad9",
+          "val": "fd9fc8dbb509"
+        },
+        "why.title": {
+          "en": "4346b1bf4feb",
+          "val": "c858e1a2d4ea"
+        }
+      },
+      "pages": {
+        "continuity.html": {
+          "en": "18e5eaf55b90"
+        },
+        "index.html": {
+          "en": "f81f0dde66e5"
+        },
+        "privacy.html": {
+          "en": "e27a0b3d6f8f"
+        },
+        "self-register.html": {
+          "en": "09b7824e92dd"
+        },
+        "services.html": {
+          "en": "1b5fd6efdaa4"
+        }
+      }
+    },
+    "en": {
+      "keys": {
+        "answer.f1.desc": {
+          "en": "b192790484a2",
+          "val": "b192790484a2"
+        },
+        "answer.f1.title": {
+          "en": "dba2dcaf3cb2",
+          "val": "dba2dcaf3cb2"
+        },
+        "answer.f2.desc": {
+          "en": "1315f074ad3e",
+          "val": "1315f074ad3e"
+        },
+        "answer.f2.title": {
+          "en": "7db8fa569c3d",
+          "val": "7db8fa569c3d"
+        },
+        "answer.f3.desc": {
+          "en": "4ee59c103d17",
+          "val": "4ee59c103d17"
+        },
+        "answer.f3.title": {
+          "en": "f52e06762e6a",
+          "val": "f52e06762e6a"
+        },
+        "answer.f4.desc": {
+          "en": "d32db92dd431",
+          "val": "d32db92dd431"
+        },
+        "answer.f4.title": {
+          "en": "d36d39ec6a20",
+          "val": "d36d39ec6a20"
+        },
+        "answer.subtitle": {
+          "en": "45ffe2e45a29",
+          "val": "45ffe2e45a29"
+        },
+        "answer.title": {
+          "en": "1934d5ad2e54",
+          "val": "1934d5ad2e54"
+        },
+        "cta.primary": {
+          "en": "500bacba293b",
+          "val": "500bacba293b"
+        },
+        "cta.secondary": {
+          "en": "bb6c0c1870bc",
+          "val": "bb6c0c1870bc"
+        },
+        "cta.subtitle": {
+          "en": "880832604592",
+          "val": "880832604592"
+        },
+        "cta.title": {
+          "en": "6de61472b1d6",
+          "val": "6de61472b1d6"
+        },
+        "deckpacks.cat.history.desc": {
+          "en": "6a321fab68fb",
+          "val": "6a321fab68fb"
+        },
+        "deckpacks.cat.history.title": {
+          "en": "0e7696009337",
+          "val": "0e7696009337"
+        },
+        "deckpacks.cat.languages.desc": {
+          "en": "79eb122e8898",
+          "val": "79eb122e8898"
+        },
+        "deckpacks.cat.languages.title": {
+          "en": "318655cea4bd",
+          "val": "318655cea4bd"
+        },
+        "deckpacks.cat.math.desc": {
+          "en": "9f4ed0ef87ad",
+          "val": "9f4ed0ef87ad"
+        },
+        "deckpacks.cat.math.title": {
+          "en": "cdba6dc33e22",
+          "val": "cdba6dc33e22"
+        },
+        "deckpacks.cat.science.desc": {
+          "en": "839489b491de",
+          "val": "839489b491de"
+        },
+        "deckpacks.cat.science.title": {
+          "en": "9d948c73e0ad",
+          "val": "9d948c73e0ad"
+        },
+        "deckpacks.count.history": {
+          "en": "43f21735eafb",
+          "val": "43f21735eafb"
+        },
+        "deckpacks.count.languages": {
+          "en": "91f535174d8a",
+          "val": "91f535174d8a"
+        },
+        "deckpacks.count.math": {
+          "en": "43f21735eafb",
+          "val": "43f21735eafb"
+        },
+        "deckpacks.count.science": {
+          "en": "43f21735eafb",
+          "val": "43f21735eafb"
+        },
+        "deckpacks.more": {
+          "en": "d02a09ec432f",
+          "val": "d02a09ec432f"
+        },
+        "deckpacks.subtitle": {
+          "en": "f8e01e70dfbe",
+          "val": "f8e01e70dfbe"
+        },
+        "deckpacks.title": {
+          "en": "88d9587d39e7",
+          "val": "88d9587d39e7"
+        },
+        "dl.all.title": {
+          "en": "6d46bb346f19",
+          "val": "6d46bb346f19"
+        },
+        "dl.mac.intel": {
+          "en": "5e8bb259f031",
+          "val": "5e8bb259f031"
+        },
+        "dl.primary.default": {
+          "en": "fa52617e850c",
+          "val": "fa52617e850c"
+        },
+        "dl.primary.linux": {
+          "en": "26db97bea131",
+          "val": "26db97bea131"
+        },
+        "dl.primary.macos": {
+          "en": "89f805095ed1",
+          "val": "89f805095ed1"
+        },
+        "dl.primary.mobile": {
+          "en": "18ee765a0306",
+          "val": "18ee765a0306"
+        },
+        "dl.primary.windows": {
+          "en": "51f8b8cb9747",
+          "val": "51f8b8cb9747"
+        },
+        "dl.releases": {
+          "en": "3b8c94fdc381",
+          "val": "3b8c94fdc381"
+        },
+        "dl.verify": {
+          "en": "c493776c1a2c",
+          "val": "c493776c1a2c"
+        },
+        "footer.link.blog": {
+          "en": "8c6bc099534a",
+          "val": "8c6bc099534a"
+        },
+        "footer.link.discord": {
+          "en": "053bc65874ad",
+          "val": "053bc65874ad"
+        },
+        "footer.link.facebook": {
+          "en": "d41f5b4977ee",
+          "val": "d41f5b4977ee"
+        },
+        "footer.link.github": {
+          "en": "f911e414cf6b",
+          "val": "f911e414cf6b"
+        },
+        "footer.link.x": {
+          "en": "89c9b65356e3",
+          "val": "89c9b65356e3"
+        },
+        "footer.link.youtube": {
+          "en": "fb7accfff8c6",
+          "val": "fb7accfff8c6"
+        },
+        "footer.note": {
+          "en": "86b68141cff4",
+          "val": "86b68141cff4"
+        },
+        "footer.privacy": {
+          "en": "506ff3946215",
+          "val": "506ff3946215"
+        },
+        "footer.social.title": {
+          "en": "6af92a1f668e",
+          "val": "6af92a1f668e"
+        },
+        "hero.card.a": {
+          "en": "0f1968670c8f",
+          "val": "0f1968670c8f"
+        },
+        "hero.card.aLabel": {
+          "en": "b2a3aa602762",
+          "val": "b2a3aa602762"
+        },
+        "hero.card.again": {
+          "en": "f72894d8fbb3",
+          "val": "f72894d8fbb3"
+        },
+        "hero.card.deck": {
+          "en": "aecf0120ccc8",
+          "val": "aecf0120ccc8"
+        },
+        "hero.card.due": {
+          "en": "19e82138c35f",
+          "val": "19e82138c35f"
+        },
+        "hero.card.easy": {
+          "en": "d6915875decb",
+          "val": "d6915875decb"
+        },
+        "hero.card.good": {
+          "en": "c939327ca16d",
+          "val": "c939327ca16d"
+        },
+        "hero.card.hard": {
+          "en": "9e73f8fa9cb7",
+          "val": "9e73f8fa9cb7"
+        },
+        "hero.card.q": {
+          "en": "1060c1d6650c",
+          "val": "1060c1d6650c"
+        },
+        "hero.card.qLabel": {
+          "en": "289aff12b042",
+          "val": "289aff12b042"
+        },
+        "hero.card.rate": {
+          "en": "e0d28c2bdca7",
+          "val": "e0d28c2bdca7"
+        },
+        "hero.cta.primary": {
+          "en": "995cc5274b15",
+          "val": "995cc5274b15"
+        },
+        "hero.cta.secondary": {
+          "en": "a105ad29235a",
+          "val": "a105ad29235a"
+        },
+        "hero.eyebrow": {
+          "en": "4f54dc8f9fbb",
+          "val": "4f54dc8f9fbb"
+        },
+        "hero.subtitle": {
+          "en": "3c0666048650",
+          "val": "3c0666048650"
+        },
+        "hero.title.accent": {
+          "en": "d630d5cf721e",
+          "val": "d630d5cf721e"
+        },
+        "hero.title.pre": {
+          "en": "8adfaab65165",
+          "val": "8adfaab65165"
+        },
+        "how.s1.desc": {
+          "en": "a150640ebc9c",
+          "val": "a150640ebc9c"
+        },
+        "how.s1.title": {
+          "en": "48130ccf90c3",
+          "val": "48130ccf90c3"
+        },
+        "how.s2.desc": {
+          "en": "c74371951e74",
+          "val": "c74371951e74"
+        },
+        "how.s2.title": {
+          "en": "aa6284e29c5c",
+          "val": "aa6284e29c5c"
+        },
+        "how.s3.desc": {
+          "en": "6758f27462dd",
+          "val": "6758f27462dd"
+        },
+        "how.s3.title": {
+          "en": "c6041d388950",
+          "val": "c6041d388950"
+        },
+        "how.s4.desc": {
+          "en": "4b51c186ae7d",
+          "val": "4b51c186ae7d"
+        },
+        "how.s4.title": {
+          "en": "7c910e58482e",
+          "val": "7c910e58482e"
+        },
+        "how.title": {
+          "en": "eab60de6d586",
+          "val": "eab60de6d586"
+        },
+        "install.demo.cmd": {
+          "en": "386452747ffe",
+          "val": "386452747ffe"
+        },
+        "install.demo.desc": {
+          "en": "59927085f6c3",
+          "val": "59927085f6c3"
+        },
+        "install.demo.title": {
+          "en": "12381f71fbb5",
+          "val": "12381f71fbb5"
+        },
+        "install.local.cmd": {
+          "en": "c2f28dc06dad",
+          "val": "c2f28dc06dad"
+        },
+        "install.local.desc": {
+          "en": "d2c74d582c3f",
+          "val": "d2c74d582c3f"
+        },
+        "install.local.title": {
+          "en": "5396cf9279e1",
+          "val": "5396cf9279e1"
+        },
+        "install.register.cmd": {
+          "en": "183acb4f4f41",
+          "val": "183acb4f4f41"
+        },
+        "install.register.desc": {
+          "en": "54bda7b9ae02",
+          "val": "54bda7b9ae02"
+        },
+        "install.register.title": {
+          "en": "a7739353c6c5",
+          "val": "a7739353c6c5"
+        },
+        "install.subtitle": {
+          "en": "16e386ddacc2",
+          "val": "16e386ddacc2"
+        },
+        "install.title": {
+          "en": "ffe1763a241e",
+          "val": "ffe1763a241e"
+        },
+        "privacy.f1.desc": {
+          "en": "79bc909fc9c4",
+          "val": "79bc909fc9c4"
+        },
+        "privacy.f1.title": {
+          "en": "68e86b86dcca",
+          "val": "68e86b86dcca"
+        },
+        "privacy.f2.desc": {
+          "en": "2f1884d85c85",
+          "val": "2f1884d85c85"
+        },
+        "privacy.f2.title": {
+          "en": "be1ece09edbf",
+          "val": "be1ece09edbf"
+        },
+        "privacy.f3.desc": {
+          "en": "e1384288fd2c",
+          "val": "e1384288fd2c"
+        },
+        "privacy.f3.title": {
+          "en": "4891b4e2a043",
+          "val": "4891b4e2a043"
+        },
+        "privacy.subtitle": {
+          "en": "2a76755a9758",
+          "val": "2a76755a9758"
+        },
+        "privacy.title": {
+          "en": "94a01f943cf1",
+          "val": "94a01f943cf1"
+        },
+        "site.description": {
+          "en": "460f615f7b78",
+          "val": "460f615f7b78"
+        },
+        "site.title": {
+          "en": "ee83859201be",
+          "val": "ee83859201be"
+        },
+        "teaser.subtitle": {
+          "en": "7527983bc6fb",
+          "val": "7527983bc6fb"
+        },
+        "teaser.title": {
+          "en": "26ceae0deed7",
+          "val": "26ceae0deed7"
+        },
+        "why.p1.desc": {
+          "en": "4579b99a7d3e",
+          "val": "4579b99a7d3e"
+        },
+        "why.p1.title": {
+          "en": "01ce57f6cd27",
+          "val": "01ce57f6cd27"
+        },
+        "why.p2.desc": {
+          "en": "fbedf9e09054",
+          "val": "fbedf9e09054"
+        },
+        "why.p2.title": {
+          "en": "a28328261c62",
+          "val": "a28328261c62"
+        },
+        "why.p3.desc": {
+          "en": "1e0ebce3600a",
+          "val": "1e0ebce3600a"
+        },
+        "why.p3.title": {
+          "en": "7a88073b6165",
+          "val": "7a88073b6165"
+        },
+        "why.subtitle": {
+          "en": "6c03b4896ad9",
+          "val": "6c03b4896ad9"
+        },
+        "why.title": {
+          "en": "4346b1bf4feb",
+          "val": "4346b1bf4feb"
+        }
+      },
+      "pages": {
+        "continuity.html": {
+          "en": "18e5eaf55b90"
+        },
+        "index.html": {
+          "en": "f81f0dde66e5"
+        },
+        "privacy.html": {
+          "en": "e27a0b3d6f8f"
+        },
+        "self-register.html": {
+          "en": "09b7824e92dd"
+        },
+        "services.html": {
+          "en": "1b5fd6efdaa4"
+        }
+      }
+    },
+    "es": {
+      "keys": {
+        "answer.f1.desc": {
+          "en": "b192790484a2",
+          "val": "238c39a222e7"
+        },
+        "answer.f1.title": {
+          "en": "dba2dcaf3cb2",
+          "val": "97a4f38c7ed0"
+        },
+        "answer.f2.desc": {
+          "en": "1315f074ad3e",
+          "val": "40bf40cd85ea"
+        },
+        "answer.f2.title": {
+          "en": "7db8fa569c3d",
+          "val": "733e01944408"
+        },
+        "answer.f3.desc": {
+          "en": "4ee59c103d17",
+          "val": "838c8502ddb6"
+        },
+        "answer.f3.title": {
+          "en": "f52e06762e6a",
+          "val": "5fce143fc035"
+        },
+        "answer.f4.desc": {
+          "en": "d32db92dd431",
+          "val": "394d4bc1d4fd"
+        },
+        "answer.f4.title": {
+          "en": "d36d39ec6a20",
+          "val": "d5b82f9b1696"
+        },
+        "answer.subtitle": {
+          "en": "45ffe2e45a29",
+          "val": "4f7254d04f60"
+        },
+        "answer.title": {
+          "en": "1934d5ad2e54",
+          "val": "23f0eb1e6a22"
+        },
+        "cta.primary": {
+          "en": "500bacba293b",
+          "val": "25541998bbda"
+        },
+        "cta.secondary": {
+          "en": "bb6c0c1870bc",
+          "val": "3cf4807ddb28"
+        },
+        "cta.subtitle": {
+          "en": "880832604592",
+          "val": "ed3f4fd8f385"
+        },
+        "cta.title": {
+          "en": "6de61472b1d6",
+          "val": "3595d8266875"
+        },
+        "deckpacks.cat.history.desc": {
+          "en": "6a321fab68fb",
+          "val": "5c1691bfef39"
+        },
+        "deckpacks.cat.history.title": {
+          "en": "0e7696009337",
+          "val": "47980267f3cd"
+        },
+        "deckpacks.cat.languages.desc": {
+          "en": "79eb122e8898",
+          "val": "6556dbf985d0"
+        },
+        "deckpacks.cat.languages.title": {
+          "en": "318655cea4bd",
+          "val": "dfee33677073"
+        },
+        "deckpacks.cat.math.desc": {
+          "en": "9f4ed0ef87ad",
+          "val": "aff0323d640e"
+        },
+        "deckpacks.cat.math.title": {
+          "en": "cdba6dc33e22",
+          "val": "734bed4518e8"
+        },
+        "deckpacks.cat.science.desc": {
+          "en": "839489b491de",
+          "val": "395c6f1044cd"
+        },
+        "deckpacks.cat.science.title": {
+          "en": "9d948c73e0ad",
+          "val": "526cd858d45f"
+        },
+        "deckpacks.count.history": {
+          "en": "43f21735eafb",
+          "val": "43f21735eafb"
+        },
+        "deckpacks.count.languages": {
+          "en": "91f535174d8a",
+          "val": "91f535174d8a"
+        },
+        "deckpacks.count.math": {
+          "en": "43f21735eafb",
+          "val": "43f21735eafb"
+        },
+        "deckpacks.count.science": {
+          "en": "43f21735eafb",
+          "val": "43f21735eafb"
+        },
+        "deckpacks.more": {
+          "en": "d02a09ec432f",
+          "val": "5729b36f22bb"
+        },
+        "deckpacks.subtitle": {
+          "en": "f8e01e70dfbe",
+          "val": "0f6525f63058"
+        },
+        "deckpacks.title": {
+          "en": "88d9587d39e7",
+          "val": "851f0aecc2bd"
+        },
+        "dl.all.title": {
+          "en": "6d46bb346f19",
+          "val": "b9878aa1da03"
+        },
+        "dl.mac.intel": {
+          "en": "5e8bb259f031",
+          "val": "f649578612b3"
+        },
+        "dl.primary.default": {
+          "en": "fa52617e850c",
+          "val": "7fe89472c272"
+        },
+        "dl.primary.linux": {
+          "en": "26db97bea131",
+          "val": "93e8a09a6bf3"
+        },
+        "dl.primary.macos": {
+          "en": "89f805095ed1",
+          "val": "0b2836ec1c4f"
+        },
+        "dl.primary.mobile": {
+          "en": "18ee765a0306",
+          "val": "2acd51b6adfc"
+        },
+        "dl.primary.windows": {
+          "en": "51f8b8cb9747",
+          "val": "eb18a49bcbb8"
+        },
+        "dl.releases": {
+          "en": "3b8c94fdc381",
+          "val": "1909dc3ccfd9"
+        },
+        "dl.verify": {
+          "en": "c493776c1a2c",
+          "val": "718c2b8fadd4"
+        },
+        "footer.link.blog": {
+          "en": "8c6bc099534a",
+          "val": "8c6bc099534a"
+        },
+        "footer.link.discord": {
+          "en": "053bc65874ad",
+          "val": "053bc65874ad"
+        },
+        "footer.link.facebook": {
+          "en": "d41f5b4977ee",
+          "val": "d41f5b4977ee"
+        },
+        "footer.link.github": {
+          "en": "f911e414cf6b",
+          "val": "f911e414cf6b"
+        },
+        "footer.link.x": {
+          "en": "89c9b65356e3",
+          "val": "89c9b65356e3"
+        },
+        "footer.link.youtube": {
+          "en": "fb7accfff8c6",
+          "val": "fb7accfff8c6"
+        },
+        "footer.note": {
+          "en": "86b68141cff4",
+          "val": "c43638fe15e3"
+        },
+        "footer.privacy": {
+          "en": "506ff3946215",
+          "val": "b63245859803"
+        },
+        "footer.social.title": {
+          "en": "6af92a1f668e",
+          "val": "cf7ece98f0ee"
+        },
+        "hero.card.a": {
+          "en": "0f1968670c8f",
+          "val": "8b07833735df"
+        },
+        "hero.card.aLabel": {
+          "en": "b2a3aa602762",
+          "val": "eda96518d54f"
+        },
+        "hero.card.again": {
+          "en": "f72894d8fbb3",
+          "val": "00cd944998c0"
+        },
+        "hero.card.deck": {
+          "en": "aecf0120ccc8",
+          "val": "5c80d38c4bc5"
+        },
+        "hero.card.due": {
+          "en": "19e82138c35f",
+          "val": "6523ee8ec1b0"
+        },
+        "hero.card.easy": {
+          "en": "d6915875decb",
+          "val": "7a6eabd661bb"
+        },
+        "hero.card.good": {
+          "en": "c939327ca16d",
+          "val": "752c2a40e35b"
+        },
+        "hero.card.hard": {
+          "en": "9e73f8fa9cb7",
+          "val": "fc3a43cb5e1f"
+        },
+        "hero.card.q": {
+          "en": "1060c1d6650c",
+          "val": "ca8b7a345c62"
+        },
+        "hero.card.qLabel": {
+          "en": "289aff12b042",
+          "val": "afe75b7047af"
+        },
+        "hero.card.rate": {
+          "en": "e0d28c2bdca7",
+          "val": "a6c12cbcf5a6"
+        },
+        "hero.cta.primary": {
+          "en": "995cc5274b15",
+          "val": "17313b2ebfb5"
+        },
+        "hero.cta.secondary": {
+          "en": "a105ad29235a",
+          "val": "ce93893246fa"
+        },
+        "hero.eyebrow": {
+          "en": "4f54dc8f9fbb",
+          "val": "00a90aa518b3"
+        },
+        "hero.subtitle": {
+          "en": "3c0666048650",
+          "val": "cb89dec74b39"
+        },
+        "hero.title.accent": {
+          "en": "d630d5cf721e",
+          "val": "4442f8c70196"
+        },
+        "hero.title.pre": {
+          "en": "8adfaab65165",
+          "val": "5931d5bf80e2"
+        },
+        "how.s1.desc": {
+          "en": "a150640ebc9c",
+          "val": "0e8eb6e4975f"
+        },
+        "how.s1.title": {
+          "en": "48130ccf90c3",
+          "val": "16919870eef6"
+        },
+        "how.s2.desc": {
+          "en": "c74371951e74",
+          "val": "46981491085f"
+        },
+        "how.s2.title": {
+          "en": "aa6284e29c5c",
+          "val": "6c0dd2f7e27a"
+        },
+        "how.s3.desc": {
+          "en": "6758f27462dd",
+          "val": "544e8f4138d3"
+        },
+        "how.s3.title": {
+          "en": "c6041d388950",
+          "val": "1495b08bfea4"
+        },
+        "how.s4.desc": {
+          "en": "4b51c186ae7d",
+          "val": "31ef56cdd57f"
+        },
+        "how.s4.title": {
+          "en": "7c910e58482e",
+          "val": "f9025ce3e02a"
+        },
+        "how.title": {
+          "en": "eab60de6d586",
+          "val": "2dce9b9cc315"
+        },
+        "install.demo.cmd": {
+          "en": "386452747ffe",
+          "val": "386452747ffe"
+        },
+        "install.demo.desc": {
+          "en": "59927085f6c3",
+          "val": "14cae32ffadd"
+        },
+        "install.demo.title": {
+          "en": "12381f71fbb5",
+          "val": "835e593d76bc"
+        },
+        "install.local.cmd": {
+          "en": "c2f28dc06dad",
+          "val": "c2f28dc06dad"
+        },
+        "install.local.desc": {
+          "en": "d2c74d582c3f",
+          "val": "2068781be06d"
+        },
+        "install.local.title": {
+          "en": "5396cf9279e1",
+          "val": "d43023ee85e9"
+        },
+        "install.register.cmd": {
+          "en": "183acb4f4f41",
+          "val": "183acb4f4f41"
+        },
+        "install.register.desc": {
+          "en": "54bda7b9ae02",
+          "val": "15f7339b9e81"
+        },
+        "install.register.title": {
+          "en": "a7739353c6c5",
+          "val": "d2c98cd3cbcb"
+        },
+        "install.subtitle": {
+          "en": "16e386ddacc2",
+          "val": "66a6ef1f3723"
+        },
+        "install.title": {
+          "en": "ffe1763a241e",
+          "val": "df534b731a37"
+        },
+        "privacy.f1.desc": {
+          "en": "79bc909fc9c4",
+          "val": "b1d51ce802e1"
+        },
+        "privacy.f1.title": {
+          "en": "68e86b86dcca",
+          "val": "f4d95d88f855"
+        },
+        "privacy.f2.desc": {
+          "en": "2f1884d85c85",
+          "val": "20b95b4e123a"
+        },
+        "privacy.f2.title": {
+          "en": "be1ece09edbf",
+          "val": "7a5172e8ffa8"
+        },
+        "privacy.f3.desc": {
+          "en": "e1384288fd2c",
+          "val": "d81a76766b98"
+        },
+        "privacy.f3.title": {
+          "en": "4891b4e2a043",
+          "val": "a238327a499e"
+        },
+        "privacy.subtitle": {
+          "en": "2a76755a9758",
+          "val": "9fbf01622a70"
+        },
+        "privacy.title": {
+          "en": "94a01f943cf1",
+          "val": "ccc1f25b5a64"
+        },
+        "site.description": {
+          "en": "460f615f7b78",
+          "val": "db8918e75994"
+        },
+        "site.title": {
+          "en": "ee83859201be",
+          "val": "b786d87d00dd"
+        },
+        "teaser.subtitle": {
+          "en": "7527983bc6fb",
+          "val": "917eacc42d07"
+        },
+        "teaser.title": {
+          "en": "26ceae0deed7",
+          "val": "130cfc540fef"
+        },
+        "why.p1.desc": {
+          "en": "4579b99a7d3e",
+          "val": "4c7fbb44e99c"
+        },
+        "why.p1.title": {
+          "en": "01ce57f6cd27",
+          "val": "802fc8136994"
+        },
+        "why.p2.desc": {
+          "en": "fbedf9e09054",
+          "val": "0a76359acca5"
+        },
+        "why.p2.title": {
+          "en": "a28328261c62",
+          "val": "a494f049d2a6"
+        },
+        "why.p3.desc": {
+          "en": "1e0ebce3600a",
+          "val": "1c47039de61e"
+        },
+        "why.p3.title": {
+          "en": "7a88073b6165",
+          "val": "c3de46048b0c"
+        },
+        "why.subtitle": {
+          "en": "6c03b4896ad9",
+          "val": "8a512f7e1136"
+        },
+        "why.title": {
+          "en": "4346b1bf4feb",
+          "val": "80464e8921c8"
+        }
+      },
+      "pages": {
+        "continuity.html": {
+          "en": "18e5eaf55b90"
+        },
+        "index.html": {
+          "en": "f81f0dde66e5"
+        },
+        "privacy.html": {
+          "en": "e27a0b3d6f8f"
+        },
+        "self-register.html": {
+          "en": "09b7824e92dd"
+        },
+        "services.html": {
+          "en": "1b5fd6efdaa4"
+        }
+      }
+    },
+    "fr": {
+      "keys": {
+        "answer.f1.desc": {
+          "en": "b192790484a2",
+          "val": "56074bb10e84"
+        },
+        "answer.f1.title": {
+          "en": "dba2dcaf3cb2",
+          "val": "29f25d190f1b"
+        },
+        "answer.f2.desc": {
+          "en": "1315f074ad3e",
+          "val": "7846fa38ed96"
+        },
+        "answer.f2.title": {
+          "en": "7db8fa569c3d",
+          "val": "99960d7eada5"
+        },
+        "answer.f3.desc": {
+          "en": "4ee59c103d17",
+          "val": "c01edc60e8a9"
+        },
+        "answer.f3.title": {
+          "en": "f52e06762e6a",
+          "val": "eeaaeda668ac"
+        },
+        "answer.f4.desc": {
+          "en": "d32db92dd431",
+          "val": "b91ba84aa4c0"
+        },
+        "answer.f4.title": {
+          "en": "d36d39ec6a20",
+          "val": "f4af3c061d96"
+        },
+        "answer.subtitle": {
+          "en": "45ffe2e45a29",
+          "val": "d9aebec7b581"
+        },
+        "answer.title": {
+          "en": "1934d5ad2e54",
+          "val": "ee7a7a666a0e"
+        },
+        "cta.primary": {
+          "en": "500bacba293b",
+          "val": "2ee788dfb603"
+        },
+        "cta.secondary": {
+          "en": "bb6c0c1870bc",
+          "val": "6f217e90536b"
+        },
+        "cta.subtitle": {
+          "en": "880832604592",
+          "val": "a250bc7659e6"
+        },
+        "cta.title": {
+          "en": "6de61472b1d6",
+          "val": "0c6729473bc3"
+        },
+        "deckpacks.cat.history.desc": {
+          "en": "6a321fab68fb",
+          "val": "2594b40082c1"
+        },
+        "deckpacks.cat.history.title": {
+          "en": "0e7696009337",
+          "val": "7c574fe25d60"
+        },
+        "deckpacks.cat.languages.desc": {
+          "en": "79eb122e8898",
+          "val": "81e2157085d7"
+        },
+        "deckpacks.cat.languages.title": {
+          "en": "318655cea4bd",
+          "val": "2d259f09bf53"
+        },
+        "deckpacks.cat.math.desc": {
+          "en": "9f4ed0ef87ad",
+          "val": "5345e11d496c"
+        },
+        "deckpacks.cat.math.title": {
+          "en": "cdba6dc33e22",
+          "val": "c13263504c13"
+        },
+        "deckpacks.cat.science.desc": {
+          "en": "839489b491de",
+          "val": "0f6505546708"
+        },
+        "deckpacks.cat.science.title": {
+          "en": "9d948c73e0ad",
+          "val": "b7102cdf0da3"
+        },
+        "deckpacks.count.history": {
+          "en": "43f21735eafb",
+          "val": "43f21735eafb"
+        },
+        "deckpacks.count.languages": {
+          "en": "91f535174d8a",
+          "val": "91f535174d8a"
+        },
+        "deckpacks.count.math": {
+          "en": "43f21735eafb",
+          "val": "43f21735eafb"
+        },
+        "deckpacks.count.science": {
+          "en": "43f21735eafb",
+          "val": "43f21735eafb"
+        },
+        "deckpacks.more": {
+          "en": "d02a09ec432f",
+          "val": "322b32181789"
+        },
+        "deckpacks.subtitle": {
+          "en": "f8e01e70dfbe",
+          "val": "cd34b2f78902"
+        },
+        "deckpacks.title": {
+          "en": "88d9587d39e7",
+          "val": "9cd27a267b33"
+        },
+        "dl.all.title": {
+          "en": "6d46bb346f19",
+          "val": "40997474d825"
+        },
+        "dl.mac.intel": {
+          "en": "5e8bb259f031",
+          "val": "e5acdb91fd3e"
+        },
+        "dl.primary.default": {
+          "en": "fa52617e850c",
+          "val": "9bfb30ce79fd"
+        },
+        "dl.primary.linux": {
+          "en": "26db97bea131",
+          "val": "b8a33b7d9bd6"
+        },
+        "dl.primary.macos": {
+          "en": "89f805095ed1",
+          "val": "a5e6bc768b49"
+        },
+        "dl.primary.mobile": {
+          "en": "18ee765a0306",
+          "val": "d88d5d5e8489"
+        },
+        "dl.primary.windows": {
+          "en": "51f8b8cb9747",
+          "val": "840675b483b9"
+        },
+        "dl.releases": {
+          "en": "3b8c94fdc381",
+          "val": "bb8626220544"
+        },
+        "dl.verify": {
+          "en": "c493776c1a2c",
+          "val": "ff5fee2fd6b0"
+        },
+        "footer.link.blog": {
+          "en": "8c6bc099534a",
+          "val": "8c6bc099534a"
+        },
+        "footer.link.discord": {
+          "en": "053bc65874ad",
+          "val": "053bc65874ad"
+        },
+        "footer.link.facebook": {
+          "en": "d41f5b4977ee",
+          "val": "d41f5b4977ee"
+        },
+        "footer.link.github": {
+          "en": "f911e414cf6b",
+          "val": "f911e414cf6b"
+        },
+        "footer.link.x": {
+          "en": "89c9b65356e3",
+          "val": "89c9b65356e3"
+        },
+        "footer.link.youtube": {
+          "en": "fb7accfff8c6",
+          "val": "fb7accfff8c6"
+        },
+        "footer.note": {
+          "en": "86b68141cff4",
+          "val": "7a02ec24781f"
+        },
+        "footer.privacy": {
+          "en": "506ff3946215",
+          "val": "82ef161064c4"
+        },
+        "footer.social.title": {
+          "en": "6af92a1f668e",
+          "val": "0b612cf47d30"
+        },
+        "hero.card.a": {
+          "en": "0f1968670c8f",
+          "val": "e6aa6ec14de9"
+        },
+        "hero.card.aLabel": {
+          "en": "b2a3aa602762",
+          "val": "c42aba381489"
+        },
+        "hero.card.again": {
+          "en": "f72894d8fbb3",
+          "val": "3812004b1ace"
+        },
+        "hero.card.deck": {
+          "en": "aecf0120ccc8",
+          "val": "cdfee1b94ec6"
+        },
+        "hero.card.due": {
+          "en": "19e82138c35f",
+          "val": "f22ea0057878"
+        },
+        "hero.card.easy": {
+          "en": "d6915875decb",
+          "val": "99d9d7b93ec6"
+        },
+        "hero.card.good": {
+          "en": "c939327ca16d",
+          "val": "8c2bab1a74c9"
+        },
+        "hero.card.hard": {
+          "en": "9e73f8fa9cb7",
+          "val": "da1f3bdb625a"
+        },
+        "hero.card.q": {
+          "en": "1060c1d6650c",
+          "val": "ecaf7429c952"
+        },
+        "hero.card.qLabel": {
+          "en": "289aff12b042",
+          "val": "289aff12b042"
+        },
+        "hero.card.rate": {
+          "en": "e0d28c2bdca7",
+          "val": "bfd76ca2311c"
+        },
+        "hero.cta.primary": {
+          "en": "995cc5274b15",
+          "val": "5eb15ac7a2a4"
+        },
+        "hero.cta.secondary": {
+          "en": "a105ad29235a",
+          "val": "65b1af668404"
+        },
+        "hero.eyebrow": {
+          "en": "4f54dc8f9fbb",
+          "val": "dfcaab55a01a"
+        },
+        "hero.subtitle": {
+          "en": "3c0666048650",
+          "val": "965ce242fa3c"
+        },
+        "hero.title.accent": {
+          "en": "d630d5cf721e",
+          "val": "a38f96c3a577"
+        },
+        "hero.title.pre": {
+          "en": "8adfaab65165",
+          "val": "8eef2482c143"
+        },
+        "how.s1.desc": {
+          "en": "a150640ebc9c",
+          "val": "2e1892b9afe1"
+        },
+        "how.s1.title": {
+          "en": "48130ccf90c3",
+          "val": "381635a0d773"
+        },
+        "how.s2.desc": {
+          "en": "c74371951e74",
+          "val": "318a7bce50d8"
+        },
+        "how.s2.title": {
+          "en": "aa6284e29c5c",
+          "val": "bcd50e3bb862"
+        },
+        "how.s3.desc": {
+          "en": "6758f27462dd",
+          "val": "74fb829fb11a"
+        },
+        "how.s3.title": {
+          "en": "c6041d388950",
+          "val": "7e3781b5e265"
+        },
+        "how.s4.desc": {
+          "en": "4b51c186ae7d",
+          "val": "02c20151dd8a"
+        },
+        "how.s4.title": {
+          "en": "7c910e58482e",
+          "val": "86a5f994fd49"
+        },
+        "how.title": {
+          "en": "eab60de6d586",
+          "val": "feac26cf576f"
+        },
+        "install.demo.cmd": {
+          "en": "386452747ffe",
+          "val": "386452747ffe"
+        },
+        "install.demo.desc": {
+          "en": "59927085f6c3",
+          "val": "740e8cd52022"
+        },
+        "install.demo.title": {
+          "en": "12381f71fbb5",
+          "val": "1a2e0e2ed4b0"
+        },
+        "install.local.cmd": {
+          "en": "c2f28dc06dad",
+          "val": "c2f28dc06dad"
+        },
+        "install.local.desc": {
+          "en": "d2c74d582c3f",
+          "val": "249eae96d2fa"
+        },
+        "install.local.title": {
+          "en": "5396cf9279e1",
+          "val": "8b7810c64a3a"
+        },
+        "install.register.cmd": {
+          "en": "183acb4f4f41",
+          "val": "183acb4f4f41"
+        },
+        "install.register.desc": {
+          "en": "54bda7b9ae02",
+          "val": "cbcd1aee2e65"
+        },
+        "install.register.title": {
+          "en": "a7739353c6c5",
+          "val": "de154a80146f"
+        },
+        "install.subtitle": {
+          "en": "16e386ddacc2",
+          "val": "e6c7a00b61ed"
+        },
+        "install.title": {
+          "en": "ffe1763a241e",
+          "val": "45f9c4f32af9"
+        },
+        "privacy.f1.desc": {
+          "en": "79bc909fc9c4",
+          "val": "e794d2b32a16"
+        },
+        "privacy.f1.title": {
+          "en": "68e86b86dcca",
+          "val": "08a4738068a4"
+        },
+        "privacy.f2.desc": {
+          "en": "2f1884d85c85",
+          "val": "e3eaff1e5076"
+        },
+        "privacy.f2.title": {
+          "en": "be1ece09edbf",
+          "val": "c9bb92d1dcc2"
+        },
+        "privacy.f3.desc": {
+          "en": "e1384288fd2c",
+          "val": "5ecfbf5ec987"
+        },
+        "privacy.f3.title": {
+          "en": "4891b4e2a043",
+          "val": "bb7d6a877c97"
+        },
+        "privacy.subtitle": {
+          "en": "2a76755a9758",
+          "val": "1c7c8b12a64e"
+        },
+        "privacy.title": {
+          "en": "94a01f943cf1",
+          "val": "b11534daff43"
+        },
+        "site.description": {
+          "en": "460f615f7b78",
+          "val": "b0e4cbbc4669"
+        },
+        "site.title": {
+          "en": "ee83859201be",
+          "val": "13f0a7b3dabc"
+        },
+        "teaser.subtitle": {
+          "en": "7527983bc6fb",
+          "val": "12397940cb5e"
+        },
+        "teaser.title": {
+          "en": "26ceae0deed7",
+          "val": "c01ee70605fe"
+        },
+        "why.p1.desc": {
+          "en": "4579b99a7d3e",
+          "val": "f5e19ad8fde0"
+        },
+        "why.p1.title": {
+          "en": "01ce57f6cd27",
+          "val": "cb27a12e9bc1"
+        },
+        "why.p2.desc": {
+          "en": "fbedf9e09054",
+          "val": "25f5985c28c6"
+        },
+        "why.p2.title": {
+          "en": "a28328261c62",
+          "val": "0a13acdfdb85"
+        },
+        "why.p3.desc": {
+          "en": "1e0ebce3600a",
+          "val": "56d6bba66206"
+        },
+        "why.p3.title": {
+          "en": "7a88073b6165",
+          "val": "41b1caede12a"
+        },
+        "why.subtitle": {
+          "en": "6c03b4896ad9",
+          "val": "36c00706d138"
+        },
+        "why.title": {
+          "en": "4346b1bf4feb",
+          "val": "c10dc95abd28"
+        }
+      },
+      "pages": {
+        "continuity.html": {
+          "en": "18e5eaf55b90"
+        },
+        "index.html": {
+          "en": "f81f0dde66e5"
+        },
+        "privacy.html": {
+          "en": "e27a0b3d6f8f"
+        },
+        "self-register.html": {
+          "en": "09b7824e92dd"
+        },
+        "services.html": {
+          "en": "1b5fd6efdaa4"
+        }
+      }
+    },
+    "he": {
+      "keys": {
+        "answer.f1.desc": {
+          "en": "b192790484a2",
+          "val": "430be85e4126"
+        },
+        "answer.f1.title": {
+          "en": "dba2dcaf3cb2",
+          "val": "b055a882e1bb"
+        },
+        "answer.f2.desc": {
+          "en": "1315f074ad3e",
+          "val": "b64c860dcf30"
+        },
+        "answer.f2.title": {
+          "en": "7db8fa569c3d",
+          "val": "226c5668ec8b"
+        },
+        "answer.f3.desc": {
+          "en": "4ee59c103d17",
+          "val": "df4f8c0f2110"
+        },
+        "answer.f3.title": {
+          "en": "f52e06762e6a",
+          "val": "9ba4d362e38e"
+        },
+        "answer.f4.desc": {
+          "en": "d32db92dd431",
+          "val": "0ad77a317866"
+        },
+        "answer.f4.title": {
+          "en": "d36d39ec6a20",
+          "val": "21ee3f003911"
+        },
+        "answer.subtitle": {
+          "en": "45ffe2e45a29",
+          "val": "688b957f91eb"
+        },
+        "answer.title": {
+          "en": "1934d5ad2e54",
+          "val": "61cb84c7d453"
+        },
+        "cta.primary": {
+          "en": "500bacba293b",
+          "val": "08252e831ba9"
+        },
+        "cta.secondary": {
+          "en": "bb6c0c1870bc",
+          "val": "86f6da7a662f"
+        },
+        "cta.subtitle": {
+          "en": "880832604592",
+          "val": "92045fe06b63"
+        },
+        "cta.title": {
+          "en": "6de61472b1d6",
+          "val": "617d2151ec12"
+        },
+        "deckpacks.cat.history.desc": {
+          "en": "6a321fab68fb",
+          "val": "b0aaa86d3f84"
+        },
+        "deckpacks.cat.history.title": {
+          "en": "0e7696009337",
+          "val": "fa4252aad822"
+        },
+        "deckpacks.cat.languages.desc": {
+          "en": "79eb122e8898",
+          "val": "da28a5622e3e"
+        },
+        "deckpacks.cat.languages.title": {
+          "en": "318655cea4bd",
+          "val": "bb62b7487e12"
+        },
+        "deckpacks.cat.math.desc": {
+          "en": "9f4ed0ef87ad",
+          "val": "c7fce7d6027a"
+        },
+        "deckpacks.cat.math.title": {
+          "en": "cdba6dc33e22",
+          "val": "c8fa47b787a5"
+        },
+        "deckpacks.cat.science.desc": {
+          "en": "839489b491de",
+          "val": "1b007bd9469e"
+        },
+        "deckpacks.cat.science.title": {
+          "en": "9d948c73e0ad",
+          "val": "7c2c10f8b285"
+        },
+        "deckpacks.count.history": {
+          "en": "43f21735eafb",
+          "val": "8490681dadd6"
+        },
+        "deckpacks.count.languages": {
+          "en": "91f535174d8a",
+          "val": "2d14f857605d"
+        },
+        "deckpacks.count.math": {
+          "en": "43f21735eafb",
+          "val": "8490681dadd6"
+        },
+        "deckpacks.count.science": {
+          "en": "43f21735eafb",
+          "val": "8490681dadd6"
+        },
+        "deckpacks.more": {
+          "en": "d02a09ec432f",
+          "val": "9719ea76b0c9"
+        },
+        "deckpacks.subtitle": {
+          "en": "f8e01e70dfbe",
+          "val": "09a5cee4abbd"
+        },
+        "deckpacks.title": {
+          "en": "88d9587d39e7",
+          "val": "6912e734077e"
+        },
+        "dl.all.title": {
+          "en": "6d46bb346f19",
+          "val": "eada4499d305"
+        },
+        "dl.mac.intel": {
+          "en": "5e8bb259f031",
+          "val": "f408479d3be9"
+        },
+        "dl.primary.default": {
+          "en": "fa52617e850c",
+          "val": "9d59c661a875"
+        },
+        "dl.primary.linux": {
+          "en": "26db97bea131",
+          "val": "9697562e4a17"
+        },
+        "dl.primary.macos": {
+          "en": "89f805095ed1",
+          "val": "5109460bd27b"
+        },
+        "dl.primary.mobile": {
+          "en": "18ee765a0306",
+          "val": "b6c7e5f3df22"
+        },
+        "dl.primary.windows": {
+          "en": "51f8b8cb9747",
+          "val": "6e698200abe8"
+        },
+        "dl.releases": {
+          "en": "3b8c94fdc381",
+          "val": "3a1562cd550a"
+        },
+        "dl.verify": {
+          "en": "c493776c1a2c",
+          "val": "555c2ce4059d"
+        },
+        "footer.link.blog": {
+          "en": "8c6bc099534a",
+          "val": "c2d90d9c807d"
+        },
+        "footer.link.discord": {
+          "en": "053bc65874ad",
+          "val": "b641a51a903c"
+        },
+        "footer.link.facebook": {
+          "en": "d41f5b4977ee",
+          "val": "dc2aa220a9ad"
+        },
+        "footer.link.github": {
+          "en": "f911e414cf6b",
+          "val": "f911e414cf6b"
+        },
+        "footer.link.x": {
+          "en": "89c9b65356e3",
+          "val": "12eb8f59ab93"
+        },
+        "footer.link.youtube": {
+          "en": "fb7accfff8c6",
+          "val": "fb7accfff8c6"
+        },
+        "footer.note": {
+          "en": "86b68141cff4",
+          "val": "f11a89eb1ae1"
+        },
+        "footer.privacy": {
+          "en": "506ff3946215",
+          "val": "cb28e8a04060"
+        },
+        "footer.social.title": {
+          "en": "6af92a1f668e",
+          "val": "b9e114486a5f"
+        },
+        "hero.card.a": {
+          "en": "0f1968670c8f",
+          "val": "897cb9ecdee3"
+        },
+        "hero.card.aLabel": {
+          "en": "b2a3aa602762",
+          "val": "0b4aeff245b6"
+        },
+        "hero.card.again": {
+          "en": "f72894d8fbb3",
+          "val": "0cd81951e1f1"
+        },
+        "hero.card.deck": {
+          "en": "aecf0120ccc8",
+          "val": "4bd2f6ff8327"
+        },
+        "hero.card.due": {
+          "en": "19e82138c35f",
+          "val": "02a95cd816bf"
+        },
+        "hero.card.easy": {
+          "en": "d6915875decb",
+          "val": "ac6e53ae8324"
+        },
+        "hero.card.good": {
+          "en": "c939327ca16d",
+          "val": "a4286dfe89eb"
+        },
+        "hero.card.hard": {
+          "en": "9e73f8fa9cb7",
+          "val": "ffd16249311c"
+        },
+        "hero.card.q": {
+          "en": "1060c1d6650c",
+          "val": "258d7147911b"
+        },
+        "hero.card.qLabel": {
+          "en": "289aff12b042",
+          "val": "1e6703a2250e"
+        },
+        "hero.card.rate": {
+          "en": "e0d28c2bdca7",
+          "val": "b7fd1977f53e"
+        },
+        "hero.cta.primary": {
+          "en": "995cc5274b15",
+          "val": "19854b53e53d"
+        },
+        "hero.cta.secondary": {
+          "en": "a105ad29235a",
+          "val": "16bac17f6081"
+        },
+        "hero.eyebrow": {
+          "en": "4f54dc8f9fbb",
+          "val": "1877558e5ce3"
+        },
+        "hero.subtitle": {
+          "en": "3c0666048650",
+          "val": "76fcf06d31f3"
+        },
+        "hero.title.accent": {
+          "en": "d630d5cf721e",
+          "val": "48d367c53b6e"
+        },
+        "hero.title.pre": {
+          "en": "8adfaab65165",
+          "val": "c861306d8e61"
+        },
+        "how.s1.desc": {
+          "en": "a150640ebc9c",
+          "val": "71b7f95400be"
+        },
+        "how.s1.title": {
+          "en": "48130ccf90c3",
+          "val": "6ffa7be49536"
+        },
+        "how.s2.desc": {
+          "en": "c74371951e74",
+          "val": "86109eaf0187"
+        },
+        "how.s2.title": {
+          "en": "aa6284e29c5c",
+          "val": "82e347cb447a"
+        },
+        "how.s3.desc": {
+          "en": "6758f27462dd",
+          "val": "715a04505241"
+        },
+        "how.s3.title": {
+          "en": "c6041d388950",
+          "val": "d448fdbb22ca"
+        },
+        "how.s4.desc": {
+          "en": "4b51c186ae7d",
+          "val": "34c3de226677"
+        },
+        "how.s4.title": {
+          "en": "7c910e58482e",
+          "val": "3de85f33ed33"
+        },
+        "how.title": {
+          "en": "eab60de6d586",
+          "val": "6e57fe50a5a2"
+        },
+        "install.demo.cmd": {
+          "en": "386452747ffe",
+          "val": "386452747ffe"
+        },
+        "install.demo.desc": {
+          "en": "59927085f6c3",
+          "val": "7231332a1903"
+        },
+        "install.demo.title": {
+          "en": "12381f71fbb5",
+          "val": "5fc18f61130a"
+        },
+        "install.local.cmd": {
+          "en": "c2f28dc06dad",
+          "val": "c2f28dc06dad"
+        },
+        "install.local.desc": {
+          "en": "d2c74d582c3f",
+          "val": "bce937f9baf7"
+        },
+        "install.local.title": {
+          "en": "5396cf9279e1",
+          "val": "8719d52af02e"
+        },
+        "install.register.cmd": {
+          "en": "183acb4f4f41",
+          "val": "183acb4f4f41"
+        },
+        "install.register.desc": {
+          "en": "54bda7b9ae02",
+          "val": "58c9d40f9544"
+        },
+        "install.register.title": {
+          "en": "a7739353c6c5",
+          "val": "3ce6bc917ce5"
+        },
+        "install.subtitle": {
+          "en": "16e386ddacc2",
+          "val": "b58fbbaf389e"
+        },
+        "install.title": {
+          "en": "ffe1763a241e",
+          "val": "c6ad1a7b9a40"
+        },
+        "privacy.f1.desc": {
+          "en": "79bc909fc9c4",
+          "val": "350e6a3c505f"
+        },
+        "privacy.f1.title": {
+          "en": "68e86b86dcca",
+          "val": "6c42b16f21eb"
+        },
+        "privacy.f2.desc": {
+          "en": "2f1884d85c85",
+          "val": "e1961b122fc3"
+        },
+        "privacy.f2.title": {
+          "en": "be1ece09edbf",
+          "val": "09a4198f1da7"
+        },
+        "privacy.f3.desc": {
+          "en": "e1384288fd2c",
+          "val": "91f9798bd438"
+        },
+        "privacy.f3.title": {
+          "en": "4891b4e2a043",
+          "val": "6b9c8eed85bf"
+        },
+        "privacy.subtitle": {
+          "en": "2a76755a9758",
+          "val": "046801d88bf0"
+        },
+        "privacy.title": {
+          "en": "94a01f943cf1",
+          "val": "29a2d6cb442f"
+        },
+        "site.description": {
+          "en": "460f615f7b78",
+          "val": "c5c4c85041d8"
+        },
+        "site.title": {
+          "en": "ee83859201be",
+          "val": "1041364152dc"
+        },
+        "teaser.subtitle": {
+          "en": "7527983bc6fb",
+          "val": "0dc46f5a10be"
+        },
+        "teaser.title": {
+          "en": "26ceae0deed7",
+          "val": "16bac17f6081"
+        },
+        "why.p1.desc": {
+          "en": "4579b99a7d3e",
+          "val": "3bc708149a65"
+        },
+        "why.p1.title": {
+          "en": "01ce57f6cd27",
+          "val": "34f36c5f2e2b"
+        },
+        "why.p2.desc": {
+          "en": "fbedf9e09054",
+          "val": "fb37966fbfb7"
+        },
+        "why.p2.title": {
+          "en": "a28328261c62",
+          "val": "b04fc04b9b2e"
+        },
+        "why.p3.desc": {
+          "en": "1e0ebce3600a",
+          "val": "40bb5b2b1455"
+        },
+        "why.p3.title": {
+          "en": "7a88073b6165",
+          "val": "3bece4bb347d"
+        },
+        "why.subtitle": {
+          "en": "6c03b4896ad9",
+          "val": "533cd9ce3fda"
+        },
+        "why.title": {
+          "en": "4346b1bf4feb",
+          "val": "fb268ac59944"
+        }
+      },
+      "pages": {
+        "continuity.html": {
+          "en": "18e5eaf55b90"
+        },
+        "index.html": {
+          "en": "f81f0dde66e5"
+        },
+        "privacy.html": {
+          "en": "e27a0b3d6f8f"
+        },
+        "self-register.html": {
+          "en": "09b7824e92dd"
+        },
+        "services.html": {
+          "en": "1b5fd6efdaa4"
+        }
+      }
+    },
+    "hi": {
+      "keys": {
+        "answer.f1.desc": {
+          "en": "b192790484a2",
+          "val": "44dacc4c141a"
+        },
+        "answer.f1.title": {
+          "en": "dba2dcaf3cb2",
+          "val": "3c999003d459"
+        },
+        "answer.f2.desc": {
+          "en": "1315f074ad3e",
+          "val": "821b9192f1b3"
+        },
+        "answer.f2.title": {
+          "en": "7db8fa569c3d",
+          "val": "8b8bc791d2e3"
+        },
+        "answer.f3.desc": {
+          "en": "4ee59c103d17",
+          "val": "7bdd5d6ae5af"
+        },
+        "answer.f3.title": {
+          "en": "f52e06762e6a",
+          "val": "1a3ce858b9b3"
+        },
+        "answer.f4.desc": {
+          "en": "d32db92dd431",
+          "val": "e46ae49cea07"
+        },
+        "answer.f4.title": {
+          "en": "d36d39ec6a20",
+          "val": "cefc41305e85"
+        },
+        "answer.subtitle": {
+          "en": "45ffe2e45a29",
+          "val": "fa97da88381f"
+        },
+        "answer.title": {
+          "en": "1934d5ad2e54",
+          "val": "b727e0eebe47"
+        },
+        "cta.primary": {
+          "en": "500bacba293b",
+          "val": "864a7f7839bf"
+        },
+        "cta.secondary": {
+          "en": "bb6c0c1870bc",
+          "val": "04d167ff9188"
+        },
+        "cta.subtitle": {
+          "en": "880832604592",
+          "val": "38b4b6c52f93"
+        },
+        "cta.title": {
+          "en": "6de61472b1d6",
+          "val": "007d54455955"
+        },
+        "deckpacks.cat.history.desc": {
+          "en": "6a321fab68fb",
+          "val": "f66dc2affba4"
+        },
+        "deckpacks.cat.history.title": {
+          "en": "0e7696009337",
+          "val": "a4631cb7e42a"
+        },
+        "deckpacks.cat.languages.desc": {
+          "en": "79eb122e8898",
+          "val": "653144f5ff96"
+        },
+        "deckpacks.cat.languages.title": {
+          "en": "318655cea4bd",
+          "val": "34358f1cfb7c"
+        },
+        "deckpacks.cat.math.desc": {
+          "en": "9f4ed0ef87ad",
+          "val": "0caa0ccbf352"
+        },
+        "deckpacks.cat.math.title": {
+          "en": "cdba6dc33e22",
+          "val": "6e24d0413dcb"
+        },
+        "deckpacks.cat.science.desc": {
+          "en": "839489b491de",
+          "val": "3aaa80066e6b"
+        },
+        "deckpacks.cat.science.title": {
+          "en": "9d948c73e0ad",
+          "val": "a22187c08938"
+        },
+        "deckpacks.count.history": {
+          "en": "43f21735eafb",
+          "val": "d0f12eab27ce"
+        },
+        "deckpacks.count.languages": {
+          "en": "91f535174d8a",
+          "val": "d4c77bbcd322"
+        },
+        "deckpacks.count.math": {
+          "en": "43f21735eafb",
+          "val": "d0f12eab27ce"
+        },
+        "deckpacks.count.science": {
+          "en": "43f21735eafb",
+          "val": "d0f12eab27ce"
+        },
+        "deckpacks.more": {
+          "en": "d02a09ec432f",
+          "val": "527626ec27de"
+        },
+        "deckpacks.subtitle": {
+          "en": "f8e01e70dfbe",
+          "val": "ee2928869d77"
+        },
+        "deckpacks.title": {
+          "en": "88d9587d39e7",
+          "val": "23b68a529fa4"
+        },
+        "dl.all.title": {
+          "en": "6d46bb346f19",
+          "val": "cccd3c6cd292"
+        },
+        "dl.mac.intel": {
+          "en": "5e8bb259f031",
+          "val": "ca5dd1cc4a22"
+        },
+        "dl.primary.default": {
+          "en": "fa52617e850c",
+          "val": "e22e95644e3c"
+        },
+        "dl.primary.linux": {
+          "en": "26db97bea131",
+          "val": "b24c09d42577"
+        },
+        "dl.primary.macos": {
+          "en": "89f805095ed1",
+          "val": "6dd45f21b882"
+        },
+        "dl.primary.mobile": {
+          "en": "18ee765a0306",
+          "val": "6314ff564b0f"
+        },
+        "dl.primary.windows": {
+          "en": "51f8b8cb9747",
+          "val": "8ef02ddd99fa"
+        },
+        "dl.releases": {
+          "en": "3b8c94fdc381",
+          "val": "047a907bb277"
+        },
+        "dl.verify": {
+          "en": "c493776c1a2c",
+          "val": "345e6d7057e6"
+        },
+        "footer.link.blog": {
+          "en": "8c6bc099534a",
+          "val": "ddd5a013344a"
+        },
+        "footer.link.discord": {
+          "en": "053bc65874ad",
+          "val": "640aa2db165e"
+        },
+        "footer.link.facebook": {
+          "en": "d41f5b4977ee",
+          "val": "d41f5b4977ee"
+        },
+        "footer.link.github": {
+          "en": "f911e414cf6b",
+          "val": "f911e414cf6b"
+        },
+        "footer.link.x": {
+          "en": "89c9b65356e3",
+          "val": "62d2c8ebe13e"
+        },
+        "footer.link.youtube": {
+          "en": "fb7accfff8c6",
+          "val": "fb7accfff8c6"
+        },
+        "footer.note": {
+          "en": "86b68141cff4",
+          "val": "d0a496a9b549"
+        },
+        "footer.privacy": {
+          "en": "506ff3946215",
+          "val": "bf30f85b1291"
+        },
+        "footer.social.title": {
+          "en": "6af92a1f668e",
+          "val": "30453dda1af9"
+        },
+        "hero.card.a": {
+          "en": "0f1968670c8f",
+          "val": "97b7ce6db4c7"
+        },
+        "hero.card.aLabel": {
+          "en": "b2a3aa602762",
+          "val": "2f1c8a0d09e1"
+        },
+        "hero.card.again": {
+          "en": "f72894d8fbb3",
+          "val": "d4336820277b"
+        },
+        "hero.card.deck": {
+          "en": "aecf0120ccc8",
+          "val": "9a116d8862ec"
+        },
+        "hero.card.due": {
+          "en": "19e82138c35f",
+          "val": "b032e58d6697"
+        },
+        "hero.card.easy": {
+          "en": "d6915875decb",
+          "val": "c641261a05e3"
+        },
+        "hero.card.good": {
+          "en": "c939327ca16d",
+          "val": "5c3f6718840c"
+        },
+        "hero.card.hard": {
+          "en": "9e73f8fa9cb7",
+          "val": "7f0b65a670b0"
+        },
+        "hero.card.q": {
+          "en": "1060c1d6650c",
+          "val": "7520aac00563"
+        },
+        "hero.card.qLabel": {
+          "en": "289aff12b042",
+          "val": "e973ff279aef"
+        },
+        "hero.card.rate": {
+          "en": "e0d28c2bdca7",
+          "val": "86b83277a1e0"
+        },
+        "hero.cta.primary": {
+          "en": "995cc5274b15",
+          "val": "ad1d9abcef50"
+        },
+        "hero.cta.secondary": {
+          "en": "a105ad29235a",
+          "val": "b4d6d1a6f317"
+        },
+        "hero.eyebrow": {
+          "en": "4f54dc8f9fbb",
+          "val": "f90c3d0b8360"
+        },
+        "hero.subtitle": {
+          "en": "3c0666048650",
+          "val": "0bab8649df69"
+        },
+        "hero.title.accent": {
+          "en": "d630d5cf721e",
+          "val": "7e6bd82b45cd"
+        },
+        "hero.title.pre": {
+          "en": "8adfaab65165",
+          "val": "04733c9624ff"
+        },
+        "how.s1.desc": {
+          "en": "a150640ebc9c",
+          "val": "e61a8030a865"
+        },
+        "how.s1.title": {
+          "en": "48130ccf90c3",
+          "val": "941bf60d8d16"
+        },
+        "how.s2.desc": {
+          "en": "c74371951e74",
+          "val": "5808d5b5970d"
+        },
+        "how.s2.title": {
+          "en": "aa6284e29c5c",
+          "val": "19bfcf2d19ce"
+        },
+        "how.s3.desc": {
+          "en": "6758f27462dd",
+          "val": "3be39b962dba"
+        },
+        "how.s3.title": {
+          "en": "c6041d388950",
+          "val": "dc2ba5bbfbcc"
+        },
+        "how.s4.desc": {
+          "en": "4b51c186ae7d",
+          "val": "1fd938b6a090"
+        },
+        "how.s4.title": {
+          "en": "7c910e58482e",
+          "val": "e7988e9c5fda"
+        },
+        "how.title": {
+          "en": "eab60de6d586",
+          "val": "1c976c89f6c4"
+        },
+        "install.demo.cmd": {
+          "en": "386452747ffe",
+          "val": "386452747ffe"
+        },
+        "install.demo.desc": {
+          "en": "59927085f6c3",
+          "val": "e5a5897070fc"
+        },
+        "install.demo.title": {
+          "en": "12381f71fbb5",
+          "val": "db1630c16d84"
+        },
+        "install.local.cmd": {
+          "en": "c2f28dc06dad",
+          "val": "c2f28dc06dad"
+        },
+        "install.local.desc": {
+          "en": "d2c74d582c3f",
+          "val": "4766e22a6b46"
+        },
+        "install.local.title": {
+          "en": "5396cf9279e1",
+          "val": "95ae8e927ddd"
+        },
+        "install.register.cmd": {
+          "en": "183acb4f4f41",
+          "val": "183acb4f4f41"
+        },
+        "install.register.desc": {
+          "en": "54bda7b9ae02",
+          "val": "1ef747f08a7c"
+        },
+        "install.register.title": {
+          "en": "a7739353c6c5",
+          "val": "5456d49205d3"
+        },
+        "install.subtitle": {
+          "en": "16e386ddacc2",
+          "val": "46cd6530d0ee"
+        },
+        "install.title": {
+          "en": "ffe1763a241e",
+          "val": "09dafe7a8d3a"
+        },
+        "privacy.f1.desc": {
+          "en": "79bc909fc9c4",
+          "val": "aa80069e23f4"
+        },
+        "privacy.f1.title": {
+          "en": "68e86b86dcca",
+          "val": "641b3b15056d"
+        },
+        "privacy.f2.desc": {
+          "en": "2f1884d85c85",
+          "val": "0cd21d5570de"
+        },
+        "privacy.f2.title": {
+          "en": "be1ece09edbf",
+          "val": "de74b3d4a104"
+        },
+        "privacy.f3.desc": {
+          "en": "e1384288fd2c",
+          "val": "46f4d72cb8bd"
+        },
+        "privacy.f3.title": {
+          "en": "4891b4e2a043",
+          "val": "76502f7ab05c"
+        },
+        "privacy.subtitle": {
+          "en": "2a76755a9758",
+          "val": "cf6ea7015e91"
+        },
+        "privacy.title": {
+          "en": "94a01f943cf1",
+          "val": "23a203f1cdbd"
+        },
+        "site.description": {
+          "en": "460f615f7b78",
+          "val": "4e4c2c19c13f"
+        },
+        "site.title": {
+          "en": "ee83859201be",
+          "val": "25355e271719"
+        },
+        "teaser.subtitle": {
+          "en": "7527983bc6fb",
+          "val": "09e93520a976"
+        },
+        "teaser.title": {
+          "en": "26ceae0deed7",
+          "val": "632238647234"
+        },
+        "why.p1.desc": {
+          "en": "4579b99a7d3e",
+          "val": "b3907ffbd363"
+        },
+        "why.p1.title": {
+          "en": "01ce57f6cd27",
+          "val": "ed79cca6600a"
+        },
+        "why.p2.desc": {
+          "en": "fbedf9e09054",
+          "val": "69a96242d0f0"
+        },
+        "why.p2.title": {
+          "en": "a28328261c62",
+          "val": "31c8cf1cd8ca"
+        },
+        "why.p3.desc": {
+          "en": "1e0ebce3600a",
+          "val": "6438b2200ff0"
+        },
+        "why.p3.title": {
+          "en": "7a88073b6165",
+          "val": "c7553d5848ca"
+        },
+        "why.subtitle": {
+          "en": "6c03b4896ad9",
+          "val": "0824319c9201"
+        },
+        "why.title": {
+          "en": "4346b1bf4feb",
+          "val": "b2ed2597482c"
+        }
+      },
+      "pages": {
+        "continuity.html": {
+          "en": "18e5eaf55b90"
+        },
+        "index.html": {
+          "en": "f81f0dde66e5"
+        },
+        "privacy.html": {
+          "en": "e27a0b3d6f8f"
+        },
+        "self-register.html": {
+          "en": "09b7824e92dd"
+        },
+        "services.html": {
+          "en": "1b5fd6efdaa4"
+        }
+      }
+    },
+    "it": {
+      "keys": {
+        "answer.f1.desc": {
+          "en": "b192790484a2",
+          "val": "48df007fe406"
+        },
+        "answer.f1.title": {
+          "en": "dba2dcaf3cb2",
+          "val": "4c49c79b316e"
+        },
+        "answer.f2.desc": {
+          "en": "1315f074ad3e",
+          "val": "20b986cfb2d2"
+        },
+        "answer.f2.title": {
+          "en": "7db8fa569c3d",
+          "val": "de3ae575e9d3"
+        },
+        "answer.f3.desc": {
+          "en": "4ee59c103d17",
+          "val": "5c48e2933775"
+        },
+        "answer.f3.title": {
+          "en": "f52e06762e6a",
+          "val": "a34d2a2c2e8a"
+        },
+        "answer.f4.desc": {
+          "en": "d32db92dd431",
+          "val": "a3f75638ed84"
+        },
+        "answer.f4.title": {
+          "en": "d36d39ec6a20",
+          "val": "613b33ef1013"
+        },
+        "answer.subtitle": {
+          "en": "45ffe2e45a29",
+          "val": "5f7eb458dbc5"
+        },
+        "answer.title": {
+          "en": "1934d5ad2e54",
+          "val": "a63dc588fbfb"
+        },
+        "cta.primary": {
+          "en": "500bacba293b",
+          "val": "60e19294ca8c"
+        },
+        "cta.secondary": {
+          "en": "bb6c0c1870bc",
+          "val": "def38a9a3e02"
+        },
+        "cta.subtitle": {
+          "en": "880832604592",
+          "val": "24732c4768bc"
+        },
+        "cta.title": {
+          "en": "6de61472b1d6",
+          "val": "97066e391ebc"
+        },
+        "deckpacks.cat.history.desc": {
+          "en": "6a321fab68fb",
+          "val": "2f5a4010cc68"
+        },
+        "deckpacks.cat.history.title": {
+          "en": "0e7696009337",
+          "val": "cbe96387be5a"
+        },
+        "deckpacks.cat.languages.desc": {
+          "en": "79eb122e8898",
+          "val": "7164675a1eb1"
+        },
+        "deckpacks.cat.languages.title": {
+          "en": "318655cea4bd",
+          "val": "5295af12f705"
+        },
+        "deckpacks.cat.math.desc": {
+          "en": "9f4ed0ef87ad",
+          "val": "843845a65443"
+        },
+        "deckpacks.cat.math.title": {
+          "en": "cdba6dc33e22",
+          "val": "db69ca266f00"
+        },
+        "deckpacks.cat.science.desc": {
+          "en": "839489b491de",
+          "val": "4060a3f39e85"
+        },
+        "deckpacks.cat.science.title": {
+          "en": "9d948c73e0ad",
+          "val": "f36cdd445c69"
+        },
+        "deckpacks.count.history": {
+          "en": "43f21735eafb",
+          "val": "f05d056ad675"
+        },
+        "deckpacks.count.languages": {
+          "en": "91f535174d8a",
+          "val": "590baff1faa9"
+        },
+        "deckpacks.count.math": {
+          "en": "43f21735eafb",
+          "val": "f05d056ad675"
+        },
+        "deckpacks.count.science": {
+          "en": "43f21735eafb",
+          "val": "f05d056ad675"
+        },
+        "deckpacks.more": {
+          "en": "d02a09ec432f",
+          "val": "cab8c652afbd"
+        },
+        "deckpacks.subtitle": {
+          "en": "f8e01e70dfbe",
+          "val": "fa1ef1b627c3"
+        },
+        "deckpacks.title": {
+          "en": "88d9587d39e7",
+          "val": "1fb2a49a6edc"
+        },
+        "dl.all.title": {
+          "en": "6d46bb346f19",
+          "val": "5cb3ff6e13fb"
+        },
+        "dl.mac.intel": {
+          "en": "5e8bb259f031",
+          "val": "398671a35d89"
+        },
+        "dl.primary.default": {
+          "en": "fa52617e850c",
+          "val": "dff1833bbfb5"
+        },
+        "dl.primary.linux": {
+          "en": "26db97bea131",
+          "val": "437f814a683a"
+        },
+        "dl.primary.macos": {
+          "en": "89f805095ed1",
+          "val": "2c7e685354fe"
+        },
+        "dl.primary.mobile": {
+          "en": "18ee765a0306",
+          "val": "32008e7797c9"
+        },
+        "dl.primary.windows": {
+          "en": "51f8b8cb9747",
+          "val": "faefdaf3a24d"
+        },
+        "dl.releases": {
+          "en": "3b8c94fdc381",
+          "val": "00f825315ef2"
+        },
+        "dl.verify": {
+          "en": "c493776c1a2c",
+          "val": "38810750685d"
+        },
+        "footer.link.blog": {
+          "en": "8c6bc099534a",
+          "val": "8c6bc099534a"
+        },
+        "footer.link.discord": {
+          "en": "053bc65874ad",
+          "val": "053bc65874ad"
+        },
+        "footer.link.facebook": {
+          "en": "d41f5b4977ee",
+          "val": "d41f5b4977ee"
+        },
+        "footer.link.github": {
+          "en": "f911e414cf6b",
+          "val": "f911e414cf6b"
+        },
+        "footer.link.x": {
+          "en": "89c9b65356e3",
+          "val": "89c9b65356e3"
+        },
+        "footer.link.youtube": {
+          "en": "fb7accfff8c6",
+          "val": "fb7accfff8c6"
+        },
+        "footer.note": {
+          "en": "86b68141cff4",
+          "val": "1a7a704c5626"
+        },
+        "footer.privacy": {
+          "en": "506ff3946215",
+          "val": "20d83e15d7b4"
+        },
+        "footer.social.title": {
+          "en": "6af92a1f668e",
+          "val": "77bba4258467"
+        },
+        "hero.card.a": {
+          "en": "0f1968670c8f",
+          "val": "d1c1cc59dcd1"
+        },
+        "hero.card.aLabel": {
+          "en": "b2a3aa602762",
+          "val": "5df96969fea6"
+        },
+        "hero.card.again": {
+          "en": "f72894d8fbb3",
+          "val": "3929667bea36"
+        },
+        "hero.card.deck": {
+          "en": "aecf0120ccc8",
+          "val": "fce674363ac3"
+        },
+        "hero.card.due": {
+          "en": "19e82138c35f",
+          "val": "e7674b44a224"
+        },
+        "hero.card.easy": {
+          "en": "d6915875decb",
+          "val": "99d9d7b93ec6"
+        },
+        "hero.card.good": {
+          "en": "c939327ca16d",
+          "val": "da3cdf947f5c"
+        },
+        "hero.card.hard": {
+          "en": "9e73f8fa9cb7",
+          "val": "da1f3bdb625a"
+        },
+        "hero.card.q": {
+          "en": "1060c1d6650c",
+          "val": "48ea100c5a47"
+        },
+        "hero.card.qLabel": {
+          "en": "289aff12b042",
+          "val": "9df0babb67d4"
+        },
+        "hero.card.rate": {
+          "en": "e0d28c2bdca7",
+          "val": "07b179cb9b9a"
+        },
+        "hero.cta.primary": {
+          "en": "995cc5274b15",
+          "val": "7885c7f6dc86"
+        },
+        "hero.cta.secondary": {
+          "en": "a105ad29235a",
+          "val": "b162fd8552b7"
+        },
+        "hero.eyebrow": {
+          "en": "4f54dc8f9fbb",
+          "val": "ff4f8d6588f0"
+        },
+        "hero.subtitle": {
+          "en": "3c0666048650",
+          "val": "469341d46602"
+        },
+        "hero.title.accent": {
+          "en": "d630d5cf721e",
+          "val": "f5a36e583ec5"
+        },
+        "hero.title.pre": {
+          "en": "8adfaab65165",
+          "val": "e16a9daf1632"
+        },
+        "how.s1.desc": {
+          "en": "a150640ebc9c",
+          "val": "1979060029f4"
+        },
+        "how.s1.title": {
+          "en": "48130ccf90c3",
+          "val": "23780d258c94"
+        },
+        "how.s2.desc": {
+          "en": "c74371951e74",
+          "val": "9ebb4e8c9a6e"
+        },
+        "how.s2.title": {
+          "en": "aa6284e29c5c",
+          "val": "7427307d48c0"
+        },
+        "how.s3.desc": {
+          "en": "6758f27462dd",
+          "val": "b92984805615"
+        },
+        "how.s3.title": {
+          "en": "c6041d388950",
+          "val": "de376013f540"
+        },
+        "how.s4.desc": {
+          "en": "4b51c186ae7d",
+          "val": "128a6e23099c"
+        },
+        "how.s4.title": {
+          "en": "7c910e58482e",
+          "val": "8cf078c14da8"
+        },
+        "how.title": {
+          "en": "eab60de6d586",
+          "val": "7fe3a1c3edf2"
+        },
+        "install.demo.cmd": {
+          "en": "386452747ffe",
+          "val": "386452747ffe"
+        },
+        "install.demo.desc": {
+          "en": "59927085f6c3",
+          "val": "333c8dcd5173"
+        },
+        "install.demo.title": {
+          "en": "12381f71fbb5",
+          "val": "697856a7893d"
+        },
+        "install.local.cmd": {
+          "en": "c2f28dc06dad",
+          "val": "c2f28dc06dad"
+        },
+        "install.local.desc": {
+          "en": "d2c74d582c3f",
+          "val": "df58a167d592"
+        },
+        "install.local.title": {
+          "en": "5396cf9279e1",
+          "val": "7d9aeaa7d0fe"
+        },
+        "install.register.cmd": {
+          "en": "183acb4f4f41",
+          "val": "183acb4f4f41"
+        },
+        "install.register.desc": {
+          "en": "54bda7b9ae02",
+          "val": "c66a3cde97dc"
+        },
+        "install.register.title": {
+          "en": "a7739353c6c5",
+          "val": "d7fdb4942200"
+        },
+        "install.subtitle": {
+          "en": "16e386ddacc2",
+          "val": "5aa8f5ce54ac"
+        },
+        "install.title": {
+          "en": "ffe1763a241e",
+          "val": "1eb4d7b8d230"
+        },
+        "privacy.f1.desc": {
+          "en": "79bc909fc9c4",
+          "val": "d983f7746fc6"
+        },
+        "privacy.f1.title": {
+          "en": "68e86b86dcca",
+          "val": "ab3597bed85d"
+        },
+        "privacy.f2.desc": {
+          "en": "2f1884d85c85",
+          "val": "878c60b3d5c6"
+        },
+        "privacy.f2.title": {
+          "en": "be1ece09edbf",
+          "val": "6d93e5a1d2d1"
+        },
+        "privacy.f3.desc": {
+          "en": "e1384288fd2c",
+          "val": "3f075b4f5ee9"
+        },
+        "privacy.f3.title": {
+          "en": "4891b4e2a043",
+          "val": "1dcce08f9ffd"
+        },
+        "privacy.subtitle": {
+          "en": "2a76755a9758",
+          "val": "5d2fca47d2db"
+        },
+        "privacy.title": {
+          "en": "94a01f943cf1",
+          "val": "cee03a628023"
+        },
+        "site.description": {
+          "en": "460f615f7b78",
+          "val": "ecb8a31be915"
+        },
+        "site.title": {
+          "en": "ee83859201be",
+          "val": "f1fa57d3614b"
+        },
+        "teaser.subtitle": {
+          "en": "7527983bc6fb",
+          "val": "c17e1d564b15"
+        },
+        "teaser.title": {
+          "en": "26ceae0deed7",
+          "val": "2ef2e1628a49"
+        },
+        "why.p1.desc": {
+          "en": "4579b99a7d3e",
+          "val": "3180e046b869"
+        },
+        "why.p1.title": {
+          "en": "01ce57f6cd27",
+          "val": "01c0012804c5"
+        },
+        "why.p2.desc": {
+          "en": "fbedf9e09054",
+          "val": "ee3e3044ef23"
+        },
+        "why.p2.title": {
+          "en": "a28328261c62",
+          "val": "32bb8d5c3741"
+        },
+        "why.p3.desc": {
+          "en": "1e0ebce3600a",
+          "val": "6f85e332a11f"
+        },
+        "why.p3.title": {
+          "en": "7a88073b6165",
+          "val": "fddf11602f1a"
+        },
+        "why.subtitle": {
+          "en": "6c03b4896ad9",
+          "val": "438d4091b08e"
+        },
+        "why.title": {
+          "en": "4346b1bf4feb",
+          "val": "a1bb4b0343e9"
+        }
+      },
+      "pages": {
+        "continuity.html": {
+          "en": "18e5eaf55b90"
+        },
+        "index.html": {
+          "en": "f81f0dde66e5"
+        },
+        "privacy.html": {
+          "en": "e27a0b3d6f8f"
+        },
+        "self-register.html": {
+          "en": "09b7824e92dd"
+        },
+        "services.html": {
+          "en": "1b5fd6efdaa4"
+        }
+      }
+    },
+    "ja": {
+      "keys": {
+        "answer.f1.desc": {
+          "en": "b192790484a2",
+          "val": "92bf36a9b36f"
+        },
+        "answer.f1.title": {
+          "en": "dba2dcaf3cb2",
+          "val": "75ad9c0e26e9"
+        },
+        "answer.f2.desc": {
+          "en": "1315f074ad3e",
+          "val": "f416b05a10c6"
+        },
+        "answer.f2.title": {
+          "en": "7db8fa569c3d",
+          "val": "e54fa0508471"
+        },
+        "answer.f3.desc": {
+          "en": "4ee59c103d17",
+          "val": "59202e7d9215"
+        },
+        "answer.f3.title": {
+          "en": "f52e06762e6a",
+          "val": "9709790bf865"
+        },
+        "answer.f4.desc": {
+          "en": "d32db92dd431",
+          "val": "c0a3369a3e5d"
+        },
+        "answer.f4.title": {
+          "en": "d36d39ec6a20",
+          "val": "06300929a527"
+        },
+        "answer.subtitle": {
+          "en": "45ffe2e45a29",
+          "val": "98fce9b9599f"
+        },
+        "answer.title": {
+          "en": "1934d5ad2e54",
+          "val": "30e3ae09dc38"
+        },
+        "cta.primary": {
+          "en": "500bacba293b",
+          "val": "0528cf4a75b7"
+        },
+        "cta.secondary": {
+          "en": "bb6c0c1870bc",
+          "val": "8228866c7ae1"
+        },
+        "cta.subtitle": {
+          "en": "880832604592",
+          "val": "cff574b58f53"
+        },
+        "cta.title": {
+          "en": "6de61472b1d6",
+          "val": "de41a9c82556"
+        },
+        "deckpacks.cat.history.desc": {
+          "en": "6a321fab68fb",
+          "val": "ab6d5352770f"
+        },
+        "deckpacks.cat.history.title": {
+          "en": "0e7696009337",
+          "val": "c43d763cd49d"
+        },
+        "deckpacks.cat.languages.desc": {
+          "en": "79eb122e8898",
+          "val": "c6c5aa16fc17"
+        },
+        "deckpacks.cat.languages.title": {
+          "en": "318655cea4bd",
+          "val": "9682ba3b92f7"
+        },
+        "deckpacks.cat.math.desc": {
+          "en": "9f4ed0ef87ad",
+          "val": "9fe31a6e9f66"
+        },
+        "deckpacks.cat.math.title": {
+          "en": "cdba6dc33e22",
+          "val": "872c1fa141b5"
+        },
+        "deckpacks.cat.science.desc": {
+          "en": "839489b491de",
+          "val": "0cb7bc9fc775"
+        },
+        "deckpacks.cat.science.title": {
+          "en": "9d948c73e0ad",
+          "val": "85b235cfbd4a"
+        },
+        "deckpacks.count.history": {
+          "en": "43f21735eafb",
+          "val": "d756aa8f2912"
+        },
+        "deckpacks.count.languages": {
+          "en": "91f535174d8a",
+          "val": "4b155bb5a374"
+        },
+        "deckpacks.count.math": {
+          "en": "43f21735eafb",
+          "val": "d756aa8f2912"
+        },
+        "deckpacks.count.science": {
+          "en": "43f21735eafb",
+          "val": "d756aa8f2912"
+        },
+        "deckpacks.more": {
+          "en": "d02a09ec432f",
+          "val": "45cd33c36346"
+        },
+        "deckpacks.subtitle": {
+          "en": "f8e01e70dfbe",
+          "val": "e6b5586359ed"
+        },
+        "deckpacks.title": {
+          "en": "88d9587d39e7",
+          "val": "7b9b47337e64"
+        },
+        "dl.all.title": {
+          "en": "6d46bb346f19",
+          "val": "3c0ee01e803b"
+        },
+        "dl.mac.intel": {
+          "en": "5e8bb259f031",
+          "val": "12bb41df70c0"
+        },
+        "dl.primary.default": {
+          "en": "fa52617e850c",
+          "val": "b6490f9e4303"
+        },
+        "dl.primary.linux": {
+          "en": "26db97bea131",
+          "val": "5b8ef666af96"
+        },
+        "dl.primary.macos": {
+          "en": "89f805095ed1",
+          "val": "c51029da5e9f"
+        },
+        "dl.primary.mobile": {
+          "en": "18ee765a0306",
+          "val": "58b98b0f4fb5"
+        },
+        "dl.primary.windows": {
+          "en": "51f8b8cb9747",
+          "val": "99c614519083"
+        },
+        "dl.releases": {
+          "en": "3b8c94fdc381",
+          "val": "1d2917a64ff2"
+        },
+        "dl.verify": {
+          "en": "c493776c1a2c",
+          "val": "6e41468d00f4"
+        },
+        "footer.link.blog": {
+          "en": "8c6bc099534a",
+          "val": "63e05644ec17"
+        },
+        "footer.link.discord": {
+          "en": "053bc65874ad",
+          "val": "053bc65874ad"
+        },
+        "footer.link.facebook": {
+          "en": "d41f5b4977ee",
+          "val": "d41f5b4977ee"
+        },
+        "footer.link.github": {
+          "en": "f911e414cf6b",
+          "val": "f911e414cf6b"
+        },
+        "footer.link.x": {
+          "en": "89c9b65356e3",
+          "val": "89c9b65356e3"
+        },
+        "footer.link.youtube": {
+          "en": "fb7accfff8c6",
+          "val": "fb7accfff8c6"
+        },
+        "footer.note": {
+          "en": "86b68141cff4",
+          "val": "a10ed4d30928"
+        },
+        "footer.privacy": {
+          "en": "506ff3946215",
+          "val": "f28b5782bc5c"
+        },
+        "footer.social.title": {
+          "en": "6af92a1f668e",
+          "val": "a02f95165b59"
+        },
+        "hero.card.a": {
+          "en": "0f1968670c8f",
+          "val": "a20046c34e58"
+        },
+        "hero.card.aLabel": {
+          "en": "b2a3aa602762",
+          "val": "3fa509879d63"
+        },
+        "hero.card.again": {
+          "en": "f72894d8fbb3",
+          "val": "caee485482e9"
+        },
+        "hero.card.deck": {
+          "en": "aecf0120ccc8",
+          "val": "00280f0427cb"
+        },
+        "hero.card.due": {
+          "en": "19e82138c35f",
+          "val": "160d2d50a992"
+        },
+        "hero.card.easy": {
+          "en": "d6915875decb",
+          "val": "a80b8051b166"
+        },
+        "hero.card.good": {
+          "en": "c939327ca16d",
+          "val": "9e98065334bb"
+        },
+        "hero.card.hard": {
+          "en": "9e73f8fa9cb7",
+          "val": "edfd15ad8ea7"
+        },
+        "hero.card.q": {
+          "en": "1060c1d6650c",
+          "val": "d192430eb5ef"
+        },
+        "hero.card.qLabel": {
+          "en": "289aff12b042",
+          "val": "71f69a5044ab"
+        },
+        "hero.card.rate": {
+          "en": "e0d28c2bdca7",
+          "val": "8aa0fddb1d44"
+        },
+        "hero.cta.primary": {
+          "en": "995cc5274b15",
+          "val": "57786f03017d"
+        },
+        "hero.cta.secondary": {
+          "en": "a105ad29235a",
+          "val": "d88f30aa1536"
+        },
+        "hero.eyebrow": {
+          "en": "4f54dc8f9fbb",
+          "val": "78cdb7fcfd72"
+        },
+        "hero.subtitle": {
+          "en": "3c0666048650",
+          "val": "b4d0e13281de"
+        },
+        "hero.title.accent": {
+          "en": "d630d5cf721e",
+          "val": "c65513600d0d"
+        },
+        "hero.title.pre": {
+          "en": "8adfaab65165",
+          "val": "49fb4a955035"
+        },
+        "how.s1.desc": {
+          "en": "a150640ebc9c",
+          "val": "d1e877a7dadc"
+        },
+        "how.s1.title": {
+          "en": "48130ccf90c3",
+          "val": "49145928f0f6"
+        },
+        "how.s2.desc": {
+          "en": "c74371951e74",
+          "val": "ea0083be63df"
+        },
+        "how.s2.title": {
+          "en": "aa6284e29c5c",
+          "val": "6e59c170623d"
+        },
+        "how.s3.desc": {
+          "en": "6758f27462dd",
+          "val": "ea0d4c23b0aa"
+        },
+        "how.s3.title": {
+          "en": "c6041d388950",
+          "val": "5f18caffbdb3"
+        },
+        "how.s4.desc": {
+          "en": "4b51c186ae7d",
+          "val": "e0b6421bb9b3"
+        },
+        "how.s4.title": {
+          "en": "7c910e58482e",
+          "val": "87420ea768a3"
+        },
+        "how.title": {
+          "en": "eab60de6d586",
+          "val": "b7923f4e77bc"
+        },
+        "install.demo.cmd": {
+          "en": "386452747ffe",
+          "val": "386452747ffe"
+        },
+        "install.demo.desc": {
+          "en": "59927085f6c3",
+          "val": "ce777c52c884"
+        },
+        "install.demo.title": {
+          "en": "12381f71fbb5",
+          "val": "1a87e01fed8e"
+        },
+        "install.local.cmd": {
+          "en": "c2f28dc06dad",
+          "val": "c2f28dc06dad"
+        },
+        "install.local.desc": {
+          "en": "d2c74d582c3f",
+          "val": "3df0f235edd5"
+        },
+        "install.local.title": {
+          "en": "5396cf9279e1",
+          "val": "e09c7ca26ca9"
+        },
+        "install.register.cmd": {
+          "en": "183acb4f4f41",
+          "val": "183acb4f4f41"
+        },
+        "install.register.desc": {
+          "en": "54bda7b9ae02",
+          "val": "c39afe3ada29"
+        },
+        "install.register.title": {
+          "en": "a7739353c6c5",
+          "val": "d9a421161cc4"
+        },
+        "install.subtitle": {
+          "en": "16e386ddacc2",
+          "val": "e733a814f3ee"
+        },
+        "install.title": {
+          "en": "ffe1763a241e",
+          "val": "2e581b494273"
+        },
+        "privacy.f1.desc": {
+          "en": "79bc909fc9c4",
+          "val": "5810d31de7eb"
+        },
+        "privacy.f1.title": {
+          "en": "68e86b86dcca",
+          "val": "0e37aa3d0e69"
+        },
+        "privacy.f2.desc": {
+          "en": "2f1884d85c85",
+          "val": "4a729fd8a1a3"
+        },
+        "privacy.f2.title": {
+          "en": "be1ece09edbf",
+          "val": "159581d0524a"
+        },
+        "privacy.f3.desc": {
+          "en": "e1384288fd2c",
+          "val": "6a8bbc57aef2"
+        },
+        "privacy.f3.title": {
+          "en": "4891b4e2a043",
+          "val": "e2217941afa8"
+        },
+        "privacy.subtitle": {
+          "en": "2a76755a9758",
+          "val": "241273807c2a"
+        },
+        "privacy.title": {
+          "en": "94a01f943cf1",
+          "val": "056034a59852"
+        },
+        "site.description": {
+          "en": "460f615f7b78",
+          "val": "4c3576cb2f52"
+        },
+        "site.title": {
+          "en": "ee83859201be",
+          "val": "2d09887ed508"
+        },
+        "teaser.subtitle": {
+          "en": "7527983bc6fb",
+          "val": "8cd155ff2bd5"
+        },
+        "teaser.title": {
+          "en": "26ceae0deed7",
+          "val": "307154a2b311"
+        },
+        "why.p1.desc": {
+          "en": "4579b99a7d3e",
+          "val": "5e0190e52132"
+        },
+        "why.p1.title": {
+          "en": "01ce57f6cd27",
+          "val": "4898fc9529fc"
+        },
+        "why.p2.desc": {
+          "en": "fbedf9e09054",
+          "val": "8c5f720e99a1"
+        },
+        "why.p2.title": {
+          "en": "a28328261c62",
+          "val": "c924ecc6141d"
+        },
+        "why.p3.desc": {
+          "en": "1e0ebce3600a",
+          "val": "54fb33a00f7e"
+        },
+        "why.p3.title": {
+          "en": "7a88073b6165",
+          "val": "c671b042f42d"
+        },
+        "why.subtitle": {
+          "en": "6c03b4896ad9",
+          "val": "a33e6ad7448b"
+        },
+        "why.title": {
+          "en": "4346b1bf4feb",
+          "val": "6a83a92cf263"
+        }
+      },
+      "pages": {
+        "continuity.html": {
+          "en": "18e5eaf55b90"
+        },
+        "index.html": {
+          "en": "f81f0dde66e5"
+        },
+        "privacy.html": {
+          "en": "e27a0b3d6f8f"
+        },
+        "self-register.html": {
+          "en": "09b7824e92dd"
+        },
+        "services.html": {
+          "en": "1b5fd6efdaa4"
+        }
+      }
+    },
+    "ko": {
+      "keys": {
+        "answer.f1.desc": {
+          "en": "b192790484a2",
+          "val": "0a62b09aba20"
+        },
+        "answer.f1.title": {
+          "en": "dba2dcaf3cb2",
+          "val": "3b05aea14e13"
+        },
+        "answer.f2.desc": {
+          "en": "1315f074ad3e",
+          "val": "9a902d9b7963"
+        },
+        "answer.f2.title": {
+          "en": "7db8fa569c3d",
+          "val": "7e3601d1b982"
+        },
+        "answer.f3.desc": {
+          "en": "4ee59c103d17",
+          "val": "6977f7fbb22c"
+        },
+        "answer.f3.title": {
+          "en": "f52e06762e6a",
+          "val": "e864d9ec816a"
+        },
+        "answer.f4.desc": {
+          "en": "d32db92dd431",
+          "val": "af21c71305ad"
+        },
+        "answer.f4.title": {
+          "en": "d36d39ec6a20",
+          "val": "e4758107c3db"
+        },
+        "answer.subtitle": {
+          "en": "45ffe2e45a29",
+          "val": "e6f6ba2919a2"
+        },
+        "answer.title": {
+          "en": "1934d5ad2e54",
+          "val": "909857f9583e"
+        },
+        "cta.primary": {
+          "en": "500bacba293b",
+          "val": "d8034b27f600"
+        },
+        "cta.secondary": {
+          "en": "bb6c0c1870bc",
+          "val": "766ffdd98713"
+        },
+        "cta.subtitle": {
+          "en": "880832604592",
+          "val": "e9b7c32b9893"
+        },
+        "cta.title": {
+          "en": "6de61472b1d6",
+          "val": "2cad7ea2b507"
+        },
+        "deckpacks.cat.history.desc": {
+          "en": "6a321fab68fb",
+          "val": "99d2e5d48852"
+        },
+        "deckpacks.cat.history.title": {
+          "en": "0e7696009337",
+          "val": "4f5275b217d6"
+        },
+        "deckpacks.cat.languages.desc": {
+          "en": "79eb122e8898",
+          "val": "876036810b0e"
+        },
+        "deckpacks.cat.languages.title": {
+          "en": "318655cea4bd",
+          "val": "d870406c5d15"
+        },
+        "deckpacks.cat.math.desc": {
+          "en": "9f4ed0ef87ad",
+          "val": "aa66c24e5f63"
+        },
+        "deckpacks.cat.math.title": {
+          "en": "cdba6dc33e22",
+          "val": "5c67e8578836"
+        },
+        "deckpacks.cat.science.desc": {
+          "en": "839489b491de",
+          "val": "e1437e618d2e"
+        },
+        "deckpacks.cat.science.title": {
+          "en": "9d948c73e0ad",
+          "val": "b494fc31b290"
+        },
+        "deckpacks.count.history": {
+          "en": "43f21735eafb",
+          "val": "1f2bd714a3ba"
+        },
+        "deckpacks.count.languages": {
+          "en": "91f535174d8a",
+          "val": "a6e544232e91"
+        },
+        "deckpacks.count.math": {
+          "en": "43f21735eafb",
+          "val": "1f2bd714a3ba"
+        },
+        "deckpacks.count.science": {
+          "en": "43f21735eafb",
+          "val": "1f2bd714a3ba"
+        },
+        "deckpacks.more": {
+          "en": "d02a09ec432f",
+          "val": "a73c00b9519a"
+        },
+        "deckpacks.subtitle": {
+          "en": "f8e01e70dfbe",
+          "val": "4fafb2b9ebf4"
+        },
+        "deckpacks.title": {
+          "en": "88d9587d39e7",
+          "val": "639514a3afc8"
+        },
+        "dl.all.title": {
+          "en": "6d46bb346f19",
+          "val": "c3fe859e5777"
+        },
+        "dl.mac.intel": {
+          "en": "5e8bb259f031",
+          "val": "41f865bdc2e4"
+        },
+        "dl.primary.default": {
+          "en": "fa52617e850c",
+          "val": "db82e14aab6b"
+        },
+        "dl.primary.linux": {
+          "en": "26db97bea131",
+          "val": "127a90b1ea61"
+        },
+        "dl.primary.macos": {
+          "en": "89f805095ed1",
+          "val": "a050734024d2"
+        },
+        "dl.primary.mobile": {
+          "en": "18ee765a0306",
+          "val": "075ae859eafb"
+        },
+        "dl.primary.windows": {
+          "en": "51f8b8cb9747",
+          "val": "d5adac157c2b"
+        },
+        "dl.releases": {
+          "en": "3b8c94fdc381",
+          "val": "b62b74199301"
+        },
+        "dl.verify": {
+          "en": "c493776c1a2c",
+          "val": "855371eb5cad"
+        },
+        "footer.link.blog": {
+          "en": "8c6bc099534a",
+          "val": "202cc44b7a89"
+        },
+        "footer.link.discord": {
+          "en": "053bc65874ad",
+          "val": "053bc65874ad"
+        },
+        "footer.link.facebook": {
+          "en": "d41f5b4977ee",
+          "val": "d41f5b4977ee"
+        },
+        "footer.link.github": {
+          "en": "f911e414cf6b",
+          "val": "f911e414cf6b"
+        },
+        "footer.link.x": {
+          "en": "89c9b65356e3",
+          "val": "89c9b65356e3"
+        },
+        "footer.link.youtube": {
+          "en": "fb7accfff8c6",
+          "val": "fb7accfff8c6"
+        },
+        "footer.note": {
+          "en": "86b68141cff4",
+          "val": "61eb0cbfab1c"
+        },
+        "footer.privacy": {
+          "en": "506ff3946215",
+          "val": "b4f463f37666"
+        },
+        "footer.social.title": {
+          "en": "6af92a1f668e",
+          "val": "0eaa6a74cdb3"
+        },
+        "hero.card.a": {
+          "en": "0f1968670c8f",
+          "val": "e5a370e71957"
+        },
+        "hero.card.aLabel": {
+          "en": "b2a3aa602762",
+          "val": "2b2ab898a3e7"
+        },
+        "hero.card.again": {
+          "en": "f72894d8fbb3",
+          "val": "920b0d402f08"
+        },
+        "hero.card.deck": {
+          "en": "aecf0120ccc8",
+          "val": "21101a34c19a"
+        },
+        "hero.card.due": {
+          "en": "19e82138c35f",
+          "val": "79e70bc82896"
+        },
+        "hero.card.easy": {
+          "en": "d6915875decb",
+          "val": "315fb7ee8d1f"
+        },
+        "hero.card.good": {
+          "en": "c939327ca16d",
+          "val": "4b15b49bbed3"
+        },
+        "hero.card.hard": {
+          "en": "9e73f8fa9cb7",
+          "val": "ed94cdbfc6ee"
+        },
+        "hero.card.q": {
+          "en": "1060c1d6650c",
+          "val": "d06b8baa71bd"
+        },
+        "hero.card.qLabel": {
+          "en": "289aff12b042",
+          "val": "32729cc3f7b6"
+        },
+        "hero.card.rate": {
+          "en": "e0d28c2bdca7",
+          "val": "e2cbecec52af"
+        },
+        "hero.cta.primary": {
+          "en": "995cc5274b15",
+          "val": "a7e315381b3f"
+        },
+        "hero.cta.secondary": {
+          "en": "a105ad29235a",
+          "val": "c306d81da5e6"
+        },
+        "hero.eyebrow": {
+          "en": "4f54dc8f9fbb",
+          "val": "1fc02841c9ca"
+        },
+        "hero.subtitle": {
+          "en": "3c0666048650",
+          "val": "b00aff4f3d4a"
+        },
+        "hero.title.accent": {
+          "en": "d630d5cf721e",
+          "val": "484e07cefbd5"
+        },
+        "hero.title.pre": {
+          "en": "8adfaab65165",
+          "val": "40b1b52d48c3"
+        },
+        "how.s1.desc": {
+          "en": "a150640ebc9c",
+          "val": "c4c12ed73b03"
+        },
+        "how.s1.title": {
+          "en": "48130ccf90c3",
+          "val": "3c5bc54891d8"
+        },
+        "how.s2.desc": {
+          "en": "c74371951e74",
+          "val": "019bd7f44bda"
+        },
+        "how.s2.title": {
+          "en": "aa6284e29c5c",
+          "val": "8cfc1f7f8ed7"
+        },
+        "how.s3.desc": {
+          "en": "6758f27462dd",
+          "val": "72c025210046"
+        },
+        "how.s3.title": {
+          "en": "c6041d388950",
+          "val": "d5fb22eb2743"
+        },
+        "how.s4.desc": {
+          "en": "4b51c186ae7d",
+          "val": "8661c9e6ee78"
+        },
+        "how.s4.title": {
+          "en": "7c910e58482e",
+          "val": "b62fa5888da5"
+        },
+        "how.title": {
+          "en": "eab60de6d586",
+          "val": "e07ef3ce265e"
+        },
+        "install.demo.cmd": {
+          "en": "386452747ffe",
+          "val": "386452747ffe"
+        },
+        "install.demo.desc": {
+          "en": "59927085f6c3",
+          "val": "64d040ed76d2"
+        },
+        "install.demo.title": {
+          "en": "12381f71fbb5",
+          "val": "206e1613d0fa"
+        },
+        "install.local.cmd": {
+          "en": "c2f28dc06dad",
+          "val": "c2f28dc06dad"
+        },
+        "install.local.desc": {
+          "en": "d2c74d582c3f",
+          "val": "b28080eea63e"
+        },
+        "install.local.title": {
+          "en": "5396cf9279e1",
+          "val": "062cf3ff1ec5"
+        },
+        "install.register.cmd": {
+          "en": "183acb4f4f41",
+          "val": "183acb4f4f41"
+        },
+        "install.register.desc": {
+          "en": "54bda7b9ae02",
+          "val": "83e27577a539"
+        },
+        "install.register.title": {
+          "en": "a7739353c6c5",
+          "val": "924f676628fe"
+        },
+        "install.subtitle": {
+          "en": "16e386ddacc2",
+          "val": "5e270e3d080d"
+        },
+        "install.title": {
+          "en": "ffe1763a241e",
+          "val": "2ea76e05dcfb"
+        },
+        "privacy.f1.desc": {
+          "en": "79bc909fc9c4",
+          "val": "eaa349f6d78f"
+        },
+        "privacy.f1.title": {
+          "en": "68e86b86dcca",
+          "val": "1ef46da16938"
+        },
+        "privacy.f2.desc": {
+          "en": "2f1884d85c85",
+          "val": "1d058037b528"
+        },
+        "privacy.f2.title": {
+          "en": "be1ece09edbf",
+          "val": "b3a1caece5b7"
+        },
+        "privacy.f3.desc": {
+          "en": "e1384288fd2c",
+          "val": "55654ada046b"
+        },
+        "privacy.f3.title": {
+          "en": "4891b4e2a043",
+          "val": "e79d5a4b24ac"
+        },
+        "privacy.subtitle": {
+          "en": "2a76755a9758",
+          "val": "d527c779d390"
+        },
+        "privacy.title": {
+          "en": "94a01f943cf1",
+          "val": "1ffa203f0984"
+        },
+        "site.description": {
+          "en": "460f615f7b78",
+          "val": "eb852aa773dc"
+        },
+        "site.title": {
+          "en": "ee83859201be",
+          "val": "b0acca1e152e"
+        },
+        "teaser.subtitle": {
+          "en": "7527983bc6fb",
+          "val": "7c713373a44f"
+        },
+        "teaser.title": {
+          "en": "26ceae0deed7",
+          "val": "586259be4566"
+        },
+        "why.p1.desc": {
+          "en": "4579b99a7d3e",
+          "val": "885b28611e9a"
+        },
+        "why.p1.title": {
+          "en": "01ce57f6cd27",
+          "val": "bb3688f3b214"
+        },
+        "why.p2.desc": {
+          "en": "fbedf9e09054",
+          "val": "47025011429e"
+        },
+        "why.p2.title": {
+          "en": "a28328261c62",
+          "val": "c5ae0a1f10f2"
+        },
+        "why.p3.desc": {
+          "en": "1e0ebce3600a",
+          "val": "19eeca6c6c13"
+        },
+        "why.p3.title": {
+          "en": "7a88073b6165",
+          "val": "3b627c32a39a"
+        },
+        "why.subtitle": {
+          "en": "6c03b4896ad9",
+          "val": "bf91783ae404"
+        },
+        "why.title": {
+          "en": "4346b1bf4feb",
+          "val": "b9e637996a51"
+        }
+      },
+      "pages": {
+        "continuity.html": {
+          "en": "18e5eaf55b90"
+        },
+        "index.html": {
+          "en": "f81f0dde66e5"
+        },
+        "privacy.html": {
+          "en": "e27a0b3d6f8f"
+        },
+        "self-register.html": {
+          "en": "09b7824e92dd"
+        },
+        "services.html": {
+          "en": "1b5fd6efdaa4"
+        }
+      }
+    },
+    "pt": {
+      "keys": {
+        "answer.f1.desc": {
+          "en": "b192790484a2",
+          "val": "76e98ccdd69b"
+        },
+        "answer.f1.title": {
+          "en": "dba2dcaf3cb2",
+          "val": "6b62ad43b27b"
+        },
+        "answer.f2.desc": {
+          "en": "1315f074ad3e",
+          "val": "d219be43bca0"
+        },
+        "answer.f2.title": {
+          "en": "7db8fa569c3d",
+          "val": "892a3d60fbc4"
+        },
+        "answer.f3.desc": {
+          "en": "4ee59c103d17",
+          "val": "89472c0ee4cc"
+        },
+        "answer.f3.title": {
+          "en": "f52e06762e6a",
+          "val": "8a329305e988"
+        },
+        "answer.f4.desc": {
+          "en": "d32db92dd431",
+          "val": "72e111fc3941"
+        },
+        "answer.f4.title": {
+          "en": "d36d39ec6a20",
+          "val": "e1025366547e"
+        },
+        "answer.subtitle": {
+          "en": "45ffe2e45a29",
+          "val": "14b58ce67d8f"
+        },
+        "answer.title": {
+          "en": "1934d5ad2e54",
+          "val": "17582498966a"
+        },
+        "cta.primary": {
+          "en": "500bacba293b",
+          "val": "793ee5e616d7"
+        },
+        "cta.secondary": {
+          "en": "bb6c0c1870bc",
+          "val": "2addb03cf765"
+        },
+        "cta.subtitle": {
+          "en": "880832604592",
+          "val": "e4ab6608abf7"
+        },
+        "cta.title": {
+          "en": "6de61472b1d6",
+          "val": "16e45d5ce90f"
+        },
+        "deckpacks.cat.history.desc": {
+          "en": "6a321fab68fb",
+          "val": "604d07d16249"
+        },
+        "deckpacks.cat.history.title": {
+          "en": "0e7696009337",
+          "val": "951c1be62818"
+        },
+        "deckpacks.cat.languages.desc": {
+          "en": "79eb122e8898",
+          "val": "4f4d75a7a096"
+        },
+        "deckpacks.cat.languages.title": {
+          "en": "318655cea4bd",
+          "val": "bee378b2ceb2"
+        },
+        "deckpacks.cat.math.desc": {
+          "en": "9f4ed0ef87ad",
+          "val": "167b385898de"
+        },
+        "deckpacks.cat.math.title": {
+          "en": "cdba6dc33e22",
+          "val": "f72f02cc92c2"
+        },
+        "deckpacks.cat.science.desc": {
+          "en": "839489b491de",
+          "val": "d19a422691f3"
+        },
+        "deckpacks.cat.science.title": {
+          "en": "9d948c73e0ad",
+          "val": "4bca6b1dde28"
+        },
+        "deckpacks.count.history": {
+          "en": "43f21735eafb",
+          "val": "43f21735eafb"
+        },
+        "deckpacks.count.languages": {
+          "en": "91f535174d8a",
+          "val": "91f535174d8a"
+        },
+        "deckpacks.count.math": {
+          "en": "43f21735eafb",
+          "val": "43f21735eafb"
+        },
+        "deckpacks.count.science": {
+          "en": "43f21735eafb",
+          "val": "43f21735eafb"
+        },
+        "deckpacks.more": {
+          "en": "d02a09ec432f",
+          "val": "4560171345b1"
+        },
+        "deckpacks.subtitle": {
+          "en": "f8e01e70dfbe",
+          "val": "522a9f6d1738"
+        },
+        "deckpacks.title": {
+          "en": "88d9587d39e7",
+          "val": "71a2ec45ecaa"
+        },
+        "dl.all.title": {
+          "en": "6d46bb346f19",
+          "val": "3f03323b6ac7"
+        },
+        "dl.mac.intel": {
+          "en": "5e8bb259f031",
+          "val": "795a84ef7832"
+        },
+        "dl.primary.default": {
+          "en": "fa52617e850c",
+          "val": "59031e42cddf"
+        },
+        "dl.primary.linux": {
+          "en": "26db97bea131",
+          "val": "d9619cdfcd86"
+        },
+        "dl.primary.macos": {
+          "en": "89f805095ed1",
+          "val": "14acd5b5fb7b"
+        },
+        "dl.primary.mobile": {
+          "en": "18ee765a0306",
+          "val": "6f19d35c4cc0"
+        },
+        "dl.primary.windows": {
+          "en": "51f8b8cb9747",
+          "val": "c4eadfe93d5e"
+        },
+        "dl.releases": {
+          "en": "3b8c94fdc381",
+          "val": "9df3a77abdca"
+        },
+        "dl.verify": {
+          "en": "c493776c1a2c",
+          "val": "8dd2f79d7ce2"
+        },
+        "footer.link.blog": {
+          "en": "8c6bc099534a",
+          "val": "8c6bc099534a"
+        },
+        "footer.link.discord": {
+          "en": "053bc65874ad",
+          "val": "053bc65874ad"
+        },
+        "footer.link.facebook": {
+          "en": "d41f5b4977ee",
+          "val": "d41f5b4977ee"
+        },
+        "footer.link.github": {
+          "en": "f911e414cf6b",
+          "val": "f911e414cf6b"
+        },
+        "footer.link.x": {
+          "en": "89c9b65356e3",
+          "val": "89c9b65356e3"
+        },
+        "footer.link.youtube": {
+          "en": "fb7accfff8c6",
+          "val": "fb7accfff8c6"
+        },
+        "footer.note": {
+          "en": "86b68141cff4",
+          "val": "fb021d94f132"
+        },
+        "footer.privacy": {
+          "en": "506ff3946215",
+          "val": "c51dea419442"
+        },
+        "footer.social.title": {
+          "en": "6af92a1f668e",
+          "val": "a2287e5e181f"
+        },
+        "hero.card.a": {
+          "en": "0f1968670c8f",
+          "val": "75a966b4aeb4"
+        },
+        "hero.card.aLabel": {
+          "en": "b2a3aa602762",
+          "val": "e209fb3bb698"
+        },
+        "hero.card.again": {
+          "en": "f72894d8fbb3",
+          "val": "b35983977126"
+        },
+        "hero.card.deck": {
+          "en": "aecf0120ccc8",
+          "val": "abb5956bfe7d"
+        },
+        "hero.card.due": {
+          "en": "19e82138c35f",
+          "val": "55b01bb785d4"
+        },
+        "hero.card.easy": {
+          "en": "d6915875decb",
+          "val": "7a6eabd661bb"
+        },
+        "hero.card.good": {
+          "en": "c939327ca16d",
+          "val": "e39338101951"
+        },
+        "hero.card.hard": {
+          "en": "9e73f8fa9cb7",
+          "val": "fc3a43cb5e1f"
+        },
+        "hero.card.q": {
+          "en": "1060c1d6650c",
+          "val": "84245def801c"
+        },
+        "hero.card.qLabel": {
+          "en": "289aff12b042",
+          "val": "82e83592a171"
+        },
+        "hero.card.rate": {
+          "en": "e0d28c2bdca7",
+          "val": "3e8c1f44097c"
+        },
+        "hero.cta.primary": {
+          "en": "995cc5274b15",
+          "val": "502a69216edd"
+        },
+        "hero.cta.secondary": {
+          "en": "a105ad29235a",
+          "val": "795d71dc804e"
+        },
+        "hero.eyebrow": {
+          "en": "4f54dc8f9fbb",
+          "val": "b15046ae2755"
+        },
+        "hero.subtitle": {
+          "en": "3c0666048650",
+          "val": "1c3da37ed15e"
+        },
+        "hero.title.accent": {
+          "en": "d630d5cf721e",
+          "val": "869f991c6b02"
+        },
+        "hero.title.pre": {
+          "en": "8adfaab65165",
+          "val": "b8e6415a236c"
+        },
+        "how.s1.desc": {
+          "en": "a150640ebc9c",
+          "val": "43d77a8a3be2"
+        },
+        "how.s1.title": {
+          "en": "48130ccf90c3",
+          "val": "93efa079c8eb"
+        },
+        "how.s2.desc": {
+          "en": "c74371951e74",
+          "val": "4f404c4712db"
+        },
+        "how.s2.title": {
+          "en": "aa6284e29c5c",
+          "val": "b44bd0ac9db0"
+        },
+        "how.s3.desc": {
+          "en": "6758f27462dd",
+          "val": "108bf5591339"
+        },
+        "how.s3.title": {
+          "en": "c6041d388950",
+          "val": "315d401eb2f8"
+        },
+        "how.s4.desc": {
+          "en": "4b51c186ae7d",
+          "val": "b4714121fa07"
+        },
+        "how.s4.title": {
+          "en": "7c910e58482e",
+          "val": "014a3adcd26a"
+        },
+        "how.title": {
+          "en": "eab60de6d586",
+          "val": "75616374d7a4"
+        },
+        "install.demo.cmd": {
+          "en": "386452747ffe",
+          "val": "386452747ffe"
+        },
+        "install.demo.desc": {
+          "en": "59927085f6c3",
+          "val": "f9b337d6b9d3"
+        },
+        "install.demo.title": {
+          "en": "12381f71fbb5",
+          "val": "0e7b0eefd3f1"
+        },
+        "install.local.cmd": {
+          "en": "c2f28dc06dad",
+          "val": "c2f28dc06dad"
+        },
+        "install.local.desc": {
+          "en": "d2c74d582c3f",
+          "val": "a5b476c0e3c9"
+        },
+        "install.local.title": {
+          "en": "5396cf9279e1",
+          "val": "e103b9c8943f"
+        },
+        "install.register.cmd": {
+          "en": "183acb4f4f41",
+          "val": "183acb4f4f41"
+        },
+        "install.register.desc": {
+          "en": "54bda7b9ae02",
+          "val": "e44654787e7a"
+        },
+        "install.register.title": {
+          "en": "a7739353c6c5",
+          "val": "764f249327d3"
+        },
+        "install.subtitle": {
+          "en": "16e386ddacc2",
+          "val": "d3f5f1ba5a2f"
+        },
+        "install.title": {
+          "en": "ffe1763a241e",
+          "val": "6446ee12ed79"
+        },
+        "privacy.f1.desc": {
+          "en": "79bc909fc9c4",
+          "val": "e90ae4de9ad7"
+        },
+        "privacy.f1.title": {
+          "en": "68e86b86dcca",
+          "val": "a7d18b4d460e"
+        },
+        "privacy.f2.desc": {
+          "en": "2f1884d85c85",
+          "val": "fb4f5f0e1ddf"
+        },
+        "privacy.f2.title": {
+          "en": "be1ece09edbf",
+          "val": "cba49663dae0"
+        },
+        "privacy.f3.desc": {
+          "en": "e1384288fd2c",
+          "val": "d986d4dc21b8"
+        },
+        "privacy.f3.title": {
+          "en": "4891b4e2a043",
+          "val": "e762349f29af"
+        },
+        "privacy.subtitle": {
+          "en": "2a76755a9758",
+          "val": "4ed554d9728d"
+        },
+        "privacy.title": {
+          "en": "94a01f943cf1",
+          "val": "17ae7d0d6b8f"
+        },
+        "site.description": {
+          "en": "460f615f7b78",
+          "val": "41e432d857b0"
+        },
+        "site.title": {
+          "en": "ee83859201be",
+          "val": "e40208d2276d"
+        },
+        "teaser.subtitle": {
+          "en": "7527983bc6fb",
+          "val": "71f706abf1c7"
+        },
+        "teaser.title": {
+          "en": "26ceae0deed7",
+          "val": "e39e2a19b939"
+        },
+        "why.p1.desc": {
+          "en": "4579b99a7d3e",
+          "val": "815b60e73e9f"
+        },
+        "why.p1.title": {
+          "en": "01ce57f6cd27",
+          "val": "802fc8136994"
+        },
+        "why.p2.desc": {
+          "en": "fbedf9e09054",
+          "val": "3343b1b1c0e6"
+        },
+        "why.p2.title": {
+          "en": "a28328261c62",
+          "val": "43087ecfdbad"
+        },
+        "why.p3.desc": {
+          "en": "1e0ebce3600a",
+          "val": "ce6eff8f32eb"
+        },
+        "why.p3.title": {
+          "en": "7a88073b6165",
+          "val": "d2d52f3e11d8"
+        },
+        "why.subtitle": {
+          "en": "6c03b4896ad9",
+          "val": "98af5f864a32"
+        },
+        "why.title": {
+          "en": "4346b1bf4feb",
+          "val": "a97c4219e91e"
+        }
+      },
+      "pages": {
+        "continuity.html": {
+          "en": "18e5eaf55b90"
+        },
+        "index.html": {
+          "en": "f81f0dde66e5"
+        },
+        "privacy.html": {
+          "en": "e27a0b3d6f8f"
+        },
+        "self-register.html": {
+          "en": "09b7824e92dd"
+        },
+        "services.html": {
+          "en": "1b5fd6efdaa4"
+        }
+      }
+    },
+    "ru": {
+      "keys": {
+        "answer.f1.desc": {
+          "en": "b192790484a2",
+          "val": "100f0cbf8b46"
+        },
+        "answer.f1.title": {
+          "en": "dba2dcaf3cb2",
+          "val": "151fe9563747"
+        },
+        "answer.f2.desc": {
+          "en": "1315f074ad3e",
+          "val": "48126b7914b2"
+        },
+        "answer.f2.title": {
+          "en": "7db8fa569c3d",
+          "val": "a52b5c68eb37"
+        },
+        "answer.f3.desc": {
+          "en": "4ee59c103d17",
+          "val": "af40bd94a12d"
+        },
+        "answer.f3.title": {
+          "en": "f52e06762e6a",
+          "val": "c8c95a01dd1d"
+        },
+        "answer.f4.desc": {
+          "en": "d32db92dd431",
+          "val": "fac09135e18b"
+        },
+        "answer.f4.title": {
+          "en": "d36d39ec6a20",
+          "val": "1b0625bf0c3d"
+        },
+        "answer.subtitle": {
+          "en": "45ffe2e45a29",
+          "val": "cec04eaef3ac"
+        },
+        "answer.title": {
+          "en": "1934d5ad2e54",
+          "val": "2522d9648d3a"
+        },
+        "cta.primary": {
+          "en": "500bacba293b",
+          "val": "c8f649c9be58"
+        },
+        "cta.secondary": {
+          "en": "bb6c0c1870bc",
+          "val": "029d8ad7a251"
+        },
+        "cta.subtitle": {
+          "en": "880832604592",
+          "val": "9d3b056670b8"
+        },
+        "cta.title": {
+          "en": "6de61472b1d6",
+          "val": "3f63b0598765"
+        },
+        "deckpacks.cat.history.desc": {
+          "en": "6a321fab68fb",
+          "val": "0660b5f293b5"
+        },
+        "deckpacks.cat.history.title": {
+          "en": "0e7696009337",
+          "val": "1417b7792d57"
+        },
+        "deckpacks.cat.languages.desc": {
+          "en": "79eb122e8898",
+          "val": "ec82d96ef973"
+        },
+        "deckpacks.cat.languages.title": {
+          "en": "318655cea4bd",
+          "val": "19e4bb1a50f2"
+        },
+        "deckpacks.cat.math.desc": {
+          "en": "9f4ed0ef87ad",
+          "val": "777aa76d972a"
+        },
+        "deckpacks.cat.math.title": {
+          "en": "cdba6dc33e22",
+          "val": "a5cd0f3dd54d"
+        },
+        "deckpacks.cat.science.desc": {
+          "en": "839489b491de",
+          "val": "c9cb667cddc2"
+        },
+        "deckpacks.cat.science.title": {
+          "en": "9d948c73e0ad",
+          "val": "50903d26f73a"
+        },
+        "deckpacks.count.history": {
+          "en": "43f21735eafb",
+          "val": "bca2973a86a2"
+        },
+        "deckpacks.count.languages": {
+          "en": "91f535174d8a",
+          "val": "34e6e9fa6a6a"
+        },
+        "deckpacks.count.math": {
+          "en": "43f21735eafb",
+          "val": "bca2973a86a2"
+        },
+        "deckpacks.count.science": {
+          "en": "43f21735eafb",
+          "val": "bca2973a86a2"
+        },
+        "deckpacks.more": {
+          "en": "d02a09ec432f",
+          "val": "cff41ab6553a"
+        },
+        "deckpacks.subtitle": {
+          "en": "f8e01e70dfbe",
+          "val": "383c0ac18c9d"
+        },
+        "deckpacks.title": {
+          "en": "88d9587d39e7",
+          "val": "9bd8b8e352ea"
+        },
+        "dl.all.title": {
+          "en": "6d46bb346f19",
+          "val": "ab53cb354cc6"
+        },
+        "dl.mac.intel": {
+          "en": "5e8bb259f031",
+          "val": "c89ee84829af"
+        },
+        "dl.primary.default": {
+          "en": "fa52617e850c",
+          "val": "3dcba8503e75"
+        },
+        "dl.primary.linux": {
+          "en": "26db97bea131",
+          "val": "1a6f08ab598d"
+        },
+        "dl.primary.macos": {
+          "en": "89f805095ed1",
+          "val": "81358bc967cb"
+        },
+        "dl.primary.mobile": {
+          "en": "18ee765a0306",
+          "val": "37ef7002c1b1"
+        },
+        "dl.primary.windows": {
+          "en": "51f8b8cb9747",
+          "val": "3b3c77b728e5"
+        },
+        "dl.releases": {
+          "en": "3b8c94fdc381",
+          "val": "c968bb507d4a"
+        },
+        "dl.verify": {
+          "en": "c493776c1a2c",
+          "val": "fd03bd0e4f4a"
+        },
+        "footer.link.blog": {
+          "en": "8c6bc099534a",
+          "val": "c31cdbd07e6c"
+        },
+        "footer.link.discord": {
+          "en": "053bc65874ad",
+          "val": "053bc65874ad"
+        },
+        "footer.link.facebook": {
+          "en": "d41f5b4977ee",
+          "val": "d41f5b4977ee"
+        },
+        "footer.link.github": {
+          "en": "f911e414cf6b",
+          "val": "f911e414cf6b"
+        },
+        "footer.link.x": {
+          "en": "89c9b65356e3",
+          "val": "89c9b65356e3"
+        },
+        "footer.link.youtube": {
+          "en": "fb7accfff8c6",
+          "val": "fb7accfff8c6"
+        },
+        "footer.note": {
+          "en": "86b68141cff4",
+          "val": "0af8845eaeeb"
+        },
+        "footer.privacy": {
+          "en": "506ff3946215",
+          "val": "3ba8eaa5d624"
+        },
+        "footer.social.title": {
+          "en": "6af92a1f668e",
+          "val": "1776d24adaac"
+        },
+        "hero.card.a": {
+          "en": "0f1968670c8f",
+          "val": "44b285374e0f"
+        },
+        "hero.card.aLabel": {
+          "en": "b2a3aa602762",
+          "val": "5cfcac6ad022"
+        },
+        "hero.card.again": {
+          "en": "f72894d8fbb3",
+          "val": "86184c5efc8f"
+        },
+        "hero.card.deck": {
+          "en": "aecf0120ccc8",
+          "val": "4cee1b548436"
+        },
+        "hero.card.due": {
+          "en": "19e82138c35f",
+          "val": "fcdbefc61ec4"
+        },
+        "hero.card.easy": {
+          "en": "d6915875decb",
+          "val": "f2186aef7398"
+        },
+        "hero.card.good": {
+          "en": "c939327ca16d",
+          "val": "8379cddd9261"
+        },
+        "hero.card.hard": {
+          "en": "9e73f8fa9cb7",
+          "val": "67f03ea38e3f"
+        },
+        "hero.card.q": {
+          "en": "1060c1d6650c",
+          "val": "8c7931f3ade2"
+        },
+        "hero.card.qLabel": {
+          "en": "289aff12b042",
+          "val": "1103b46ce909"
+        },
+        "hero.card.rate": {
+          "en": "e0d28c2bdca7",
+          "val": "0188aef80dc2"
+        },
+        "hero.cta.primary": {
+          "en": "995cc5274b15",
+          "val": "68ea4a28b041"
+        },
+        "hero.cta.secondary": {
+          "en": "a105ad29235a",
+          "val": "b9f1fffef424"
+        },
+        "hero.eyebrow": {
+          "en": "4f54dc8f9fbb",
+          "val": "9d6d3f1b094d"
+        },
+        "hero.subtitle": {
+          "en": "3c0666048650",
+          "val": "091b672fe425"
+        },
+        "hero.title.accent": {
+          "en": "d630d5cf721e",
+          "val": "5a1ac363b0c7"
+        },
+        "hero.title.pre": {
+          "en": "8adfaab65165",
+          "val": "2314d5f701c6"
+        },
+        "how.s1.desc": {
+          "en": "a150640ebc9c",
+          "val": "299c83396ebc"
+        },
+        "how.s1.title": {
+          "en": "48130ccf90c3",
+          "val": "2601931b985a"
+        },
+        "how.s2.desc": {
+          "en": "c74371951e74",
+          "val": "a55ef0f6accd"
+        },
+        "how.s2.title": {
+          "en": "aa6284e29c5c",
+          "val": "342c0cefaa72"
+        },
+        "how.s3.desc": {
+          "en": "6758f27462dd",
+          "val": "cd74d637f7d9"
+        },
+        "how.s3.title": {
+          "en": "c6041d388950",
+          "val": "76edae31b72a"
+        },
+        "how.s4.desc": {
+          "en": "4b51c186ae7d",
+          "val": "55b19b63e0e3"
+        },
+        "how.s4.title": {
+          "en": "7c910e58482e",
+          "val": "5d51314cf6f1"
+        },
+        "how.title": {
+          "en": "eab60de6d586",
+          "val": "4ce3e813cf8f"
+        },
+        "install.demo.cmd": {
+          "en": "386452747ffe",
+          "val": "386452747ffe"
+        },
+        "install.demo.desc": {
+          "en": "59927085f6c3",
+          "val": "6d82b060f8bd"
+        },
+        "install.demo.title": {
+          "en": "12381f71fbb5",
+          "val": "0302b8233eb9"
+        },
+        "install.local.cmd": {
+          "en": "c2f28dc06dad",
+          "val": "c2f28dc06dad"
+        },
+        "install.local.desc": {
+          "en": "d2c74d582c3f",
+          "val": "cf4956d74b76"
+        },
+        "install.local.title": {
+          "en": "5396cf9279e1",
+          "val": "8346cd6bb3cd"
+        },
+        "install.register.cmd": {
+          "en": "183acb4f4f41",
+          "val": "183acb4f4f41"
+        },
+        "install.register.desc": {
+          "en": "54bda7b9ae02",
+          "val": "40703632487f"
+        },
+        "install.register.title": {
+          "en": "a7739353c6c5",
+          "val": "0dc6d207efa2"
+        },
+        "install.subtitle": {
+          "en": "16e386ddacc2",
+          "val": "67d7ea3960f8"
+        },
+        "install.title": {
+          "en": "ffe1763a241e",
+          "val": "dc1e6062d5f7"
+        },
+        "privacy.f1.desc": {
+          "en": "79bc909fc9c4",
+          "val": "4e5461212296"
+        },
+        "privacy.f1.title": {
+          "en": "68e86b86dcca",
+          "val": "7f00384fd987"
+        },
+        "privacy.f2.desc": {
+          "en": "2f1884d85c85",
+          "val": "b377a84ff3ad"
+        },
+        "privacy.f2.title": {
+          "en": "be1ece09edbf",
+          "val": "8f7725349145"
+        },
+        "privacy.f3.desc": {
+          "en": "e1384288fd2c",
+          "val": "033f3de4852c"
+        },
+        "privacy.f3.title": {
+          "en": "4891b4e2a043",
+          "val": "45d20d81d4d0"
+        },
+        "privacy.subtitle": {
+          "en": "2a76755a9758",
+          "val": "15c5e85aae82"
+        },
+        "privacy.title": {
+          "en": "94a01f943cf1",
+          "val": "8ec64791d73e"
+        },
+        "site.description": {
+          "en": "460f615f7b78",
+          "val": "ae5bb55bfaa0"
+        },
+        "site.title": {
+          "en": "ee83859201be",
+          "val": "7cf88d7fe786"
+        },
+        "teaser.subtitle": {
+          "en": "7527983bc6fb",
+          "val": "edc75029c059"
+        },
+        "teaser.title": {
+          "en": "26ceae0deed7",
+          "val": "47dcb5ed02e0"
+        },
+        "why.p1.desc": {
+          "en": "4579b99a7d3e",
+          "val": "8f044f4665c9"
+        },
+        "why.p1.title": {
+          "en": "01ce57f6cd27",
+          "val": "3840bc8f3797"
+        },
+        "why.p2.desc": {
+          "en": "fbedf9e09054",
+          "val": "5591fef16d1e"
+        },
+        "why.p2.title": {
+          "en": "a28328261c62",
+          "val": "574321225448"
+        },
+        "why.p3.desc": {
+          "en": "1e0ebce3600a",
+          "val": "32858c21b429"
+        },
+        "why.p3.title": {
+          "en": "7a88073b6165",
+          "val": "b3b223ec2b1f"
+        },
+        "why.subtitle": {
+          "en": "6c03b4896ad9",
+          "val": "3594d15ee5c4"
+        },
+        "why.title": {
+          "en": "4346b1bf4feb",
+          "val": "3e0d1feaa03d"
+        }
+      },
+      "pages": {
+        "continuity.html": {
+          "en": "18e5eaf55b90"
+        },
+        "index.html": {
+          "en": "f81f0dde66e5"
+        },
+        "privacy.html": {
+          "en": "e27a0b3d6f8f"
+        },
+        "self-register.html": {
+          "en": "09b7824e92dd"
+        },
+        "services.html": {
+          "en": "1b5fd6efdaa4"
+        }
+      }
+    },
+    "zh": {
+      "keys": {
+        "answer.f1.desc": {
+          "en": "b192790484a2",
+          "val": "d41a5fc033f8"
+        },
+        "answer.f1.title": {
+          "en": "dba2dcaf3cb2",
+          "val": "3dfe96cdfb7d"
+        },
+        "answer.f2.desc": {
+          "en": "1315f074ad3e",
+          "val": "294b2d91d79c"
+        },
+        "answer.f2.title": {
+          "en": "7db8fa569c3d",
+          "val": "667ca88cac60"
+        },
+        "answer.f3.desc": {
+          "en": "4ee59c103d17",
+          "val": "15110bf3e78a"
+        },
+        "answer.f3.title": {
+          "en": "f52e06762e6a",
+          "val": "ddb718be004c"
+        },
+        "answer.f4.desc": {
+          "en": "d32db92dd431",
+          "val": "68d3b902cc65"
+        },
+        "answer.f4.title": {
+          "en": "d36d39ec6a20",
+          "val": "d5c4c2ea8aab"
+        },
+        "answer.subtitle": {
+          "en": "45ffe2e45a29",
+          "val": "cf9342f07d2d"
+        },
+        "answer.title": {
+          "en": "1934d5ad2e54",
+          "val": "28a46218fe8c"
+        },
+        "cta.primary": {
+          "en": "500bacba293b",
+          "val": "1e409c9a7f1e"
+        },
+        "cta.secondary": {
+          "en": "bb6c0c1870bc",
+          "val": "4c3db1da3b80"
+        },
+        "cta.subtitle": {
+          "en": "880832604592",
+          "val": "ab0c3965329f"
+        },
+        "cta.title": {
+          "en": "6de61472b1d6",
+          "val": "744867b42dec"
+        },
+        "deckpacks.cat.history.desc": {
+          "en": "6a321fab68fb",
+          "val": "b475da1be835"
+        },
+        "deckpacks.cat.history.title": {
+          "en": "0e7696009337",
+          "val": "b0385cfe4b42"
+        },
+        "deckpacks.cat.languages.desc": {
+          "en": "79eb122e8898",
+          "val": "457a526170f5"
+        },
+        "deckpacks.cat.languages.title": {
+          "en": "318655cea4bd",
+          "val": "9f6fee1aba17"
+        },
+        "deckpacks.cat.math.desc": {
+          "en": "9f4ed0ef87ad",
+          "val": "f59491e720b0"
+        },
+        "deckpacks.cat.math.title": {
+          "en": "cdba6dc33e22",
+          "val": "872c1fa141b5"
+        },
+        "deckpacks.cat.science.desc": {
+          "en": "839489b491de",
+          "val": "c4c7c5b200a6"
+        },
+        "deckpacks.cat.science.title": {
+          "en": "9d948c73e0ad",
+          "val": "6a98237a923b"
+        },
+        "deckpacks.count.history": {
+          "en": "43f21735eafb",
+          "val": "a7800afc746a"
+        },
+        "deckpacks.count.languages": {
+          "en": "91f535174d8a",
+          "val": "bb13cac93514"
+        },
+        "deckpacks.count.math": {
+          "en": "43f21735eafb",
+          "val": "a7800afc746a"
+        },
+        "deckpacks.count.science": {
+          "en": "43f21735eafb",
+          "val": "a7800afc746a"
+        },
+        "deckpacks.more": {
+          "en": "d02a09ec432f",
+          "val": "575d15a757e3"
+        },
+        "deckpacks.subtitle": {
+          "en": "f8e01e70dfbe",
+          "val": "c39ac61b6f60"
+        },
+        "deckpacks.title": {
+          "en": "88d9587d39e7",
+          "val": "51d04e7bcc99"
+        },
+        "dl.all.title": {
+          "en": "6d46bb346f19",
+          "val": "24c35e517731"
+        },
+        "dl.mac.intel": {
+          "en": "5e8bb259f031",
+          "val": "d0408e993fe9"
+        },
+        "dl.primary.default": {
+          "en": "fa52617e850c",
+          "val": "65ae6d75b127"
+        },
+        "dl.primary.linux": {
+          "en": "26db97bea131",
+          "val": "3acdd281a1f9"
+        },
+        "dl.primary.macos": {
+          "en": "89f805095ed1",
+          "val": "c6fb78d0fc8b"
+        },
+        "dl.primary.mobile": {
+          "en": "18ee765a0306",
+          "val": "38a2c589fcbd"
+        },
+        "dl.primary.windows": {
+          "en": "51f8b8cb9747",
+          "val": "798f961b172b"
+        },
+        "dl.releases": {
+          "en": "3b8c94fdc381",
+          "val": "0a874cb5b899"
+        },
+        "dl.verify": {
+          "en": "c493776c1a2c",
+          "val": "69bd5bbd1f94"
+        },
+        "footer.link.blog": {
+          "en": "8c6bc099534a",
+          "val": "7855e5e9727e"
+        },
+        "footer.link.discord": {
+          "en": "053bc65874ad",
+          "val": "053bc65874ad"
+        },
+        "footer.link.facebook": {
+          "en": "d41f5b4977ee",
+          "val": "d41f5b4977ee"
+        },
+        "footer.link.github": {
+          "en": "f911e414cf6b",
+          "val": "f911e414cf6b"
+        },
+        "footer.link.x": {
+          "en": "89c9b65356e3",
+          "val": "89c9b65356e3"
+        },
+        "footer.link.youtube": {
+          "en": "fb7accfff8c6",
+          "val": "fb7accfff8c6"
+        },
+        "footer.note": {
+          "en": "86b68141cff4",
+          "val": "71bad82c074c"
+        },
+        "footer.privacy": {
+          "en": "506ff3946215",
+          "val": "0a3f0b6a0f38"
+        },
+        "footer.social.title": {
+          "en": "6af92a1f668e",
+          "val": "8d5a776b137a"
+        },
+        "hero.card.a": {
+          "en": "0f1968670c8f",
+          "val": "bee4104052a0"
+        },
+        "hero.card.aLabel": {
+          "en": "b2a3aa602762",
+          "val": "ce820ae814b9"
+        },
+        "hero.card.again": {
+          "en": "f72894d8fbb3",
+          "val": "3fc3d35af515"
+        },
+        "hero.card.deck": {
+          "en": "aecf0120ccc8",
+          "val": "b82bcc95a259"
+        },
+        "hero.card.due": {
+          "en": "19e82138c35f",
+          "val": "9004c04f7334"
+        },
+        "hero.card.easy": {
+          "en": "d6915875decb",
+          "val": "2d945fb37d9a"
+        },
+        "hero.card.good": {
+          "en": "c939327ca16d",
+          "val": "f867f3417859"
+        },
+        "hero.card.hard": {
+          "en": "9e73f8fa9cb7",
+          "val": "4ea02714a1e9"
+        },
+        "hero.card.q": {
+          "en": "1060c1d6650c",
+          "val": "8bc2d77b4607"
+        },
+        "hero.card.qLabel": {
+          "en": "289aff12b042",
+          "val": "33a8618cb671"
+        },
+        "hero.card.rate": {
+          "en": "e0d28c2bdca7",
+          "val": "bed319b5ed15"
+        },
+        "hero.cta.primary": {
+          "en": "995cc5274b15",
+          "val": "935467b33f63"
+        },
+        "hero.cta.secondary": {
+          "en": "a105ad29235a",
+          "val": "2c7ed0b17a34"
+        },
+        "hero.eyebrow": {
+          "en": "4f54dc8f9fbb",
+          "val": "b378658c635a"
+        },
+        "hero.subtitle": {
+          "en": "3c0666048650",
+          "val": "50c574f79f9a"
+        },
+        "hero.title.accent": {
+          "en": "d630d5cf721e",
+          "val": "af9e9a603e6e"
+        },
+        "hero.title.pre": {
+          "en": "8adfaab65165",
+          "val": "cffb4843551c"
+        },
+        "how.s1.desc": {
+          "en": "a150640ebc9c",
+          "val": "509903525f6d"
+        },
+        "how.s1.title": {
+          "en": "48130ccf90c3",
+          "val": "de13fe01e2be"
+        },
+        "how.s2.desc": {
+          "en": "c74371951e74",
+          "val": "b4d3e6f2c566"
+        },
+        "how.s2.title": {
+          "en": "aa6284e29c5c",
+          "val": "7a9270d411ac"
+        },
+        "how.s3.desc": {
+          "en": "6758f27462dd",
+          "val": "2b5d734d9f2e"
+        },
+        "how.s3.title": {
+          "en": "c6041d388950",
+          "val": "33753e26357a"
+        },
+        "how.s4.desc": {
+          "en": "4b51c186ae7d",
+          "val": "c8782f65c252"
+        },
+        "how.s4.title": {
+          "en": "7c910e58482e",
+          "val": "ca59e9f4e804"
+        },
+        "how.title": {
+          "en": "eab60de6d586",
+          "val": "471a1b14a6bf"
+        },
+        "install.demo.cmd": {
+          "en": "386452747ffe",
+          "val": "386452747ffe"
+        },
+        "install.demo.desc": {
+          "en": "59927085f6c3",
+          "val": "fff01e3ace63"
+        },
+        "install.demo.title": {
+          "en": "12381f71fbb5",
+          "val": "d65d21e37253"
+        },
+        "install.local.cmd": {
+          "en": "c2f28dc06dad",
+          "val": "c2f28dc06dad"
+        },
+        "install.local.desc": {
+          "en": "d2c74d582c3f",
+          "val": "ac153a5d7a9d"
+        },
+        "install.local.title": {
+          "en": "5396cf9279e1",
+          "val": "31c4a832c282"
+        },
+        "install.register.cmd": {
+          "en": "183acb4f4f41",
+          "val": "183acb4f4f41"
+        },
+        "install.register.desc": {
+          "en": "54bda7b9ae02",
+          "val": "1a4e3dca013f"
+        },
+        "install.register.title": {
+          "en": "a7739353c6c5",
+          "val": "52d8e0121869"
+        },
+        "install.subtitle": {
+          "en": "16e386ddacc2",
+          "val": "94cf47c13f22"
+        },
+        "install.title": {
+          "en": "ffe1763a241e",
+          "val": "e8af9f85dd74"
+        },
+        "privacy.f1.desc": {
+          "en": "79bc909fc9c4",
+          "val": "f80153f57b4d"
+        },
+        "privacy.f1.title": {
+          "en": "68e86b86dcca",
+          "val": "522f93a001ee"
+        },
+        "privacy.f2.desc": {
+          "en": "2f1884d85c85",
+          "val": "6a8847aa6c29"
+        },
+        "privacy.f2.title": {
+          "en": "be1ece09edbf",
+          "val": "a01bb5332dda"
+        },
+        "privacy.f3.desc": {
+          "en": "e1384288fd2c",
+          "val": "4990a69c6312"
+        },
+        "privacy.f3.title": {
+          "en": "4891b4e2a043",
+          "val": "4c4adefc438f"
+        },
+        "privacy.subtitle": {
+          "en": "2a76755a9758",
+          "val": "54e9b6fc0277"
+        },
+        "privacy.title": {
+          "en": "94a01f943cf1",
+          "val": "a8a0b538f3e9"
+        },
+        "site.description": {
+          "en": "460f615f7b78",
+          "val": "c638eb80bfc1"
+        },
+        "site.title": {
+          "en": "ee83859201be",
+          "val": "c549a2edd0d3"
+        },
+        "teaser.subtitle": {
+          "en": "7527983bc6fb",
+          "val": "db5f2563a16a"
+        },
+        "teaser.title": {
+          "en": "26ceae0deed7",
+          "val": "211b3995ce44"
+        },
+        "why.p1.desc": {
+          "en": "4579b99a7d3e",
+          "val": "9386eca45a5e"
+        },
+        "why.p1.title": {
+          "en": "01ce57f6cd27",
+          "val": "0d6cf15c643b"
+        },
+        "why.p2.desc": {
+          "en": "fbedf9e09054",
+          "val": "9eb5a3c6bbe7"
+        },
+        "why.p2.title": {
+          "en": "a28328261c62",
+          "val": "84a8a5db1d86"
+        },
+        "why.p3.desc": {
+          "en": "1e0ebce3600a",
+          "val": "9341f66d5422"
+        },
+        "why.p3.title": {
+          "en": "7a88073b6165",
+          "val": "e1a561760492"
+        },
+        "why.subtitle": {
+          "en": "6c03b4896ad9",
+          "val": "5fcd63c26444"
+        },
+        "why.title": {
+          "en": "4346b1bf4feb",
+          "val": "7c78894d5b7b"
+        }
+      },
+      "pages": {
+        "continuity.html": {
+          "en": "18e5eaf55b90"
+        },
+        "index.html": {
+          "en": "f81f0dde66e5"
+        },
+        "privacy.html": {
+          "en": "e27a0b3d6f8f"
+        },
+        "self-register.html": {
+          "en": "09b7824e92dd"
+        },
+        "services.html": {
+          "en": "1b5fd6efdaa4"
+        }
+      }
+    }
+  },
+  "source": {
+    "keys": {
+      "answer.f1.desc": {
+        "hash": "b192790484a2",
+        "text": "Real Anki underneath — the same cards, the same scheduler, the same science. We didn't invent a new algorithm; we wired the best one into a classroom."
+      },
+      "answer.f1.title": {
+        "hash": "dba2dcaf3cb2",
+        "text": "Proven retention engine"
+      },
+      "answer.f2.desc": {
+        "hash": "1315f074ad3e",
+        "text": "Enroll students, assign decks, and watch a live retention curve for the whole class. This is the part Anki never had."
+      },
+      "answer.f2.title": {
+        "hash": "7db8fa569c3d",
+        "text": "Built for a class, not a person"
+      },
+      "answer.f3.desc": {
+        "hash": "4ee59c103d17",
+        "text": "Self-hosted on your own machine or server. No trackers, no analytics, no third-party cloud. Student data belongs to you and your school, full stop."
+      },
+      "answer.f3.title": {
+        "hash": "f52e06762e6a",
+        "text": "Private by default"
+      },
+      "answer.f4.desc": {
+        "hash": "d32db92dd431",
+        "text": "One script, one Docker container, up in minutes — on a teacher's laptop or a school server. No IT department required."
+      },
+      "answer.f4.title": {
+        "hash": "d36d39ec6a20",
+        "text": "Runs anywhere you have a computer"
+      },
+      "answer.subtitle": {
+        "hash": "45ffe2e45a29",
+        "text": "Everything Anki gets right about memory, plus everything a classroom actually needs to run it on real students."
+      },
+      "answer.title": {
+        "hash": "1934d5ad2e54",
+        "text": "AnkiTov is the open-source platform behind the packs"
+      },
+      "cta.primary": {
+        "hash": "500bacba293b",
+        "text": "Browse the deck packs"
+      },
+      "cta.secondary": {
+        "hash": "bb6c0c1870bc",
+        "text": "Run AnkiTov yourself"
+      },
+      "cta.subtitle": {
+        "hash": "880832604592",
+        "text": "Every pack is CC0 — free for any classroom, forever. And when you're ready to run reviews, the engine that serves them is open source too."
+      },
+      "cta.title": {
+        "hash": "6de61472b1d6",
+        "text": "Take a deck pack. Keep it forever."
+      },
+      "deckpacks.cat.history.desc": {
+        "hash": "6a321fab68fb",
+        "text": "Dates, figures and milestones worth keeping."
+      },
+      "deckpacks.cat.history.title": {
+        "hash": "0e7696009337",
+        "text": "History"
+      },
+      "deckpacks.cat.languages.desc": {
+        "hash": "79eb122e8898",
+        "text": "Core vocabulary that sticks."
+      },
+      "deckpacks.cat.languages.title": {
+        "hash": "318655cea4bd",
+        "text": "Languages"
+      },
+      "deckpacks.cat.math.desc": {
+        "hash": "9f4ed0ef87ad",
+        "text": "Definitions, rules and theorems that hold up under recall."
+      },
+      "deckpacks.cat.math.title": {
+        "hash": "cdba6dc33e22",
+        "text": "Mathematics"
+      },
+      "deckpacks.cat.science.desc": {
+        "hash": "839489b491de",
+        "text": "Terms and processes, from cells to atoms."
+      },
+      "deckpacks.cat.science.title": {
+        "hash": "9d948c73e0ad",
+        "text": "Science"
+      },
+      "deckpacks.count.history": {
+        "hash": "43f21735eafb",
+        "text": "4 packs"
+      },
+      "deckpacks.count.languages": {
+        "hash": "91f535174d8a",
+        "text": "7 packs"
+      },
+      "deckpacks.count.math": {
+        "hash": "43f21735eafb",
+        "text": "4 packs"
+      },
+      "deckpacks.count.science": {
+        "hash": "43f21735eafb",
+        "text": "4 packs"
+      },
+      "deckpacks.more": {
+        "hash": "d02a09ec432f",
+        "text": "Browse all packs"
+      },
+      "deckpacks.subtitle": {
+        "hash": "f8e01e70dfbe",
+        "text": "Ready-made practice packs, curriculum-aligned and source-cited. Free to use, share, and adapt — no account needed."
+      },
+      "deckpacks.title": {
+        "hash": "88d9587d39e7",
+        "text": "Start here: free CC0 deck packs"
+      },
+      "dl.all.title": {
+        "hash": "6d46bb346f19",
+        "text": "All platforms"
+      },
+      "dl.mac.intel": {
+        "hash": "5e8bb259f031",
+        "text": "Using an Intel Mac? Get the Intel build"
+      },
+      "dl.primary.default": {
+        "hash": "fa52617e850c",
+        "text": "Download AnkiTov"
+      },
+      "dl.primary.linux": {
+        "hash": "26db97bea131",
+        "text": "Download for Linux (.deb)"
+      },
+      "dl.primary.macos": {
+        "hash": "89f805095ed1",
+        "text": "Download for macOS (Apple silicon)"
+      },
+      "dl.primary.mobile": {
+        "hash": "18ee765a0306",
+        "text": "Get AnkiTov — runs on Mac, Windows & Linux"
+      },
+      "dl.primary.windows": {
+        "hash": "51f8b8cb9747",
+        "text": "Download for Windows (64-bit)"
+      },
+      "dl.releases": {
+        "hash": "3b8c94fdc381",
+        "text": "All releases"
+      },
+      "dl.verify": {
+        "hash": "c493776c1a2c",
+        "text": "Verify checksums (SHA-256)"
+      },
+      "footer.link.blog": {
+        "hash": "8c6bc099534a",
+        "text": "Blog"
+      },
+      "footer.link.discord": {
+        "hash": "053bc65874ad",
+        "text": "Discord"
+      },
+      "footer.link.facebook": {
+        "hash": "d41f5b4977ee",
+        "text": "Facebook"
+      },
+      "footer.link.github": {
+        "hash": "f911e414cf6b",
+        "text": "GitHub"
+      },
+      "footer.link.x": {
+        "hash": "89c9b65356e3",
+        "text": "X (Twitter)"
+      },
+      "footer.link.youtube": {
+        "hash": "fb7accfff8c6",
+        "text": "YouTube"
+      },
+      "footer.note": {
+        "hash": "86b68141cff4",
+        "text": "This site loads no third-party resources and sets no cookies."
+      },
+      "footer.privacy": {
+        "hash": "506ff3946215",
+        "text": "Privacy Policy"
+      },
+      "footer.social.title": {
+        "hash": "6af92a1f668e",
+        "text": "Follow & Community"
+      },
+      "hero.card.a": {
+        "hash": "0f1968670c8f",
+        "text": "Memory fades on a predictable curve. Spaced review interrupts the fade, at exactly the moment recall is weakest."
+      },
+      "hero.card.aLabel": {
+        "hash": "b2a3aa602762",
+        "text": "Answer"
+      },
+      "hero.card.again": {
+        "hash": "f72894d8fbb3",
+        "text": "Again"
+      },
+      "hero.card.deck": {
+        "hash": "aecf0120ccc8",
+        "text": "Anki Import · History"
+      },
+      "hero.card.due": {
+        "hash": "19e82138c35f",
+        "text": "Due today"
+      },
+      "hero.card.easy": {
+        "hash": "d6915875decb",
+        "text": "Easy"
+      },
+      "hero.card.good": {
+        "hash": "c939327ca16d",
+        "text": "Good"
+      },
+      "hero.card.hard": {
+        "hash": "9e73f8fa9cb7",
+        "text": "Hard"
+      },
+      "hero.card.q": {
+        "hash": "1060c1d6650c",
+        "text": "Why do we forget what we learned last week?"
+      },
+      "hero.card.qLabel": {
+        "hash": "289aff12b042",
+        "text": "Question"
+      },
+      "hero.card.rate": {
+        "hash": "e0d28c2bdca7",
+        "text": "Rate recall:"
+      },
+      "hero.cta.primary": {
+        "hash": "995cc5274b15",
+        "text": "Browse free deck packs"
+      },
+      "hero.cta.secondary": {
+        "hash": "a105ad29235a",
+        "text": "See how it works"
+      },
+      "hero.eyebrow": {
+        "hash": "4f54dc8f9fbb",
+        "text": "The AnkiTov community"
+      },
+      "hero.subtitle": {
+        "hash": "3c0666048650",
+        "text": "Every pack is CC0 — take it, edit it, share it, teach with it. AnkiTov is the open-source, self-hosted spaced-repetition platform the community builds on: no accounts, no tracking, no lock-in."
+      },
+      "hero.title.accent": {
+        "hash": "d630d5cf721e",
+        "text": "The open-source engine that runs them."
+      },
+      "hero.title.pre": {
+        "hash": "8adfaab65165",
+        "text": "Free deck packs for real classrooms."
+      },
+      "how.s1.desc": {
+        "hash": "a150640ebc9c",
+        "text": "Bring your existing Anki .apkg decks (or ours, to start) into AnkiTov — no reformatting, no re-keying cards."
+      },
+      "how.s1.title": {
+        "hash": "48130ccf90c3",
+        "text": "Import your decks"
+      },
+      "how.s2.desc": {
+        "hash": "c74371951e74",
+        "text": "Group students into a class and hand them the deck. AnkiTov schedules each student's reviews against the forgetting curve."
+      },
+      "how.s2.title": {
+        "hash": "aa6284e29c5c",
+        "text": "Assign to a class"
+      },
+      "how.s3.desc": {
+        "hash": "6758f27462dd",
+        "text": "On any device, at their own pace, when the material is actually due — not a week early, not a week late."
+      },
+      "how.s3.title": {
+        "hash": "c6041d388950",
+        "text": "Students review on their own"
+      },
+      "how.s4.desc": {
+        "hash": "4b51c186ae7d",
+        "text": "A class-level retention curve shows where the group is slipping, so you reinforce exactly where it counts."
+      },
+      "how.s4.title": {
+        "hash": "7c910e58482e",
+        "text": "You watch retention, live"
+      },
+      "how.title": {
+        "hash": "eab60de6d586",
+        "text": "From deck to retained, in four steps"
+      },
+      "install.demo.cmd": {
+        "hash": "386452747ffe",
+        "text": "$ ankitov local demo"
+      },
+      "install.demo.desc": {
+        "hash": "59927085f6c3",
+        "text": "Not sure where to begin? Install the demo/practice deck set — real, mixed-language AnkiTov decks plus a labeled sample retention curve — and learn the platform by reviewing it."
+      },
+      "install.demo.title": {
+        "hash": "12381f71fbb5",
+        "text": "Start with a practice set"
+      },
+      "install.local.cmd": {
+        "hash": "c2f28dc06dad",
+        "text": "$ ankitov local start"
+      },
+      "install.local.desc": {
+        "hash": "d2c74d582c3f",
+        "text": "One script downloads everything and starts AnkiTov on your own computer — no domain, no cloud, no second port. Perfect for a teacher trying it out first, or a small class on a lab laptop."
+      },
+      "install.local.title": {
+        "hash": "5396cf9279e1",
+        "text": "On a single machine"
+      },
+      "install.register.cmd": {
+        "hash": "183acb4f4f41",
+        "text": "$ ankitov local register"
+      },
+      "install.register.desc": {
+        "hash": "54bda7b9ae02",
+        "text": "Self-hosted means you create the first admin account yourself — no waiting on us for an invite or an API key. New adopters sign up and go."
+      },
+      "install.register.title": {
+        "hash": "a7739353c6c5",
+        "text": "Register your own school"
+      },
+      "install.subtitle": {
+        "hash": "16e386ddacc2",
+        "text": "AnkiTov is self-hosted on purpose: your school, your data, your rules. Set it up in minutes — even on a machine you've never run a server on before."
+      },
+      "install.title": {
+        "hash": "ffe1763a241e",
+        "text": "Run it yourself. No one has to ask us for anything."
+      },
+      "privacy.f1.desc": {
+        "hash": "79bc909fc9c4",
+        "text": "No analytics, no telemetry, no cookies. The page loads zero third-party resources."
+      },
+      "privacy.f1.title": {
+        "hash": "68e86b86dcca",
+        "text": "No tracking"
+      },
+      "privacy.f2.desc": {
+        "hash": "2f1884d85c85",
+        "text": "No external services that could read, sell, or subpoena what your students reviewed."
+      },
+      "privacy.f2.title": {
+        "hash": "be1ece09edbf",
+        "text": "No third parties"
+      },
+      "privacy.f3.desc": {
+        "hash": "e1384288fd2c",
+        "text": "Your server, your backups, your controls. When you're done, the data leaves with you."
+      },
+      "privacy.f3.title": {
+        "hash": "4891b4e2a043",
+        "text": "You are the operator"
+      },
+      "privacy.subtitle": {
+        "hash": "2a76755a9758",
+        "text": "Because AnkiTov runs on your infrastructure, the answer to \"where do my students' study records live?\" is: with you."
+      },
+      "privacy.title": {
+        "hash": "94a01f943cf1",
+        "text": "Privacy isn't a slogan — it's the architecture"
+      },
+      "site.description": {
+        "hash": "460f615f7b78",
+        "text": "Free CC0 deck packs in 13 languages, open pedagogy guides, and the self-hosted spaced-repetition platform behind them. No account needed."
+      },
+      "site.title": {
+        "hash": "ee83859201be",
+        "text": "AnkiTov Community — Free CC0 Deck Packs & Open Pedagogy for Spaced Repetition"
+      },
+      "teaser.subtitle": {
+        "hash": "7527983bc6fb",
+        "text": "AnkiTov in actual use — import a deck, assign it to a class, and watch the retention curve build itself."
+      },
+      "teaser.title": {
+        "hash": "26ceae0deed7",
+        "text": "See it in action"
+      },
+      "why.p1.desc": {
+        "hash": "4579b99a7d3e",
+        "text": "Decades of research show spaced, actively-recalled review outperforms massed study and rereading for long-term retention. This is the single most effective technique known to learning science."
+      },
+      "why.p1.title": {
+        "hash": "01ce57f6cd27",
+        "text": "SRS works"
+      },
+      "why.p2.desc": {
+        "hash": "fbedf9e09054",
+        "text": "Anki is a personal flashcard app. One user, one device, one big pile of decks. There's no notion of a class, a teacher, or a student being assigned a set of cards to review."
+      },
+      "why.p2.title": {
+        "hash": "a28328261c62",
+        "text": "Anki is a solo tool"
+      },
+      "why.p3.desc": {
+        "hash": "1e0ebce3600a",
+        "text": "Schools can't run a study of 30 students through one person's personal app. No enrollment, no assignment, no progress view, and a privacy posture that was never built for minors. The best-known technique in learning science stayed on the hobbyist shelf."
+      },
+      "why.p3.title": {
+        "hash": "7a88073b6165",
+        "text": "So it never reached the classroom"
+      },
+      "why.subtitle": {
+        "hash": "6c03b4896ad9",
+        "text": "Anki proved spaced repetition works — but it was built for one person, on one computer. That's why it never made it into formal education."
+      },
+      "why.title": {
+        "hash": "4346b1bf4feb",
+        "text": "Why open? Because retention research belongs to everyone."
+      }
+    },
+    "pages": {
+      "continuity.html": {
+        "hash": "18e5eaf55b90"
+      },
+      "index.html": {
+        "hash": "f81f0dde66e5"
+      },
+      "privacy.html": {
+        "hash": "e27a0b3d6f8f"
+      },
+      "self-register.html": {
+        "hash": "09b7824e92dd"
+      },
+      "services.html": {
+        "hash": "1b5fd6efdaa4"
+      }
+    }
+  },
+  "version": 1
+}

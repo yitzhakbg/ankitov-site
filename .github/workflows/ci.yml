@@ -32,6 +32,18 @@ jobs:
         run: python3 site/scripts/check-links.py --site site
       - name: Link check — waiting overlay
         run: python3 site/scripts/check-links.py --site waiting
+      # T-192: an English copy change must land with its 12 translations in the
+      # same change. Fails when any locale is stale/missing/edited/untracked or
+      # when a pre-rendered page disagrees with locals/<lc>.json.
+      - name: i18n gate — 13 locales in sync with English
+        run: python3 site/scripts/i18n_check.py
+      - name: i18n apply check — pages match locales/*.json
+        run: python3 site/scripts/i18n_apply.py --check
+      # T-192 locale integrity: lang/dir, the 13-locale hreflang cluster +
+      # x-default, self-referencing canonical, Western-digits policy, brand
+      # rules, og tags, and per-locale teaser-video wiring (EN fallback).
+      - name: i18n locale integrity gate
+        run: python3 site/scripts/i18n_locale_check.py
 
   deploy:
     needs: checks
