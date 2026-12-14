@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:00:02+00:00",
+  "generated_at": "2026-12-11T00:22:10+00:00",
   "locales": {
     "ar": {
       "keys": {
@@ -530,19 +530,19 @@
         },
         "deckpacks.count.history": {
           "en": "43f21735eafb",
-          "val": "de533cd0de3c"
+          "val": "2bce81f6489c"
         },
         "deckpacks.count.languages": {
           "en": "91f535174d8a",
-          "val": "12ef71a76e76"
+          "val": "7659d2381f14"
         },
         "deckpacks.count.math": {
           "en": "43f21735eafb",
-          "val": "de533cd0de3c"
+          "val": "2bce81f6489c"
         },
         "deckpacks.count.science": {
           "en": "43f21735eafb",
-          "val": "de533cd0de3c"
+          "val": "2bce81f6489c"
         },
         "deckpacks.more": {
           "en": "d02a09ec432f",
